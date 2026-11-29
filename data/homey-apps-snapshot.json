@@ -10850,10 +10850,10 @@
     "name": "Growatt",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "3.2.1",
+    "version": "3.2.2",
     "sourceRepository": "",
     "publishedAt": "2025-04-08T09:44:30.050Z",
-    "updatedAt": "2026-11-26T12:49:58.546Z",
+    "updatedAt": "2026-11-29T12:10:29.676Z",
     "communityTopicId": 134233
   },
   {
@@ -11224,10 +11224,10 @@
     "name": "Sungrow",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "3.0.0",
+    "version": "3.0.1",
     "sourceRepository": "",
     "publishedAt": "2025-07-04T10:38:31.079Z",
-    "updatedAt": "2026-11-25T13:10:44.585Z",
+    "updatedAt": "2026-11-29T12:10:29.676Z",
     "communityTopicId": 137603
   },
   {
@@ -12511,10 +12511,10 @@
     "name": "Wasp in a Box",
     "developerName": "Andy van Dongen",
     "developerId": "693fd43f66abe4254753dd39",
-    "version": "2.2.4",
+    "version": "2.2.5",
     "sourceRepository": "https://community.homey.app/t/app-pro-wasp-in-a-box-virtual-presence-detection-based-on-sensor-triggers/147021",
     "publishedAt": "2025-12-15T10:36:15.185Z",
-    "updatedAt": "2026-11-28T11:58:39.219Z",
+    "updatedAt": "2026-11-29T12:10:29.676Z",
     "communityTopicId": 147021
   },
   {
@@ -13512,10 +13512,10 @@
     "name": "Dashboard Studio",
     "developerName": "Michel Satoer",
     "developerId": "6991c948cd19af4229e27966",
-    "version": "2.5.2",
+    "version": "2.6.2",
     "sourceRepository": "",
     "publishedAt": "2026-02-15T13:25:28.308Z",
-    "updatedAt": "2026-11-21T11:21:59.642Z",
+    "updatedAt": "2026-11-29T12:10:29.677Z",
     "communityTopicId": 151169
   },
   {
@@ -15954,10 +15954,10 @@
     "name": "MCP AI Bridge",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "6.3.18",
+    "version": "6.3.19",
     "sourceRepository": "",
     "publishedAt": "2026-05-26T17:17:27.891Z",
-    "updatedAt": "2026-11-27T12:43:03.154Z",
+    "updatedAt": "2026-11-29T12:10:29.677Z",
     "communityTopicId": null
   },
   {
@@ -17637,10 +17637,10 @@
     "name": "Adaptive Thermostat",
     "developerName": "vincent fresnel",
     "developerId": "6a86d386c6a80eeabce73263",
-    "version": "1.5.3",
+    "version": "1.5.4",
     "sourceRepository": "https://github.com/byackee/homey-vtherm",
     "publishedAt": "2026-08-22T11:24:49.247Z",
-    "updatedAt": "2026-11-07T10:25:34.160Z",
+    "updatedAt": "2026-11-29T12:10:29.677Z",
     "communityTopicId": 158634
   },
   {
@@ -18803,10 +18803,10 @@
     "name": "Sonnounce",
     "developerName": "Tobias Vinzents",
     "developerId": "6aa1b37b4b2b66c1158fc9a4",
-    "version": "2.3.0",
+    "version": "2.3.1",
     "sourceRepository": "",
     "publishedAt": "2026-09-30T23:17:34.955Z",
-    "updatedAt": "2026-11-15T11:11:44.871Z",
+    "updatedAt": "2026-11-29T12:10:29.677Z",
     "communityTopicId": 159398
   },
   {
@@ -19804,10 +19804,10 @@
     "name": "Parcel Tracker",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "sourceRepository": "",
     "publishedAt": "2026-10-30T17:22:33.982Z",
-    "updatedAt": "2026-11-17T12:02:36.343Z",
+    "updatedAt": "2026-11-29T12:10:29.677Z",
     "communityTopicId": 161469
   },
   {
