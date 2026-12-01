@@ -3711,10 +3711,10 @@
     "name": "50five",
     "developerName": "Giovani Kerst",
     "developerId": "666b5519c783db54aec36474",
-    "version": "5.0.0",
+    "version": "5.0.2",
     "sourceRepository": "https://github.com/giokerst/com.newmotion.my",
     "publishedAt": "2019-11-12T14:08:07.318Z",
-    "updatedAt": "2026-10-09T10:42:52.303Z",
+    "updatedAt": "2026-12-01T21:29:37.033Z",
     "communityTopicId": 19001
   },
   {
@@ -7285,11 +7285,11 @@
     "appId": "com.airthings.cloud",
     "name": "Airthings",
     "developerName": "Airthings AS",
-    "developerId": "63f9e3fb3ec2f7cbc3f6112a",
-    "version": "2.3.5",
+    "developerId": "6b0e9c0bd719951f5335a6ac",
+    "version": "2.4.0",
     "sourceRepository": "",
     "publishedAt": "2023-04-03T10:36:53.388Z",
-    "updatedAt": "2025-09-16T07:47:57.456Z",
+    "updatedAt": "2026-12-01T21:29:37.034Z",
     "communityTopicId": 102196
   },
   {
@@ -7572,10 +7572,10 @@
     "name": "WhatsApp",
     "developerName": "Martijn Poppen",
     "developerId": "5ff80f9160b08808d0bf4a68",
-    "version": "3.0.30",
+    "version": "3.0.32",
     "sourceRepository": "https://github.com/martijnpoppen/com.whatsapp",
     "publishedAt": "2023-06-26T07:44:55.880Z",
-    "updatedAt": "2026-11-24T13:55:55.247Z",
+    "updatedAt": "2026-12-01T21:29:37.034Z",
     "communityTopicId": 90749
   },
   {
@@ -9024,10 +9024,10 @@
     "name": "Kwikset",
     "developerName": "Kwikset USA",
     "developerId": "6ac79ef70e6efde6c1bde532",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "sourceRepository": "",
     "publishedAt": "2024-03-04T09:16:59.222Z",
-    "updatedAt": "2026-10-12T11:03:24.486Z",
+    "updatedAt": "2026-12-01T21:29:37.034Z",
     "communityTopicId": 106077
   },
   {
@@ -13655,10 +13655,10 @@
     "name": "Chronoflow",
     "developerName": "Pascal Nohl",
     "developerId": "69898b6b608b9fa107cc795c",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "sourceRepository": "",
     "publishedAt": "2026-02-22T12:01:45.629Z",
-    "updatedAt": "2026-04-11T07:26:39.602Z",
+    "updatedAt": "2026-12-01T21:29:37.035Z",
     "communityTopicId": 151749
   },
   {
@@ -14359,10 +14359,10 @@
     "name": "Panasonic Comfort Cloud",
     "developerName": "Johnny Espesete",
     "developerId": "69be6930699c29709c9e5744",
-    "version": "2.1.34",
+    "version": "2.1.35",
     "sourceRepository": "",
     "publishedAt": "2026-03-21T09:54:35.939Z",
-    "updatedAt": "2026-10-26T09:06:38.851Z",
+    "updatedAt": "2026-12-01T21:29:37.035Z",
     "communityTopicId": null
   },
   {
@@ -14370,10 +14370,10 @@
     "name": "Flow Version History",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.0.28",
+    "version": "1.0.29",
     "sourceRepository": "https://github.com/smarthomesven/homey-flow-version-history",
     "publishedAt": "2026-03-21T16:18:24.210Z",
-    "updatedAt": "2026-11-15T11:11:44.871Z",
+    "updatedAt": "2026-12-01T21:29:37.035Z",
     "communityTopicId": 152775
   },
   {
@@ -15008,10 +15008,10 @@
     "name": "Awair Bridge",
     "developerName": "Yongchul Shin",
     "developerId": "69dd0d3cfb6dd7068a789ae0",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "sourceRepository": "",
     "publishedAt": "2026-04-18T14:41:05.320Z",
-    "updatedAt": "2026-04-25T05:07:38.211Z",
+    "updatedAt": "2026-12-01T21:29:37.035Z",
     "communityTopicId": null
   },
   {
@@ -15151,10 +15151,10 @@
     "name": "ThirdReality Hub",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "sourceRepository": "https://github.com/smarthomesven/homey-thirdreality-hub",
     "publishedAt": "2026-04-24T23:26:24.834Z",
-    "updatedAt": "2026-11-15T11:11:44.871Z",
+    "updatedAt": "2026-12-01T21:29:37.035Z",
     "communityTopicId": 154176
   },
   {
@@ -15844,10 +15844,10 @@
     "name": "De'Longhi Pinguino",
     "developerName": "JP D",
     "developerId": "69bacf29699c29709c9d91e2",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "sourceRepository": "",
     "publishedAt": "2026-05-24T18:25:39.681Z",
-    "updatedAt": "2026-06-01T11:32:34.875Z",
+    "updatedAt": "2026-12-01T21:29:37.035Z",
     "communityTopicId": null
   },
   {
@@ -16812,10 +16812,10 @@
     "name": "DeWarmte",
     "developerName": "Dave Nelissen",
     "developerId": "6a5c92802ddac2379c77ac22",
-    "version": "1.2.9",
+    "version": "1.3.0",
     "sourceRepository": "https://github.com/daven68/nl.davenelissen.dewarmte",
     "publishedAt": "2026-07-19T09:01:52.539Z",
-    "updatedAt": "2026-11-23T13:09:23.571Z",
+    "updatedAt": "2026-12-01T21:29:37.036Z",
     "communityTopicId": null
   },
   {
@@ -16922,10 +16922,10 @@
     "name": "Device Watchdog",
     "developerName": "Richard Dubs",
     "developerId": "6a63505128cddd02f8f07066",
-    "version": "1.9.61",
+    "version": "1.9.63",
     "sourceRepository": "https://github.com/RickD-CH/com.rickd.devicewatchdog",
     "publishedAt": "2026-07-24T11:45:21.817Z",
-    "updatedAt": "2026-11-28T11:58:39.220Z",
+    "updatedAt": "2026-12-01T21:29:37.036Z",
     "communityTopicId": 157537
   },
   {
@@ -17714,10 +17714,10 @@
     "name": "iDiamant",
     "developerName": "ATX Groupe",
     "developerId": "6a8e12e83bdd81c33f8d4766",
-    "version": "1.3.27",
+    "version": "1.3.28",
     "sourceRepository": "",
     "publishedAt": "2026-08-25T22:04:48.036Z",
-    "updatedAt": "2026-11-27T12:43:03.154Z",
+    "updatedAt": "2026-12-01T21:29:37.036Z",
     "communityTopicId": 159166
   },
   {
@@ -18264,10 +18264,10 @@
     "name": "AlphaESS",
     "developerName": "AlphaESS",
     "developerId": "6a9104f3003391430735937e",
-    "version": "0.8.1",
+    "version": "0.8.2",
     "sourceRepository": "",
     "publishedAt": "2026-09-16T19:10:09.507Z",
-    "updatedAt": "2026-11-26T12:49:58.547Z",
+    "updatedAt": "2026-12-01T21:29:37.036Z",
     "communityTopicId": null
   },
   {
@@ -18517,10 +18517,10 @@
     "name": "Presence Fusion",
     "developerName": "Cédric Andrietti",
     "developerId": "6a6e465f32b0f6166a4e6270",
-    "version": "1.1.8",
+    "version": "1.1.9",
     "sourceRepository": "https://github.com/cedric07/homey-presence-fusion",
     "publishedAt": "2026-09-24T08:33:53.418Z",
-    "updatedAt": "2026-10-18T08:09:16.569Z",
+    "updatedAt": "2026-12-01T21:29:37.036Z",
     "communityTopicId": 160019
   },
   {
@@ -18550,10 +18550,10 @@
     "name": "Lepro",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.1.5",
+    "version": "1.1.6",
     "sourceRepository": "https://github.com/smarthomesven/homey-lepro",
     "publishedAt": "2026-09-25T08:55:34.645Z",
-    "updatedAt": "2026-11-28T11:58:39.220Z",
+    "updatedAt": "2026-12-01T21:29:37.036Z",
     "communityTopicId": 159951
   },
   {
@@ -18649,10 +18649,10 @@
     "name": "ESPanel",
     "developerName": "Leopold Junkers",
     "developerId": "6abaa70730dc90a8d6e5b566",
-    "version": "1.18.0",
+    "version": "1.19.0",
     "sourceRepository": "",
     "publishedAt": "2026-09-30T09:49:12.856Z",
-    "updatedAt": "2026-11-20T11:53:24.286Z",
+    "updatedAt": "2026-12-01T21:29:37.036Z",
     "communityTopicId": 161065
   },
   {
