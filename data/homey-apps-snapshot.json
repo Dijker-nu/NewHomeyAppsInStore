@@ -2325,10 +2325,10 @@
     "name": "Telegram Bot",
     "developerName": "Jorden Chamid",
     "developerId": "5dcab9af1c90c866f9364397",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "sourceRepository": "",
     "publishedAt": "2019-11-12T14:02:46.317Z",
-    "updatedAt": "2026-11-14T10:38:36.282Z",
+    "updatedAt": "2026-12-03T02:37:17.841Z",
     "communityTopicId": 74243
   },
   {
@@ -7572,10 +7572,10 @@
     "name": "WhatsApp",
     "developerName": "Martijn Poppen",
     "developerId": "5ff80f9160b08808d0bf4a68",
-    "version": "3.0.32",
+    "version": "3.0.33",
     "sourceRepository": "https://github.com/martijnpoppen/com.whatsapp",
     "publishedAt": "2023-06-26T07:44:55.880Z",
-    "updatedAt": "2026-12-01T21:29:37.034Z",
+    "updatedAt": "2026-12-03T02:37:17.842Z",
     "communityTopicId": 90749
   },
   {
@@ -11191,10 +11191,10 @@
     "name": "Kia",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "2.7.1",
+    "version": "2.8.0",
     "sourceRepository": "",
     "publishedAt": "2025-07-02T13:15:20.020Z",
-    "updatedAt": "2026-10-24T08:15:13.305Z",
+    "updatedAt": "2026-12-03T02:37:17.842Z",
     "communityTopicId": 32487
   },
   {
@@ -11202,10 +11202,10 @@
     "name": "Hyundai",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "2.7.1",
+    "version": "2.8.0",
     "sourceRepository": "",
     "publishedAt": "2025-07-02T13:57:34.039Z",
-    "updatedAt": "2026-10-24T08:15:13.305Z",
+    "updatedAt": "2026-12-03T02:37:17.842Z",
     "communityTopicId": 32487
   },
   {
@@ -13026,12 +13026,12 @@
   {
     "appId": "no.oleast.virtual-room-occupancy",
     "name": "Virtual Room Occupancy",
-    "developerName": "Ole Anders Stokker",
-    "developerId": "696e21112c2f5e3cd202990d",
+    "developerName": "Stokker og Eek Sykkelservice",
+    "developerId": "6b10c1fbf7143f63eb43d11f",
     "version": "1.2.4",
     "sourceRepository": "",
     "publishedAt": "2026-01-19T12:18:25.589Z",
-    "updatedAt": "2026-07-22T20:18:21.720Z",
+    "updatedAt": "2026-12-03T02:37:17.843Z",
     "communityTopicId": null
   },
   {
@@ -13138,10 +13138,10 @@
     "name": "Indevolt Home Battery",
     "developerName": "Rob Ceelen",
     "developerId": "697be00a1aed127334de870e",
-    "version": "2.1.0",
+    "version": "2.1.2",
     "sourceRepository": "",
     "publishedAt": "2026-01-29T22:32:42.206Z",
-    "updatedAt": "2026-11-26T12:49:58.546Z",
+    "updatedAt": "2026-12-03T02:37:17.843Z",
     "communityTopicId": 148405
   },
   {
@@ -15954,10 +15954,10 @@
     "name": "MCP AI Bridge",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "6.3.20",
+    "version": "6.3.22",
     "sourceRepository": "",
     "publishedAt": "2026-05-26T17:17:27.891Z",
-    "updatedAt": "2026-11-30T13:57:43.589Z",
+    "updatedAt": "2026-12-03T02:37:17.843Z",
     "communityTopicId": null
   },
   {
@@ -18097,12 +18097,12 @@
   {
     "appId": "io.cigol",
     "name": "Cigol",
-    "developerName": "Kim T. Nielsen",
-    "developerId": "6aa3cd1330dc90a8d6df9d18",
+    "developerName": "Cigol Electronics",
+    "developerId": "6aa3dcca2c418bed59c83dc3",
     "version": "1.2.0",
     "sourceRepository": "",
     "publishedAt": "2026-09-14T17:09:21.668Z",
-    "updatedAt": "2026-09-17T08:45:41.056Z",
+    "updatedAt": "2026-12-03T02:37:17.843Z",
     "communityTopicId": null
   },
   {
