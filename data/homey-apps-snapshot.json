@@ -20513,5 +20513,38 @@
     "publishedAt": "2026-11-27T23:48:14.835Z",
     "updatedAt": "2026-11-27T23:48:14.835Z",
     "communityTopicId": 158562
+  },
+  {
+    "appId": "be.titansofindustry.homebar",
+    "name": "HomeBar",
+    "developerName": "Tim Broddin",
+    "developerId": "6946f6102f0b99832c02712a",
+    "version": "1.0.4",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-03T17:36:29.256Z",
+    "updatedAt": "2026-12-03T17:36:29.256Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "nl.drufireplace",
+    "name": "Dru Fireplace",
+    "developerName": "Elmar Kouwenhoven",
+    "developerId": "606c2d7950eb3175ac3d0249",
+    "version": "1.0.17",
+    "sourceRepository": "https://github.com/elmarkou/homey-dru-fireplace",
+    "publishedAt": "2026-12-03T17:36:30.511Z",
+    "updatedAt": "2026-12-03T17:36:30.511Z",
+    "communityTopicId": 162419
+  },
+  {
+    "appId": "com.virtualblinds",
+    "name": "Virtual Blinds",
+    "developerName": "Dmitrii M",
+    "developerId": "65c34eece0e2f4047635e444",
+    "version": "0.3.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-03T17:36:30.511Z",
+    "updatedAt": "2026-12-03T17:36:30.511Z",
+    "communityTopicId": null
   }
 ]

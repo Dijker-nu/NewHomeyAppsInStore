@@ -1,1 +1,2267 @@
-[]
+[
+  {
+    "id": "be.titansofindustry.homebar",
+    "rating": null,
+    "liveBuild": {
+      "id": 5,
+      "name": {
+        "en": "HomeBar",
+        "nl": "HomeBar"
+      },
+      "version": "1.0.4",
+      "readme": {
+        "en": "HomeBar adds your Mac to Homey as a device. Flows can react when the Mac wakes, goes to sleep, locks or unlocks. They can make it say something, play a sound, show a notification, ask a question with two answers, show a text in the menu bar, turn the display off, open a website or an app, change the volume, keep the Mac awake or start the screensaver. With HomeBar Premium, flows can also use stats such as CPU, memory, the foreground app, the audio output and the network, each with its own switch. A dashboard widget shows a Mac at a glance. This app needs HomeBar on your Mac, with Mac Sharing switched on in HomeBar's settings under This Mac.\n",
+        "nl": "HomeBar voegt je Mac toe aan Homey als apparaat. Flows kunnen reageren als de Mac wakker wordt, in slaap gaat, vergrendeld of ontgrendeld wordt. Ze kunnen hem iets laten zeggen, een geluid laten afspelen, een melding laten tonen, een vraag met twee antwoorden laten stellen, een tekst in de menubalk laten tonen, het beeldscherm laten uitzetten, een website of app laten openen, het volume laten wijzigen, de Mac wakker laten houden of de schermbeveiliging laten starten. Met HomeBar Premium kunnen flows ook statistieken gebruiken, zoals processor, geheugen, de actieve app, de geluidsuitvoer en het netwerk, elk met een eigen schakelaar. Een dashboardwidget toont een Mac in één oogopslag. Deze app heeft HomeBar op je Mac nodig, met \"Deel deze Mac met Homey\" ingeschakeld in de instellingen van HomeBar onder Deze Mac.\n"
+      },
+      "description": {
+        "en": "Your home and your Mac, working as one.",
+        "nl": "Je huis en je Mac, perfect op elkaar ingespeeld."
+      },
+      "category": "tools",
+      "brandColor": "#0088FF",
+      "icon": "https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/assets/images/small.jpg",
+      "imageLarge": "https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/assets/images/large.jpg",
+      "drivers": [
+        {
+          "id": "mac",
+          "name": {
+            "en": "Mac",
+            "nl": "Mac"
+          },
+          "class": "other",
+          "capabilities": [
+            "mac_status"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/drivers/mac/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/drivers/mac/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [],
+          "icon": "https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/drivers/mac/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "mac_answer_was",
+            "title": {
+              "en": "An answer was chosen for a question",
+              "nl": "Een antwoord is gekozen voor een vraag"
+            },
+            "titleFormatted": {
+              "en": "[[answer]] was chosen for [[question]]",
+              "nl": "[[answer]] is gekozen voor [[question]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "answer",
+                "placeholder": {
+                  "en": "Answer",
+                  "nl": "Antwoord"
+                }
+              },
+              {
+                "type": "text",
+                "name": "question",
+                "placeholder": {
+                  "en": "Question",
+                  "nl": "Vraag"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_app_became",
+            "title": {
+              "en": "An app came to the foreground",
+              "nl": "Een app kwam op de voorgrond"
+            },
+            "titleFormatted": {
+              "en": "[[app]] came to the foreground",
+              "nl": "[[app]] kwam op de voorgrond"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "app",
+                "placeholder": {
+                  "en": "Name or bundle identifier",
+                  "nl": "Naam of bundel-ID"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_app_changed",
+            "title": {
+              "en": "Foreground app changed",
+              "nl": "App op de voorgrond veranderde"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "name",
+                "type": "string",
+                "title": {
+                  "en": "App",
+                  "nl": "App"
+                },
+                "example": {
+                  "en": "Safari",
+                  "nl": "Safari"
+                }
+              },
+              {
+                "name": "bundle_id",
+                "type": "string",
+                "title": {
+                  "en": "Bundle identifier",
+                  "nl": "Bundel-ID"
+                },
+                "example": {
+                  "en": "com.apple.Safari",
+                  "nl": "com.apple.Safari"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_audio_output_became",
+            "title": {
+              "en": "A device became the audio output",
+              "nl": "Een apparaat werd de geluidsuitvoer"
+            },
+            "titleFormatted": {
+              "en": "[[name]] became the audio output",
+              "nl": "[[name]] werd de geluidsuitvoer"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "name",
+                "placeholder": {
+                  "en": "Name of the audio output",
+                  "nl": "Naam van de geluidsuitvoer"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_audio_output_changed",
+            "title": {
+              "en": "The audio output changed",
+              "nl": "De geluidsuitvoer is gewijzigd"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "name",
+                "type": "string",
+                "title": {
+                  "en": "Audio output",
+                  "nl": "Geluidsuitvoer"
+                },
+                "example": {
+                  "en": "AirPods Pro",
+                  "nl": "AirPods Pro"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_display_connected",
+            "title": {
+              "en": "External display connected",
+              "nl": "Extern scherm aangesloten"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_display_disconnected",
+            "title": {
+              "en": "External display disconnected",
+              "nl": "Extern scherm losgekoppeld"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_fell_asleep",
+            "title": {
+              "en": "Mac fell asleep",
+              "nl": "Mac ging slapen"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_locked",
+            "title": {
+              "en": "Mac was locked",
+              "nl": "Mac werd vergrendeld"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_low_power_off",
+            "title": {
+              "en": "Low Power Mode was switched off",
+              "nl": "Energiebesparingsmodus is uitgeschakeld"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_low_power_on",
+            "title": {
+              "en": "Low Power Mode was switched on",
+              "nl": "Energiebesparingsmodus is ingeschakeld"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_microphone_started",
+            "title": {
+              "en": "Microphone started being used",
+              "nl": "Microfoon werd in gebruik genomen"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_microphone_stopped",
+            "title": {
+              "en": "Microphone stopped being used",
+              "nl": "Microfoon is niet meer in gebruik"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_network_changed",
+            "title": {
+              "en": "The network changed",
+              "nl": "Het netwerk is gewijzigd"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "type",
+                "type": "string",
+                "title": {
+                  "en": "Network",
+                  "nl": "Netwerk"
+                },
+                "example": {
+                  "en": "Wi-Fi",
+                  "nl": "Wifi"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_number_above",
+            "title": {
+              "en": "A number went above a value",
+              "nl": "Een getal ging boven een waarde"
+            },
+            "titleFormatted": {
+              "en": "[[stat]] went above [[value]]",
+              "nl": "[[stat]] ging boven [[value]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "dropdown",
+                "name": "stat",
+                "values": [
+                  {
+                    "id": "idleMinutes",
+                    "title": {
+                      "en": "Idle time (min)",
+                      "nl": "Inactief (min)"
+                    }
+                  },
+                  {
+                    "id": "cpuPercent",
+                    "title": {
+                      "en": "CPU usage (%)",
+                      "nl": "CPU-gebruik (%)"
+                    }
+                  },
+                  {
+                    "id": "memoryPercent",
+                    "title": {
+                      "en": "Memory usage (%)",
+                      "nl": "Geheugengebruik (%)"
+                    }
+                  },
+                  {
+                    "id": "diskFreeGB",
+                    "title": {
+                      "en": "Free disk space (GB)",
+                      "nl": "Vrije schijfruimte (GB)"
+                    }
+                  },
+                  {
+                    "id": "uptimeHours",
+                    "title": {
+                      "en": "Uptime (h)",
+                      "nl": "Actieve tijd (u)"
+                    }
+                  },
+                  {
+                    "id": "batteryPercent",
+                    "title": {
+                      "en": "Battery level (%)",
+                      "nl": "Batterijniveau (%)"
+                    }
+                  },
+                  {
+                    "id": "volumePercent",
+                    "title": {
+                      "en": "Volume (%)",
+                      "nl": "Volume (%)"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "number",
+                "name": "value",
+                "placeholder": {
+                  "en": "Value",
+                  "nl": "Waarde"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_number_below",
+            "title": {
+              "en": "A number went below a value",
+              "nl": "Een getal ging onder een waarde"
+            },
+            "titleFormatted": {
+              "en": "[[stat]] went below [[value]]",
+              "nl": "[[stat]] ging onder [[value]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "dropdown",
+                "name": "stat",
+                "values": [
+                  {
+                    "id": "idleMinutes",
+                    "title": {
+                      "en": "Idle time (min)",
+                      "nl": "Inactief (min)"
+                    }
+                  },
+                  {
+                    "id": "cpuPercent",
+                    "title": {
+                      "en": "CPU usage (%)",
+                      "nl": "CPU-gebruik (%)"
+                    }
+                  },
+                  {
+                    "id": "memoryPercent",
+                    "title": {
+                      "en": "Memory usage (%)",
+                      "nl": "Geheugengebruik (%)"
+                    }
+                  },
+                  {
+                    "id": "diskFreeGB",
+                    "title": {
+                      "en": "Free disk space (GB)",
+                      "nl": "Vrije schijfruimte (GB)"
+                    }
+                  },
+                  {
+                    "id": "uptimeHours",
+                    "title": {
+                      "en": "Uptime (h)",
+                      "nl": "Actieve tijd (u)"
+                    }
+                  },
+                  {
+                    "id": "batteryPercent",
+                    "title": {
+                      "en": "Battery level (%)",
+                      "nl": "Batterijniveau (%)"
+                    }
+                  },
+                  {
+                    "id": "volumePercent",
+                    "title": {
+                      "en": "Volume (%)",
+                      "nl": "Volume (%)"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "number",
+                "name": "value",
+                "placeholder": {
+                  "en": "Value",
+                  "nl": "Waarde"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_number_changed",
+            "title": {
+              "en": "A number changed",
+              "nl": "Een getal veranderde"
+            },
+            "titleFormatted": {
+              "en": "[[stat]] changed",
+              "nl": "[[stat]] veranderde"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "dropdown",
+                "name": "stat",
+                "values": [
+                  {
+                    "id": "idleMinutes",
+                    "title": {
+                      "en": "Idle time (min)",
+                      "nl": "Inactief (min)"
+                    }
+                  },
+                  {
+                    "id": "cpuPercent",
+                    "title": {
+                      "en": "CPU usage (%)",
+                      "nl": "CPU-gebruik (%)"
+                    }
+                  },
+                  {
+                    "id": "memoryPercent",
+                    "title": {
+                      "en": "Memory usage (%)",
+                      "nl": "Geheugengebruik (%)"
+                    }
+                  },
+                  {
+                    "id": "diskFreeGB",
+                    "title": {
+                      "en": "Free disk space (GB)",
+                      "nl": "Vrije schijfruimte (GB)"
+                    }
+                  },
+                  {
+                    "id": "uptimeHours",
+                    "title": {
+                      "en": "Uptime (h)",
+                      "nl": "Actieve tijd (u)"
+                    }
+                  },
+                  {
+                    "id": "batteryPercent",
+                    "title": {
+                      "en": "Battery level (%)",
+                      "nl": "Batterijniveau (%)"
+                    }
+                  },
+                  {
+                    "id": "volumePercent",
+                    "title": {
+                      "en": "Volume (%)",
+                      "nl": "Volume (%)"
+                    }
+                  }
+                ]
+              }
+            ],
+            "tokens": [
+              {
+                "name": "value",
+                "type": "number",
+                "title": {
+                  "en": "Value",
+                  "nl": "Waarde"
+                },
+                "example": 12
+              }
+            ]
+          },
+          {
+            "id": "mac_power_connected",
+            "title": {
+              "en": "Power adapter connected",
+              "nl": "Netstroom aangesloten"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_power_disconnected",
+            "title": {
+              "en": "Power adapter disconnected",
+              "nl": "Netstroom losgekoppeld"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_question_answered",
+            "title": {
+              "en": "A question was answered",
+              "nl": "Een vraag is beantwoord"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "question",
+                "type": "string",
+                "title": {
+                  "en": "Question",
+                  "nl": "Vraag"
+                },
+                "example": {
+                  "en": "Switch off the socket?",
+                  "nl": "Stopcontact uitschakelen?"
+                }
+              },
+              {
+                "name": "answer",
+                "type": "string",
+                "title": {
+                  "en": "Answer",
+                  "nl": "Antwoord"
+                },
+                "example": {
+                  "en": "Yes",
+                  "nl": "Ja"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_unlocked",
+            "title": {
+              "en": "Mac was unlocked",
+              "nl": "Mac werd ontgrendeld"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_woke",
+            "title": {
+              "en": "Mac woke up",
+              "nl": "Mac werd wakker"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "mac_app_is",
+            "title": {
+              "en": "An app !{{is|isn't}} in the foreground",
+              "nl": "Een app !{{is|is niet}} op de voorgrond"
+            },
+            "titleFormatted": {
+              "en": "[[app]] !{{is|isn't}} in the foreground",
+              "nl": "[[app]] !{{is|is niet}} op de voorgrond"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "app",
+                "placeholder": {
+                  "en": "Name or bundle identifier",
+                  "nl": "Naam of bundel-ID"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_audio_output_is",
+            "title": {
+              "en": "The audio output !{{is|isn't}} a device",
+              "nl": "De geluidsuitvoer !{{is|is niet}} een apparaat"
+            },
+            "titleFormatted": {
+              "en": "The audio output !{{is|isn't}} [[name]]",
+              "nl": "De geluidsuitvoer !{{is|is niet}} [[name]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "name",
+                "placeholder": {
+                  "en": "Name of the audio output",
+                  "nl": "Naam van de geluidsuitvoer"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_low_power_is_on",
+            "title": {
+              "en": "Low Power Mode !{{is|isn't}} on",
+              "nl": "Energiebesparingsmodus !{{is|is niet}} ingeschakeld"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_microphone_in_use",
+            "title": {
+              "en": "Microphone !{{is|isn't}} in use",
+              "nl": "Microfoon !{{is|is niet}} in gebruik"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_network_is",
+            "title": {
+              "en": "The network !{{is|isn't}} a type",
+              "nl": "Het netwerk !{{is|is niet}} een type"
+            },
+            "titleFormatted": {
+              "en": "The network !{{is|isn't}} [[type]]",
+              "nl": "Het netwerk !{{is|is niet}} [[type]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "dropdown",
+                "name": "type",
+                "values": [
+                  {
+                    "id": "wifi",
+                    "title": {
+                      "en": "Wi-Fi",
+                      "nl": "Wifi"
+                    }
+                  },
+                  {
+                    "id": "ethernet",
+                    "title": {
+                      "en": "Ethernet",
+                      "nl": "Ethernet"
+                    }
+                  },
+                  {
+                    "id": "other",
+                    "title": {
+                      "en": "Other",
+                      "nl": "Anders"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mac_number_is_above",
+            "title": {
+              "en": "A number !{{is|isn't}} above a value",
+              "nl": "Een getal !{{is|is niet}} boven een waarde"
+            },
+            "titleFormatted": {
+              "en": "[[stat]] !{{is|isn't}} above [[value]]",
+              "nl": "[[stat]] !{{is|is niet}} boven [[value]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "dropdown",
+                "name": "stat",
+                "values": [
+                  {
+                    "id": "idleMinutes",
+                    "title": {
+                      "en": "Idle time (min)",
+                      "nl": "Inactief (min)"
+                    }
+                  },
+                  {
+                    "id": "cpuPercent",
+                    "title": {
+                      "en": "CPU usage (%)",
+                      "nl": "CPU-gebruik (%)"
+                    }
+                  },
+                  {
+                    "id": "memoryPercent",
+                    "title": {
+                      "en": "Memory usage (%)",
+                      "nl": "Geheugengebruik (%)"
+                    }
+                  },
+                  {
+                    "id": "diskFreeGB",
+                    "title": {
+                      "en": "Free disk space (GB)",
+                      "nl": "Vrije schijfruimte (GB)"
+                    }
+                  },
+                  {
+                    "id": "uptimeHours",
+                    "title": {
+                      "en": "Uptime (h)",
+                      "nl": "Actieve tijd (u)"
+                    }
+                  },
+                  {
+                    "id": "batteryPercent",
+                    "title": {
+                      "en": "Battery level (%)",
+                      "nl": "Batterijniveau (%)"
+                    }
+                  },
+                  {
+                    "id": "volumePercent",
+                    "title": {
+                      "en": "Volume (%)",
+                      "nl": "Volume (%)"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "number",
+                "name": "value",
+                "placeholder": {
+                  "en": "Value",
+                  "nl": "Waarde"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_status_is",
+            "title": {
+              "en": "Status !{{is|isn't}}",
+              "nl": "Status !{{is|is niet}}"
+            },
+            "titleFormatted": {
+              "en": "Status !{{is|isn't}} [[status]]",
+              "nl": "Status !{{is|is niet}} [[status]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "dropdown",
+                "name": "status",
+                "values": [
+                  {
+                    "id": "asleep",
+                    "title": {
+                      "en": "Asleep",
+                      "nl": "Slaapt"
+                    }
+                  },
+                  {
+                    "id": "locked",
+                    "title": {
+                      "en": "Locked",
+                      "nl": "Vergrendeld"
+                    }
+                  },
+                  {
+                    "id": "unlocked",
+                    "title": {
+                      "en": "Unlocked",
+                      "nl": "Ontgrendeld"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "mac_allow_sleep",
+            "title": {
+              "en": "Let the Mac sleep again",
+              "nl": "Laat de Mac weer slapen"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_ask",
+            "title": {
+              "en": "Ask a question",
+              "nl": "Stel een vraag"
+            },
+            "titleFormatted": {
+              "en": "Ask [[question]] with answers [[answer1]] and [[answer2]]",
+              "nl": "Vraag [[question]] met antwoorden [[answer1]] en [[answer2]]"
+            },
+            "hint": {
+              "en": "Shows the question with two buttons on the Mac. An empty answer becomes Yes or No. Use the card \"was chosen for\" to react to the answer.",
+              "nl": "Toont de vraag met twee knoppen op de Mac. Een leeg antwoord wordt Ja of Nee. Gebruik de kaart \"is gekozen voor\" om op het antwoord te reageren."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "question",
+                "placeholder": {
+                  "en": "Question",
+                  "nl": "Vraag"
+                }
+              },
+              {
+                "type": "text",
+                "name": "answer1",
+                "placeholder": {
+                  "en": "Yes",
+                  "nl": "Ja"
+                },
+                "required": false
+              },
+              {
+                "type": "text",
+                "name": "answer2",
+                "placeholder": {
+                  "en": "No",
+                  "nl": "Nee"
+                },
+                "required": false
+              }
+            ]
+          },
+          {
+            "id": "mac_ask_wait",
+            "title": {
+              "en": "Ask a question and wait for the answer",
+              "nl": "Stel een vraag en wacht op het antwoord"
+            },
+            "titleFormatted": {
+              "en": "Ask [[question]] with answers [[answer1]] and [[answer2]], and wait at most [[seconds]] seconds for the answer",
+              "nl": "Vraag [[question]] met antwoorden [[answer1]] en [[answer2]], en wacht hoogstens [[seconds]] seconden op het antwoord"
+            },
+            "hint": {
+              "en": "Shows the question with two buttons on the Mac and waits until one is pressed, for 75 seconds at most. The cards after this one can use the answer as a tag. When nobody answers in time, the question disappears from the Mac and this card fails. To wait longer, use the card \"Ask a question\" and react with a When card. An empty answer becomes Yes or No.",
+              "nl": "Toont de vraag met twee knoppen op de Mac en wacht tot er een is ingedrukt, hoogstens 75 seconden. De kaarten na deze kunnen het antwoord als tag gebruiken. Als niemand op tijd antwoordt, verdwijnt de vraag van de Mac en mislukt deze kaart. Wil je langer wachten, gebruik dan de kaart \"Stel een vraag\" en reageer met een Als-kaart. Een leeg antwoord wordt Ja of Nee."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "question",
+                "placeholder": {
+                  "en": "Question",
+                  "nl": "Vraag"
+                }
+              },
+              {
+                "type": "text",
+                "name": "answer1",
+                "placeholder": {
+                  "en": "Yes",
+                  "nl": "Ja"
+                },
+                "required": false
+              },
+              {
+                "type": "text",
+                "name": "answer2",
+                "placeholder": {
+                  "en": "No",
+                  "nl": "Nee"
+                },
+                "required": false
+              },
+              {
+                "type": "number",
+                "name": "seconds",
+                "min": 10,
+                "max": 75,
+                "step": 5,
+                "placeholder": {
+                  "en": "60",
+                  "nl": "60"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "answer",
+                "type": "string",
+                "title": {
+                  "en": "Answer",
+                  "nl": "Antwoord"
+                },
+                "example": {
+                  "en": "Yes",
+                  "nl": "Ja"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_display_off",
+            "title": {
+              "en": "Turn the display off",
+              "nl": "Zet het beeldscherm uit"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_keep_awake",
+            "title": {
+              "en": "Keep awake",
+              "nl": "Houd wakker"
+            },
+            "titleFormatted": {
+              "en": "Keep awake for [[minutes]] minutes",
+              "nl": "Houd wakker gedurende [[minutes]] minuten"
+            },
+            "hint": {
+              "en": "Keeps the Mac from going to sleep by itself. The display may still switch off.",
+              "nl": "Voorkomt dat de Mac vanzelf in slaap valt. Het beeldscherm kan nog wel uitgaan."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "number",
+                "name": "minutes",
+                "min": 1,
+                "max": 720,
+                "step": 1,
+                "placeholder": {
+                  "en": "60",
+                  "nl": "60"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_menu_bar_clear",
+            "title": {
+              "en": "Clear the menu bar text",
+              "nl": "Wis de tekst in de menubalk"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_menu_bar_text",
+            "title": {
+              "en": "Show text in the menu bar",
+              "nl": "Toon tekst in de menubalk"
+            },
+            "titleFormatted": {
+              "en": "Show [[text]] in the menu bar",
+              "nl": "Toon [[text]] in de menubalk"
+            },
+            "hint": {
+              "en": "Stays until a flow clears it or someone clicks it. Longer than 40 characters is cut.",
+              "nl": "Blijft staan tot een flow de tekst wist of iemand erop klikt. Langer dan 40 tekens wordt afgekapt."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "text",
+                "placeholder": {
+                  "en": "Text",
+                  "nl": "Tekst"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_mute",
+            "title": {
+              "en": "Mute",
+              "nl": "Demp het geluid"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_notify",
+            "title": {
+              "en": "Show a notification",
+              "nl": "Toon een melding"
+            },
+            "titleFormatted": {
+              "en": "Show the notification [[title]] [[text]]",
+              "nl": "Toon de melding [[title]] [[text]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "title",
+                "placeholder": {
+                  "en": "Title",
+                  "nl": "Titel"
+                }
+              },
+              {
+                "type": "text",
+                "name": "text",
+                "placeholder": {
+                  "en": "Text",
+                  "nl": "Tekst"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_open_app",
+            "title": {
+              "en": "Open an app",
+              "nl": "Open een app"
+            },
+            "titleFormatted": {
+              "en": "Open the app [[app]]",
+              "nl": "Open de app [[app]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "app",
+                "placeholder": {
+                  "en": "Name or bundle identifier",
+                  "nl": "Naam of bundel-ID"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_open_website",
+            "title": {
+              "en": "Open a website",
+              "nl": "Open een website"
+            },
+            "titleFormatted": {
+              "en": "Open the website [[url]]",
+              "nl": "Open de website [[url]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "url",
+                "placeholder": {
+                  "en": "example.com",
+                  "nl": "example.com"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_play_sound",
+            "title": {
+              "en": "Play a sound",
+              "nl": "Speel een geluid af"
+            },
+            "titleFormatted": {
+              "en": "Play the sound [[sound]]",
+              "nl": "Speel het geluid [[sound]] af"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "dropdown",
+                "name": "sound",
+                "values": [
+                  {
+                    "id": "Basso",
+                    "title": {
+                      "en": "Basso",
+                      "nl": "Basso"
+                    }
+                  },
+                  {
+                    "id": "Blow",
+                    "title": {
+                      "en": "Blow",
+                      "nl": "Blow"
+                    }
+                  },
+                  {
+                    "id": "Bottle",
+                    "title": {
+                      "en": "Bottle",
+                      "nl": "Bottle"
+                    }
+                  },
+                  {
+                    "id": "Frog",
+                    "title": {
+                      "en": "Frog",
+                      "nl": "Frog"
+                    }
+                  },
+                  {
+                    "id": "Funk",
+                    "title": {
+                      "en": "Funk",
+                      "nl": "Funk"
+                    }
+                  },
+                  {
+                    "id": "Glass",
+                    "title": {
+                      "en": "Glass",
+                      "nl": "Glass"
+                    }
+                  },
+                  {
+                    "id": "Hero",
+                    "title": {
+                      "en": "Hero",
+                      "nl": "Hero"
+                    }
+                  },
+                  {
+                    "id": "Morse",
+                    "title": {
+                      "en": "Morse",
+                      "nl": "Morse"
+                    }
+                  },
+                  {
+                    "id": "Ping",
+                    "title": {
+                      "en": "Ping",
+                      "nl": "Ping"
+                    }
+                  },
+                  {
+                    "id": "Pop",
+                    "title": {
+                      "en": "Pop",
+                      "nl": "Pop"
+                    }
+                  },
+                  {
+                    "id": "Purr",
+                    "title": {
+                      "en": "Purr",
+                      "nl": "Purr"
+                    }
+                  },
+                  {
+                    "id": "Sosumi",
+                    "title": {
+                      "en": "Sosumi",
+                      "nl": "Sosumi"
+                    }
+                  },
+                  {
+                    "id": "Submarine",
+                    "title": {
+                      "en": "Submarine",
+                      "nl": "Submarine"
+                    }
+                  },
+                  {
+                    "id": "Tink",
+                    "title": {
+                      "en": "Tink",
+                      "nl": "Tink"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mac_say",
+            "title": {
+              "en": "Say something",
+              "nl": "Zeg iets"
+            },
+            "titleFormatted": {
+              "en": "Say [[text]]",
+              "nl": "Zeg [[text]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "text",
+                "name": "text",
+                "placeholder": {
+                  "en": "Dinner is ready",
+                  "nl": "Het eten is klaar"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mac_screensaver",
+            "title": {
+              "en": "Start the screensaver",
+              "nl": "Start de schermbeveiliging"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          },
+          {
+            "id": "mac_set_volume",
+            "title": {
+              "en": "Set the volume",
+              "nl": "Stel het volume in"
+            },
+            "titleFormatted": {
+              "en": "Set the volume to [[percent]]",
+              "nl": "Zet het volume op [[percent]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              },
+              {
+                "type": "range",
+                "name": "percent",
+                "min": 0,
+                "max": 100,
+                "step": 1,
+                "label": "%",
+                "labelDecimals": 0
+              }
+            ]
+          },
+          {
+            "id": "mac_unmute",
+            "title": {
+              "en": "Unmute",
+              "nl": "Zet het geluid weer aan"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=mac"
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": {
+        "mac": {
+          "name": {
+            "en": "Mac",
+            "nl": "Mac"
+          },
+          "height": 148,
+          "devices": {
+            "type": "app",
+            "singular": true
+          },
+          "settings": [],
+          "api": {
+            "getMac": {
+              "method": "GET",
+              "path": "/:deviceId"
+            }
+          },
+          "id": "mac",
+          "previewDark": "https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/widgets/mac/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/widgets/mac/preview-light.png"
+        }
+      },
+      "screensavers": [],
+      "homeyCommunityTopicId": null,
+      "state": "live",
+      "stateChangedAt": "2026-12-03T15:11:10.914Z",
+      "bugs": null,
+      "homepage": null,
+      "support": "https://feedback.homebar.pro/",
+      "source": null,
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "New store image and tagline, and a support link.",
+        "nl": "Nieuwe winkelafbeelding en slogan, en een supportlink."
+      },
+      "compatibility": ">=12.3.0",
+      "tags": null,
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "1.0.4",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "6946f6102f0b99832c02712a",
+      "type": "user",
+      "userId": "6442272f0a69b20b7b510029",
+      "name": "Tim Broddin",
+      "verified": false
+    },
+    "communityTopicId": null
+  },
+  {
+    "id": "nl.drufireplace",
+    "rating": null,
+    "liveBuild": {
+      "id": 8,
+      "name": {
+        "en": "Dru Fireplace",
+        "nl": "Dru Haard"
+      },
+      "version": "1.0.17",
+      "readme": {
+        "en": "Control your Dru gas fireplace from Homey. Ignite it with a safe slide-and-hold on the dashboard widget, turn it off with one tap, and set the flame height, second burner and Eco wave from the widget, the device page or your own Flows. Homey also shows the room temperature, pilot flame and fault codes.\n\nThe app finds the Dru gateway (the box the Dru app connects to) on your network automatically. It is tested with a Dru Maestro and is not made by or affiliated with Dru.\n",
+        "nl": "Bedien je Dru gashaard vanuit Homey. Ontsteek hem veilig met schuiven en vasthouden op de dashboardwidget, zet hem met één tik uit en stel vlamhoogte, tweede brander en Eco wave in via de widget, de apparaatpagina of je eigen Flows. Homey toont ook de kamertemperatuur, waakvlam en storingscodes.\n\nDe app vindt de Dru gateway (het kastje waar de Dru app mee verbindt) automatisch op je netwerk. Getest met een Dru Maestro. Deze app is niet gemaakt door of verbonden aan Dru.\n"
+      },
+      "description": {
+        "en": "Light your gas fireplace safely with one slide",
+        "nl": "Je gashaard veilig ontsteken met één schuif"
+      },
+      "category": "climate",
+      "brandColor": "#E8202F",
+      "icon": "https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/assets/images/large.png",
+      "drivers": [
+        {
+          "id": "dru",
+          "name": {
+            "en": "Dru fireplace",
+            "nl": "Dru gashaard"
+          },
+          "class": "heater",
+          "capabilities": [
+            "onoff",
+            "ignite_armed",
+            "dim",
+            "burner2",
+            "eco_wave",
+            "button.full_off",
+            "measure_temperature",
+            "pilot_flame",
+            "alarm_generic",
+            "fault_code",
+            "signal_strength",
+            "status_raw"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "uiQuickAction": true,
+              "title": {
+                "en": "Fireplace",
+                "nl": "Haard"
+              }
+            },
+            "dim": {
+              "title": {
+                "en": "Flame height",
+                "nl": "Vlamhoogte"
+              }
+            },
+            "button.full_off": {
+              "uiQuickAction": false,
+              "title": {
+                "en": "Completely off (incl. pilot)",
+                "nl": "Helemaal uit (incl. waakvlam)"
+              }
+            },
+            "alarm_generic": {
+              "title": {
+                "en": "Fault",
+                "nl": "Storing"
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/drivers/dru/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/drivers/dru/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/drivers/dru/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "gateway_unreachable",
+            "title": {
+              "en": "The gateway is unreachable",
+              "nl": "De gateway is niet bereikbaar"
+            },
+            "hint": {
+              "en": "Fires after 5 minutes without contact, then every 30 minutes while it stays offline. The gateway sometimes hangs and only recovers after a power cycle: use this to switch a smart plug off and on.",
+              "nl": "Gaat af na 5 minuten zonder contact, daarna elke 30 minuten zolang hij offline blijft. De gateway loopt soms vast en herstelt pas na stroom eraf en erop: gebruik dit om een slimme stekker uit en aan te zetten."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "burner2_on",
+            "title": {
+              "en": "Second burner is !{{on|off}}",
+              "nl": "Tweede brander is !{{aan|uit}}"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              }
+            ]
+          },
+          {
+            "id": "eco_wave_on",
+            "title": {
+              "en": "Eco wave is !{{on|off}}",
+              "nl": "Eco wave is !{{aan|uit}}"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              }
+            ]
+          },
+          {
+            "id": "pilot_on",
+            "title": {
+              "en": "Pilot flame is !{{on|off}}",
+              "nl": "Waakvlam is !{{aan|uit}}"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "ignite",
+            "title": {
+              "en": "Ignite the fireplace",
+              "nl": "Haard ontsteken"
+            },
+            "hint": {
+              "en": "Starts the fireplace without the unlock step. Only use in flows you trust.",
+              "nl": "Start de haard zonder vrijgeven. Gebruik alleen in flows die je vertrouwt."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              }
+            ]
+          },
+          {
+            "id": "turn_off",
+            "title": {
+              "en": "Turn off (pilot stays on)",
+              "nl": "Uitzetten (waakvlam blijft aan)"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              }
+            ]
+          },
+          {
+            "id": "full_off",
+            "title": {
+              "en": "Turn completely off",
+              "nl": "Helemaal uitzetten"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              }
+            ]
+          },
+          {
+            "id": "set_burner2",
+            "title": {
+              "en": "Set second burner",
+              "nl": "Tweede brander instellen"
+            },
+            "titleFormatted": {
+              "en": "Turn second burner [[state]]",
+              "nl": "Tweede brander [[state]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              },
+              {
+                "type": "dropdown",
+                "name": "state",
+                "values": [
+                  {
+                    "id": "on",
+                    "label": {
+                      "en": "on",
+                      "nl": "aan"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "label": {
+                      "en": "off",
+                      "nl": "uit"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_eco_wave",
+            "title": {
+              "en": "Set eco wave",
+              "nl": "Eco wave instellen"
+            },
+            "titleFormatted": {
+              "en": "Turn eco wave [[state]]",
+              "nl": "Eco wave [[state]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              },
+              {
+                "type": "dropdown",
+                "name": "state",
+                "values": [
+                  {
+                    "id": "on",
+                    "label": {
+                      "en": "on",
+                      "nl": "aan"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "label": {
+                      "en": "off",
+                      "nl": "uit"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_flame",
+            "title": {
+              "en": "Set flame height",
+              "nl": "Vlamhoogte instellen"
+            },
+            "titleFormatted": {
+              "en": "Set flame height to [[height]] %",
+              "nl": "Vlamhoogte op [[height]] %"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dru"
+              },
+              {
+                "type": "range",
+                "name": "height",
+                "min": 0,
+                "max": 100,
+                "step": 5,
+                "label": "%",
+                "labelDecimals": 0
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": {
+        "ignite": {
+          "id": "ignite",
+          "settings": [],
+          "name": {
+            "en": "Fireplace",
+            "nl": "Haard"
+          },
+          "height": 180,
+          "api": {
+            "state": {
+              "method": "GET",
+              "path": "/state"
+            },
+            "ignite": {
+              "method": "POST",
+              "path": "/ignite"
+            },
+            "off": {
+              "method": "POST",
+              "path": "/off"
+            },
+            "set": {
+              "method": "POST",
+              "path": "/set"
+            }
+          },
+          "previewDark": "https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/widgets/ignite/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/widgets/ignite/preview-light.png"
+        }
+      },
+      "screensavers": [],
+      "homeyCommunityTopicId": 162419,
+      "state": "live",
+      "stateChangedAt": "2026-12-03T12:24:54.153Z",
+      "bugs": "https://github.com/elmarkou/homey-dru-fireplace/issues",
+      "homepage": null,
+      "support": "https://github.com/elmarkou/homey-dru-fireplace/issues",
+      "source": "https://github.com/elmarkou/homey-dru-fireplace",
+      "contributors": {
+        "developers": [
+          {
+            "name": "Arno van Beek"
+          }
+        ],
+        "translators": []
+      },
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "Ignores one-off wrong readings from the gateway (eco wave, pilot flame and alarm no longer flip on and off at night). Clear error message when the fireplace does not respond.",
+        "nl": "Negeert losse foute metingen van de gateway (eco wave, waakvlam en alarm springen 's nachts niet meer aan en uit). Duidelijke foutmelding als de haard niet reageert."
+      },
+      "compatibility": ">=12.3.0",
+      "tags": {
+        "en": [
+          "Dru",
+          "Maestro",
+          "fireplace",
+          "gas fireplace",
+          "gas fire",
+          "eco wave",
+          "modbus"
+        ],
+        "nl": [
+          "Dru",
+          "Maestro",
+          "haard",
+          "gashaard",
+          "sfeerhaard",
+          "eco wave",
+          "modbus"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "1.0.17",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "606c2d7950eb3175ac3d0249",
+      "type": "user",
+      "userId": "60478c043ddc230c1316137f",
+      "name": "Elmar Kouwenhoven",
+      "verified": false
+    },
+    "communityTopicId": 162419
+  },
+  {
+    "id": "com.virtualblinds",
+    "rating": null,
+    "liveBuild": {
+      "id": 1,
+      "name": {
+        "en": "Virtual Blinds"
+      },
+      "version": "0.3.2",
+      "readme": {
+        "en": "One relay opens your window or gate. The other closes it. Virtual Blinds combines both into a single device in Homey. Open, close, stop, or set an opening percentage directly in Homey or with a Flow.\n\nSelect the two relay outputs you already use and enter the full travel time in each direction. The app uses those times to estimate position. It works with motorized windows, blinds, shutters, and compatible gates whose drive stops when the active relay switches off.\n"
+      },
+      "description": {
+        "en": "Combine two relays into one virtual controller"
+      },
+      "category": "tools",
+      "brandColor": "#2c7be5",
+      "icon": "https://apps.homeycdn.net/app/com.virtualblinds/1/71c54915-fc08-4ba6-a8e3-dba28a61b8b7/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.virtualblinds/1/71c54915-fc08-4ba6-a8e3-dba28a61b8b7/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.virtualblinds/1/71c54915-fc08-4ba6-a8e3-dba28a61b8b7/assets/images/large.png",
+      "drivers": [
+        {
+          "id": "blinds",
+          "name": {
+            "en": "Virtual Blind"
+          },
+          "class": "windowcoverings",
+          "capabilities": [
+            "windowcoverings_set",
+            "windowcoverings_state",
+            "last_calibrated",
+            "button.recalibrate"
+          ],
+          "capabilitiesOptions": {
+            "button.recalibrate": {
+              "maintenanceAction": true,
+              "title": {
+                "en": "Recalibrate now"
+              },
+              "desc": {
+                "en": "Close the blind with overrun and reset the position to 0%."
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.virtualblinds/1/71c54915-fc08-4ba6-a8e3-dba28a61b8b7/drivers/blinds/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.virtualblinds/1/71c54915-fc08-4ba6-a8e3-dba28a61b8b7/drivers/blinds/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.virtualblinds/1/71c54915-fc08-4ba6-a8e3-dba28a61b8b7/drivers/blinds/assets/icon.svg",
+          "connectivity": null
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "position_changed",
+            "title": {
+              "en": "Virtual blind position changed"
+            },
+            "hint": {
+              "en": "Runs only when the saved position changes. The Position tag is a whole percentage from 0 to 100."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "position",
+                "type": "number",
+                "title": {
+                  "en": "Position"
+                },
+                "example": {
+                  "en": "42"
+                }
+              }
+            ]
+          },
+          {
+            "id": "calibrated",
+            "title": {
+              "en": "Virtual blind calibrated"
+            },
+            "hint": {
+              "en": "Runs when the blind completes calibration. The Position tag is 0 when fully closed and 100 when fully open."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "timestamp",
+                "type": "string",
+                "title": {
+                  "en": "Timestamp"
+                },
+                "example": {
+                  "en": "2026-05-02T08:17:08.741Z"
+                }
+              },
+              {
+                "name": "position",
+                "type": "number",
+                "title": {
+                  "en": "Position"
+                },
+                "example": {
+                  "en": "100"
+                }
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "position_greater_than",
+            "title": {
+              "en": "Position is greater than..."
+            },
+            "titleFormatted": {
+              "en": "Position is greater than [[position]]%"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              },
+              {
+                "type": "number",
+                "name": "position",
+                "title": {
+                  "en": "Position"
+                },
+                "min": 0,
+                "max": 100,
+                "step": 1,
+                "placeholder": {
+                  "en": "50"
+                }
+              }
+            ]
+          },
+          {
+            "id": "position_less_than",
+            "title": {
+              "en": "Position is less than..."
+            },
+            "titleFormatted": {
+              "en": "Position is less than [[position]]%"
+            },
+            "hint": {
+              "en": "Compares the estimated position in whole percentages. Enter 1% to check for a fully closed position of 0%."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              },
+              {
+                "type": "number",
+                "name": "position",
+                "title": {
+                  "en": "Position"
+                },
+                "min": 0,
+                "max": 100,
+                "step": 1,
+                "placeholder": {
+                  "en": "50"
+                }
+              }
+            ]
+          },
+          {
+            "id": "is_moving",
+            "title": {
+              "en": "Is moving"
+            },
+            "hint": {
+              "en": "Checks for movement in either direction. To check whether the blind is open or closed, use a position condition."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "set_position",
+            "title": {
+              "en": "Set position..."
+            },
+            "titleFormatted": {
+              "en": "Set position to [[position]]%"
+            },
+            "hint": {
+              "en": "Set a target from 0% (fully closed) to 100% (fully open). Repeating a saved target of 0% or 100% leaves the blind still. To move it to that end again, use 'Calibrate closed' or 'Calibrate open'."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              },
+              {
+                "type": "number",
+                "name": "position",
+                "title": {
+                  "en": "Position"
+                },
+                "min": 0,
+                "max": 100,
+                "step": 1,
+                "placeholder": {
+                  "en": "50"
+                }
+              }
+            ]
+          },
+          {
+            "id": "calibrate_closed",
+            "title": {
+              "en": "Calibrate closed"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              }
+            ]
+          },
+          {
+            "id": "calibrate_open",
+            "title": {
+              "en": "Calibrate open"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              }
+            ]
+          },
+          {
+            "id": "calibrate_nearest",
+            "title": {
+              "en": "Calibrate nearest end"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              }
+            ]
+          },
+          {
+            "id": "stop_movement",
+            "title": {
+              "en": "Stop movement"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=blinds"
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": null,
+      "state": "live",
+      "stateChangedAt": "2026-12-03T16:01:54.195Z",
+      "bugs": null,
+      "homepage": null,
+      "support": "mailto:dmitry.a.moudraninets@gmail.com",
+      "source": null,
+      "contributors": null,
+      "contributing": null,
+      "permissions": [
+        "homey:manager:api"
+      ],
+      "apiScopes": null,
+      "changelog": {
+        "en": "First public release. Combine two relay outputs into one Homey device to open, close, stop, or set an estimated opening percentage from Homey or a Flow."
+      },
+      "compatibility": ">=12.9.0",
+      "tags": {
+        "en": [
+          "blinds",
+          "shades",
+          "relay",
+          "position"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "0.3.2",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "65c34eece0e2f4047635e444",
+      "type": "user",
+      "userId": "659bb1898c4a4895ddf0ef97",
+      "name": "Dmitrii M",
+      "verified": false
+    },
+    "communityTopicId": null
+  }
+]
