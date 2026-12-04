@@ -1,1 +1,371 @@
-[]
+[
+  {
+    "id": "nl.doorcy",
+    "rating": null,
+    "liveBuild": {
+      "id": 1,
+      "name": {
+        "en": "Doorcy",
+        "nl": "Doorcy"
+      },
+      "version": "0.4.0",
+      "readme": {
+        "en": "Doorcy lets you control your Doorcy scenes and relays straight from Homey. Pair your Doorcy account and every scene or relay on it shows up as a switch, ready to combine with the rest of your smart home in Homey flows.\n\nTurn a scene on or off by hand, or trigger it automatically from any other device or condition in your home — the app keeps your Doorcy account and Homey in sync in the background, so what you see in Homey always matches the real state of your Doorcy installation.\n"
+      },
+      "description": {
+        "en": "Let your Doorcy installation work together with your smart home",
+        "nl": "Laat je Doorcy-installatie samenwerken met je slimme huis"
+      },
+      "category": "security",
+      "brandColor": "#65C6E4",
+      "icon": "https://apps.homeycdn.net/app/nl.doorcy/1/844a3159-5468-4b59-b746-7d7d449ff135/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/nl.doorcy/1/844a3159-5468-4b59-b746-7d7d449ff135/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/nl.doorcy/1/844a3159-5468-4b59-b746-7d7d449ff135/assets/images/large.png",
+      "drivers": [
+        {
+          "id": "scene",
+          "name": {
+            "en": "Doorcy Scene",
+            "nl": "Doorcy Scene"
+          },
+          "class": "socket",
+          "capabilities": [
+            "onoff"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/nl.doorcy/1/844a3159-5468-4b59-b746-7d7d449ff135/drivers/scene/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/nl.doorcy/1/844a3159-5468-4b59-b746-7d7d449ff135/drivers/scene/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "cloud"
+          ],
+          "icon": "https://apps.homeycdn.net/app/nl.doorcy/1/844a3159-5468-4b59-b746-7d7d449ff135/drivers/scene/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "scene_started",
+            "title": {
+              "en": "Scene has started",
+              "nl": "Scene is gestart"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=scene"
+              }
+            ]
+          }
+        ],
+        "conditions": null,
+        "actions": [
+          {
+            "id": "start_scene",
+            "title": {
+              "en": "Start scene",
+              "nl": "Start scene"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=scene"
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": null,
+      "state": "live",
+      "stateChangedAt": "2026-12-04T13:20:11.151Z",
+      "bugs": null,
+      "homepage": "https://doorcy.nl",
+      "support": "mailto:support@doorcy.nl",
+      "source": null,
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "Sign in again after an expired session, from device repair or app settings.",
+        "nl": "Opnieuw inloggen na een verlopen sessie, via apparaat repareren of de app-instellingen."
+      },
+      "compatibility": ">=5.0.0",
+      "tags": null,
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "0.4.0",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "6a97ebd0336db3df05abb1ba",
+      "type": "user",
+      "userId": "594e5ce3ac67b8100d76ff09",
+      "name": "Rob Groenendaal",
+      "verified": false
+    },
+    "communityTopicId": null
+  },
+  {
+    "id": "app.ablago.clients.homey",
+    "rating": null,
+    "liveBuild": {
+      "id": 3,
+      "name": {
+        "en": "Ablago",
+        "de": "Ablago"
+      },
+      "version": "1.3.1",
+      "readme": {
+        "en": "Ablago is your own document archive for your home and small businesses. It runs on your own hardware, on a NAS, a small computer or with a hosting provider of your choice, and your documents stay with you. Scan letters or drop in PDFs: Ablago reads the text, recognises senders and deadlines, and files everything in folders such as contracts, insurance, vehicles, taxes and more.\n\nThis app brings the key numbers from your Ablago to Homey: how much new mail is waiting, what is to do and what is overdue. Turn on a lamp when mail has arrived, make an announcement, or send a message to your phone when something is due. As status indicator, the device tile shows the number you choose.\n\nEvery person sets up their own device with their own key of the level \"nur Zähler\" (counters only). The key can only read the numbers, never any content. The app runs on Homey Pro in your home network.\n\nMore about Ablago and how to install it: see the website link on this page.\n",
+        "de": "Ablago ist deine eigene Dokumentenablage für zu Hause und kleine Betriebe. Sie läuft bei dir, auf dem NAS, einem kleinen Rechner oder beim Hoster deiner Wahl, und deine Unterlagen bleiben bei dir. Briefe scannen oder als PDF ablegen, Ablago liest den Text, erkennt Absender und Fristen und ordnet alles in Mappen: Verträge, Versicherungen, Fahrzeuge, Steuer und mehr.\n\nDiese App holt die wichtigsten Zahlen aus deiner Ablago auf den Homey: wie viel neue Post da ist, was zu erledigen ist und was überfällig ist. So kannst du dir eine Lampe einschalten lassen, wenn Post gekommen ist, eine Ansage machen oder eine Nachricht aufs Handy schicken, wenn etwas fällig wird. Als Statusanzeige zeigt die Kachel des Geräts die Zahl, die du auswählst.\n\nJede Person richtet ein eigenes Gerät mit ihrem Schlüssel „nur Zähler“ ein. Der Schlüssel kann nur die Zahlen lesen, keine Inhalte. Die App läuft auf Homey Pro im Heimnetz.\n\nMehr über Ablago und wie du es installierst: siehe den Link zur Website auf dieser Seite.\n"
+      },
+      "description": {
+        "en": "New mail, to-dos and overdue items from Ablago, your self-hosted document filing",
+        "de": "Neue Post, Aufgaben und Überfälliges aus Ablago, deiner selbst gehosteten Dokumentenablage"
+      },
+      "category": "tools",
+      "brandColor": "#1F4E79",
+      "icon": "https://apps.homeycdn.net/app/app.ablago.clients.homey/3/61a164cf-81c2-4f0c-bcb6-26086196ba43/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/app.ablago.clients.homey/3/61a164cf-81c2-4f0c-bcb6-26086196ba43/assets/images/small.jpg",
+      "imageLarge": "https://apps.homeycdn.net/app/app.ablago.clients.homey/3/61a164cf-81c2-4f0c-bcb6-26086196ba43/assets/images/large.jpg",
+      "drivers": [
+        {
+          "id": "dms",
+          "name": {
+            "en": "Ablago",
+            "de": "Ablago"
+          },
+          "class": "sensor",
+          "capabilities": [
+            "measure_neue_post",
+            "measure_zu_erledigen",
+            "measure_ueberfaellig"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/app.ablago.clients.homey/3/61a164cf-81c2-4f0c-bcb6-26086196ba43/drivers/dms/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/app.ablago.clients.homey/3/61a164cf-81c2-4f0c-bcb6-26086196ba43/drivers/dms/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/app.ablago.clients.homey/3/61a164cf-81c2-4f0c-bcb6-26086196ba43/drivers/dms/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "neue_post",
+            "title": {
+              "en": "New mail arrived",
+              "de": "Neue Post angekommen"
+            },
+            "hint": {
+              "en": "Fires when the number of new mail in Ablago goes up, at the latest after one polling interval.",
+              "de": "Löst aus, sobald die Zahl der neuen Post in Ablago steigt – spätestens nach einem Abfrage-Abstand."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dms"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "neue_post",
+                "type": "number",
+                "title": {
+                  "en": "New mail in total",
+                  "de": "Neue Post insgesamt"
+                },
+                "example": 3
+              },
+              {
+                "name": "dazu",
+                "type": "number",
+                "title": {
+                  "en": "Newly arrived",
+                  "de": "Neu dazugekommen"
+                },
+                "example": 1
+              }
+            ]
+          },
+          {
+            "id": "neue_aufgabe",
+            "title": {
+              "en": "New to-do",
+              "de": "Neue Aufgabe zu erledigen"
+            },
+            "hint": {
+              "en": "Fires when the number \"To do\" in Ablago goes up – also when a deadline or reminder becomes due with its lead time and Ablago lists it under \"Zu erledigen\" (to do).",
+              "de": "Löst aus, sobald die Zahl „Zu erledigen“ in Ablago steigt – auch, wenn eine Frist oder Erinnerung mit ihrem Vorlauf fällig wird und Ablago sie unter „Zu erledigen“ zeigt."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dms"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "zu_erledigen",
+                "type": "number",
+                "title": {
+                  "en": "To do in total",
+                  "de": "Zu erledigen insgesamt"
+                },
+                "example": 4
+              },
+              {
+                "name": "dazu",
+                "type": "number",
+                "title": {
+                  "en": "Newly added",
+                  "de": "Neu dazugekommen"
+                },
+                "example": 1
+              }
+            ]
+          },
+          {
+            "id": "ueberfaellig",
+            "title": {
+              "en": "Something is overdue",
+              "de": "Etwas ist überfällig"
+            },
+            "hint": {
+              "en": "Fires when the number \"Overdue\" in Ablago goes up, at the latest after one polling interval.",
+              "de": "Löst aus, sobald die Zahl „Überfällig“ in Ablago steigt – spätestens nach einem Abfrage-Abstand."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dms"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "ueberfaellig",
+                "type": "number",
+                "title": {
+                  "en": "Overdue in total",
+                  "de": "Überfällig insgesamt"
+                },
+                "example": 1
+              },
+              {
+                "name": "dazu",
+                "type": "number",
+                "title": {
+                  "en": "Newly overdue",
+                  "de": "Neu überfällig"
+                },
+                "example": 1
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "neue_post_vorhanden",
+            "title": {
+              "en": "There !{{is|is no}} new mail",
+              "de": "Es liegt !{{neue|keine neue}} Post vor"
+            },
+            "hint": {
+              "en": "Checks the last value Homey received from Ablago.",
+              "de": "Prüft den letzten Wert, den Homey von Ablago bekommen hat."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=dms"
+              }
+            ]
+          }
+        ],
+        "actions": null
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": null,
+      "state": "live",
+      "stateChangedAt": "2026-12-04T14:20:59.280Z",
+      "bugs": "https://github.com/motom001/dms-clients/issues",
+      "homepage": "https://help.ablago.app/",
+      "support": "https://github.com/motom001/dms-clients/issues",
+      "source": "https://github.com/motom001/dms-clients",
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "New app image and a shorter description without links, as required for the App Store.",
+        "de": "Neues App-Bild und Beschreibung ohne Links, wie es der App Store verlangt."
+      },
+      "compatibility": ">=12.4.0",
+      "tags": {
+        "en": [
+          "Ablago",
+          "DMS",
+          "document management",
+          "mail",
+          "letters",
+          "due dates",
+          "to-do",
+          "paperless"
+        ],
+        "de": [
+          "Ablago",
+          "DMS",
+          "Dokumentenablage",
+          "Dokumentenmanagement",
+          "Post",
+          "Briefe",
+          "Fristen",
+          "Aufgaben",
+          "papierlos"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "1.3.1",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "6afd0e4a3f9b097637a72af9",
+      "type": "user",
+      "userId": "5c98cb0fb79cd70eb683f405",
+      "name": "Thomas Meissner",
+      "verified": false
+    },
+    "communityTopicId": null
+  }
+]

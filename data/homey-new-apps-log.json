@@ -1,53 +1,5 @@
 [
   {
-    "appId": "com.github.moogblob.juwel-appcontrol",
-    "name": "JUWEL",
-    "developerName": "Johan Klintberg",
-    "developerId": "6ad505e7bdc8421d78c99c6c",
-    "version": "1.0.3",
-    "sourceRepository": "https://github.com/moogblob/homey-juwel-appcontrol",
-    "publishedAt": "2026-11-04T18:58:24.866Z",
-    "updatedAt": "2026-11-04T18:58:24.866Z",
-    "communityTopicId": 161074,
-    "discoveredAt": "2026-11-04T18:58:24.865Z"
-  },
-  {
-    "appId": "no.tjahnsen.googlenestcontrols",
-    "name": "Google Nest Controls",
-    "developerName": "Thomas Jahnsen",
-    "developerId": "69c10924699c29709c9eecab",
-    "version": "0.3.55",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-04T18:58:24.866Z",
-    "updatedAt": "2026-11-04T18:58:24.866Z",
-    "communityTopicId": 161182,
-    "discoveredAt": "2026-11-04T18:58:24.865Z"
-  },
-  {
-    "appId": "com.hoymiles.hione",
-    "name": "Hoymiles HiOne",
-    "developerName": "Reinier SecEnablers",
-    "developerId": "69a74690af832c1e4629b6c0",
-    "version": "1.1.10",
-    "sourceRepository": "https://github.com/ItsRaYnor/homey-app-hoymiles-hione",
-    "publishedAt": "2026-11-04T18:58:24.866Z",
-    "updatedAt": "2026-11-04T18:58:24.866Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-04T18:58:24.865Z"
-  },
-  {
-    "appId": "com.glumpf.dailyrhythm",
-    "name": "Daily Rhythm",
-    "developerName": "Lars Andresen",
-    "developerId": "6ac0acc5bdc7ced970ff7032",
-    "version": "1.0.0",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-04T18:58:25.880Z",
-    "updatedAt": "2026-11-04T18:58:25.880Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-04T18:58:24.865Z"
-  },
-  {
     "appId": "ua.te.its.prana",
     "name": "Prana",
     "developerName": "Volodymyr Piaskovskyi",
@@ -718,5 +670,29 @@
     "updatedAt": "2026-12-03T17:36:30.511Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-03T17:36:29.256Z"
+  },
+  {
+    "appId": "nl.doorcy",
+    "name": "Doorcy",
+    "developerName": "Rob Groenendaal",
+    "developerId": "6a97ebd0336db3df05abb1ba",
+    "version": "0.4.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-04T19:59:52.313Z",
+    "updatedAt": "2026-12-04T19:59:52.313Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-04T19:59:52.313Z"
+  },
+  {
+    "appId": "app.ablago.clients.homey",
+    "name": "Ablago",
+    "developerName": "Thomas Meissner",
+    "developerId": "6afd0e4a3f9b097637a72af9",
+    "version": "1.3.1",
+    "sourceRepository": "https://github.com/motom001/dms-clients",
+    "publishedAt": "2026-12-04T19:59:52.708Z",
+    "updatedAt": "2026-12-04T19:59:52.708Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-04T19:59:52.313Z"
   }
 ]
