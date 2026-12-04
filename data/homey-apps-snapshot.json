@@ -1929,10 +1929,10 @@
     "name": "Simple (Sys) Log",
     "developerName": "Arie J. Godschalk",
     "developerId": "602458d0ea27a57b4456e559",
-    "version": "4.0.2",
+    "version": "4.0.3",
     "sourceRepository": "https://github.com/Qluster-IT/nl.qluster-it.SimpleSysLog/",
     "publishedAt": "2019-11-12T14:01:12.633Z",
-    "updatedAt": "2026-11-28T11:58:39.218Z",
+    "updatedAt": "2026-12-04T04:31:22.805Z",
     "communityTopicId": 77533
   },
   {
@@ -2391,10 +2391,10 @@
     "name": "Broadlink",
     "developerName": "Bretislav Kubesa",
     "developerId": "65aea98ae366acd9f08cc0f1",
-    "version": "3.1.88",
+    "version": "3.1.89",
     "sourceRepository": "https://github.com/shaarkys/com.broadlink",
     "publishedAt": "2019-11-12T14:02:56.496Z",
-    "updatedAt": "2026-11-19T11:51:46.153Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": 6389
   },
   {
@@ -4030,10 +4030,10 @@
     "name": "HDL SmartBus",
     "developerName": "Andreas Lydersen",
     "developerId": "5e3b2e9c27fdee05c1e9c4b2",
-    "version": "1.6.0",
+    "version": "1.7.0",
     "sourceRepository": "https://github.com/alydersen/hdl-smartbus-homey",
     "publishedAt": "2020-02-05T21:07:40.047Z",
-    "updatedAt": "2026-11-16T11:40:55.314Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": 26575
   },
   {
@@ -4283,10 +4283,10 @@
     "name": "Tuya Zigbee",
     "developerName": "Bortbytt Software",
     "developerId": "6aabeabb2c418bed593c1551",
-    "version": "0.3.3",
+    "version": "0.4.1",
     "sourceRepository": "https://github.com/JohanBendz/com.tuya.zigbee",
     "publishedAt": "2020-05-07T14:25:09.996Z",
-    "updatedAt": "2026-10-08T10:44:48.521Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": 26439
   },
   {
@@ -7033,10 +7033,10 @@
     "name": "MELCloud extension",
     "developerName": "Olivier Zalmanski",
     "developerId": "6331d503424625865530e6d3",
-    "version": "25.3.4",
+    "version": "25.3.5",
     "sourceRepository": "https://github.com/OlivierZal/com.melcloud.extension",
     "publishedAt": "2023-01-26T17:10:03.570Z",
-    "updatedAt": "2026-09-14T20:58:21.131Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": 73094
   },
   {
@@ -7473,10 +7473,10 @@
     "name": "Glowmarkt",
     "developerName": "Jonathan Draper",
     "developerId": "6469ffe2726ffb21b4f7374b",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "sourceRepository": "https://github.com/jmdraper/com.glowmarkt.api",
     "publishedAt": "2023-05-21T11:26:26.175Z",
-    "updatedAt": "2026-11-04T11:08:59.496Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": 81210
   },
   {
@@ -9211,10 +9211,10 @@
     "name": "Heimgard",
     "developerName": "Heimgard Technologies AS",
     "developerId": "6638911539c5df66965ede44",
-    "version": "1.0.1",
+    "version": "1.0.3",
     "sourceRepository": "https://github.com/Coderaxx/Heimgard",
     "publishedAt": "2024-05-06T08:15:29.426Z",
-    "updatedAt": "2025-07-02T12:28:11.953Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": null
   },
   {
@@ -9387,10 +9387,10 @@
     "name": "Electrolux AEG",
     "developerName": "G Slender",
     "developerId": "66304bd539c5df669695f665",
-    "version": "2.0.3",
+    "version": "2.0.5",
     "sourceRepository": "https://github.com/gslender/com.electrolux-aeg.ocp",
     "publishedAt": "2024-07-12T04:55:07.943Z",
-    "updatedAt": "2026-10-20T08:41:17.557Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": null
   },
   {
@@ -10971,10 +10971,10 @@
     "name": "Jellyfin",
     "developerName": "Øystein Østre",
     "developerId": "67ec16496340bdde8a2ad186",
-    "version": "1.1.3",
+    "version": "1.1.4",
     "sourceRepository": "",
     "publishedAt": "2025-04-26T07:43:43.436Z",
-    "updatedAt": "2025-05-27T18:02:57.902Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": null
   },
   {
@@ -11026,10 +11026,10 @@
     "name": "LIVOLO",
     "developerName": "LIVOLO Home",
     "developerId": "67e3650a6cb23bab6c633c29",
-    "version": "1.6.1",
+    "version": "1.6.7",
     "sourceRepository": "",
     "publishedAt": "2025-05-24T05:31:28.460Z",
-    "updatedAt": "2025-12-25T01:43:46.595Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": null
   },
   {
@@ -11103,10 +11103,10 @@
     "name": "Namron Simplify",
     "developerName": "Namron AS",
     "developerId": "6aaaadaf99b954171239f0bf",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "sourceRepository": "",
     "publishedAt": "2025-06-11T11:46:47.763Z",
-    "updatedAt": "2026-10-13T10:46:12.222Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": 142621
   },
   {
@@ -11334,10 +11334,10 @@
     "name": "Zendure Local",
     "developerName": "Zendure community development",
     "developerId": "6af23d28f2a6dec528d6f073",
-    "version": "1.0.17",
-    "sourceRepository": "https://github.com/stefkampen/com.tweakers.zendure",
+    "version": "1.1.0",
+    "sourceRepository": "https://github.com/Erwin226/com.tweakers.zendure",
     "publishedAt": "2025-08-02T19:23:11.721Z",
-    "updatedAt": "2026-11-13T11:12:41.905Z",
+    "updatedAt": "2026-12-04T04:31:22.806Z",
     "communityTopicId": null
   },
   {
@@ -12357,10 +12357,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.51.0",
+    "version": "3.53.11",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-11-24T13:55:55.248Z",
+    "updatedAt": "2026-12-04T04:31:22.807Z",
     "communityTopicId": 147496
   },
   {
@@ -13666,10 +13666,10 @@
     "name": "Hoymiles Wi-Fi Solar Panel",
     "developerName": "Gabriel Pedrosa Machado",
     "developerId": "69782a0e6b884a38a96c58e6",
-    "version": "1.1.27",
+    "version": "1.1.31",
     "sourceRepository": "https://github.com/gpmachado/gpm.hoymiles.solarpanel",
     "publishedAt": "2026-02-22T16:59:55.855Z",
-    "updatedAt": "2026-11-16T11:40:55.315Z",
+    "updatedAt": "2026-12-04T04:31:22.807Z",
     "communityTopicId": 158383
   },
   {
@@ -14304,10 +14304,10 @@
     "name": "Shelly Control",
     "developerName": "Allterco Robotics",
     "developerId": "6a8c4b90222a4450aa38d020",
-    "version": "1.4.0",
+    "version": "1.5.0",
     "sourceRepository": "https://github.com/drenso/cloud.shelly.control",
     "publishedAt": "2026-03-19T14:22:46.032Z",
-    "updatedAt": "2026-11-14T10:38:36.284Z",
+    "updatedAt": "2026-12-04T04:31:22.807Z",
     "communityTopicId": 152695
   },
   {
@@ -14425,10 +14425,10 @@
     "name": "ZinVolt",
     "developerName": "ZinVolt",
     "developerId": "6af85cfafb4523aa70ad3b96",
-    "version": "1.1.0",
+    "version": "1.2.1",
     "sourceRepository": "",
     "publishedAt": "2026-03-22T15:41:27.208Z",
-    "updatedAt": "2026-11-21T11:21:59.642Z",
+    "updatedAt": "2026-12-04T04:31:22.807Z",
     "communityTopicId": 162228
   },
   {
@@ -15272,10 +15272,10 @@
     "name": "MOVA & Dreame Mower",
     "developerName": "Andi W.",
     "developerId": "69bf44e3699c29709c9e7cd5",
-    "version": "1.1.43",
+    "version": "1.1.46",
     "sourceRepository": "https://github.com/andiwirz/com.mova-dreame.mower",
     "publishedAt": "2026-05-01T14:59:11.011Z",
-    "updatedAt": "2026-11-05T11:09:18.810Z",
+    "updatedAt": "2026-12-04T04:31:22.807Z",
     "communityTopicId": 154425
   },
   {
@@ -16306,10 +16306,10 @@
     "name": "EcoFlow STREAM Series",
     "developerName": "Justin Zarb",
     "developerId": "6a35d775cafd650bab526624",
-    "version": "1.10.3",
+    "version": "2.0.1",
     "sourceRepository": "https://github.com/zarbjustin/uk.co.zarb.ecoflow",
     "publishedAt": "2026-06-23T18:28:08.928Z",
-    "updatedAt": "2026-08-11T21:28:29.622Z",
+    "updatedAt": "2026-12-04T04:31:22.807Z",
     "communityTopicId": 157399
   },
   {
@@ -16482,10 +16482,10 @@
     "name": "MOES",
     "developerName": "NovaCore Labs",
     "developerId": "6a8bdd7a94f0069d62618521",
-    "version": "1.11.6",
+    "version": "1.13.1",
     "sourceRepository": "",
     "publishedAt": "2026-07-07T05:52:24.808Z",
-    "updatedAt": "2026-10-27T09:09:00.888Z",
+    "updatedAt": "2026-12-04T04:31:22.807Z",
     "communityTopicId": 156967
   },
   {
@@ -17274,10 +17274,10 @@
     "name": "Jura Connect",
     "developerName": "Wout Van der Aa",
     "developerId": "6a784365ac45e8acfcb8708a",
-    "version": "0.13.1",
+    "version": "0.15.4",
     "sourceRepository": "https://github.com/WoutvanderAa/homey-jura-connect",
     "publishedAt": "2026-08-09T09:17:07.689Z",
-    "updatedAt": "2026-11-01T10:37:46.450Z",
+    "updatedAt": "2026-12-04T04:31:22.807Z",
     "communityTopicId": 158080
   },
   {
@@ -17450,10 +17450,10 @@
     "name": "DEFA Power",
     "developerName": "Thomas Torp",
     "developerId": "6a6a390a32b0f6166a4d3fdc",
-    "version": "1.1.9",
+    "version": "1.1.12",
     "sourceRepository": "https://github.com/torp93/homey-defa-power",
     "publishedAt": "2026-08-15T12:53:30.495Z",
-    "updatedAt": "2026-10-07T10:23:44.583Z",
+    "updatedAt": "2026-12-04T04:31:22.807Z",
     "communityTopicId": null
   },
   {
@@ -18539,10 +18539,10 @@
     "name": "SG LEDDim",
     "developerName": "Trond Bildøy",
     "developerId": "6a9f88284b2b66c1158ea7af",
-    "version": "2.9.0",
+    "version": "2.10.1",
     "sourceRepository": "https://github.com/fiskentnt/com.sgsmart.csrmesh",
     "publishedAt": "2026-09-24T16:02:23.949Z",
-    "updatedAt": "2026-11-16T11:40:55.316Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": 159464
   },
   {
@@ -18759,10 +18759,10 @@
     "name": "Hikvision NVR & DVR",
     "developerName": "Wisse Koelman",
     "developerId": "6a9e8ad4336db3df05ad62f1",
-    "version": "6.0.0",
+    "version": "6.0.1",
     "sourceRepository": "",
     "publishedAt": "2026-09-30T17:07:58.613Z",
-    "updatedAt": "2026-11-14T10:38:36.284Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": null
   },
   {
@@ -18869,10 +18869,10 @@
     "name": "Dashboard Buttons",
     "developerName": "Rene van Ginkel",
     "developerId": "6aa2d6504b2b66c115905e09",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-01T17:37:50.286Z",
-    "updatedAt": "2026-11-12T11:28:40.931Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": null
   },
   {
@@ -19232,10 +19232,10 @@
     "name": "Volumio",
     "developerName": "Robin Noort",
     "developerId": "692a1a3166abe425474c8866",
-    "version": "2.2.3",
+    "version": "2.3.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-14T08:50:12.978Z",
-    "updatedAt": "2026-10-21T08:42:36.036Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": null
   },
   {
@@ -19254,10 +19254,10 @@
     "name": "Vaillant eBUS",
     "developerName": "Volodymyr Piaskovskyi",
     "developerId": "6ac7f481bdc8421d78c4d31b",
-    "version": "0.4.7",
+    "version": "0.4.8",
     "sourceRepository": "https://github.com/vova275/homey-vaillant-ebus",
     "publishedAt": "2026-10-14T16:05:13.082Z",
-    "updatedAt": "2026-11-18T11:55:18.099Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": null
   },
   {
@@ -19584,10 +19584,10 @@
     "name": "Sensible",
     "developerName": "Thomas Jahnsen",
     "developerId": "69c10924699c29709c9eecab",
-    "version": "1.29.8",
+    "version": "1.29.9",
     "sourceRepository": "",
     "publishedAt": "2026-10-22T16:12:11.825Z",
-    "updatedAt": "2026-11-26T12:49:58.547Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": 160962
   },
   {
@@ -19702,13 +19702,13 @@
   },
   {
     "appId": "com.desi.smart",
-    "name": "Desi Smart",
+    "name": "DESi Smart",
     "developerName": "DESI Smart Lock & Security Systems",
     "developerId": "6a9feaf466ae2e8253114b3d",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "sourceRepository": "",
     "publishedAt": "2026-10-28T17:32:10.079Z",
-    "updatedAt": "2026-10-28T17:32:10.079Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": null
   },
   {
@@ -20134,10 +20134,10 @@
     "name": "Dashboard Alarm Keypad",
     "developerName": "Simon Salvin",
     "developerId": "6acd2e5bbdc8421d78c61bff",
-    "version": "1.2.0",
+    "version": "1.3.1",
     "sourceRepository": "",
     "publishedAt": "2026-11-12T19:25:21.109Z",
-    "updatedAt": "2026-11-24T13:55:55.249Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": 161154
   },
   {
@@ -20175,13 +20175,13 @@
   },
   {
     "appId": "com.simplepc.christmascountdown",
-    "name": "Christmas Countdown",
+    "name": "Celebration Countdown",
     "developerName": "Simon Salvin",
     "developerId": "6acd2e5bbdc8421d78c61bff",
-    "version": "1.0.2",
+    "version": "1.1.0",
     "sourceRepository": "",
     "publishedAt": "2026-11-13T18:52:34.721Z",
-    "updatedAt": "2026-11-26T12:49:58.547Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": null
   },
   {
@@ -20431,10 +20431,10 @@
     "name": "Auk",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "0.1.0",
-    "sourceRepository": "",
+    "version": "1.0.0",
+    "sourceRepository": "https://github.com/olemarkus/auk.barelysufficient.org",
     "publishedAt": "2026-11-26T12:49:18.677Z",
-    "updatedAt": "2026-11-27T12:43:03.154Z",
+    "updatedAt": "2026-12-04T04:31:22.808Z",
     "communityTopicId": 162715
   },
   {
