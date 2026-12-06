@@ -3348,10 +3348,10 @@
     "name": "Philips TV",
     "developerName": "Lucas van der Have",
     "developerId": "5dcababa1c90c866f9365022",
-    "version": "3.8.2",
+    "version": "3.9.0",
     "sourceRepository": "https://github.com/lucasvdh/codes.lucasvdh.philips-jointspace",
     "publishedAt": "2019-11-12T14:06:40.151Z",
-    "updatedAt": "2026-11-18T11:55:18.098Z",
+    "updatedAt": "2026-12-06T12:10:48.452Z",
     "communityTopicId": 14064
   },
   {
@@ -4558,10 +4558,10 @@
     "name": "LK Systems",
     "developerName": "Christian Ek",
     "developerId": "5f50c646eae76b0597eaa0a5",
-    "version": "2.0.8",
+    "version": "2.0.9",
     "sourceRepository": "https://github.com/christian-ek/se.lksystems.mylk",
     "publishedAt": "2020-09-03T10:47:41.217Z",
-    "updatedAt": "2026-02-10T09:09:38.081Z",
+    "updatedAt": "2026-12-06T12:10:48.453Z",
     "communityTopicId": null
   },
   {
@@ -5933,10 +5933,10 @@
     "name": "Balboa",
     "developerName": "Tapio Heiskanen",
     "developerId": "6381b62d2c8e04f69d3bbc27",
-    "version": "2.5.2",
+    "version": "2.6.0",
     "sourceRepository": "https://github.com/oh2th-homey/com.balboa",
     "publishedAt": "2022-01-05T13:19:35.420Z",
-    "updatedAt": "2026-11-26T12:49:58.545Z",
+    "updatedAt": "2026-12-06T12:10:48.453Z",
     "communityTopicId": 57870
   },
   {
@@ -10432,10 +10432,10 @@
     "name": "Stocks",
     "developerName": "Emile Nijssen",
     "developerId": "5dcaba391c90c866f9364985",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "sourceRepository": "https://github.com/WeeJeWel/net.weejewel.stocks/",
     "publishedAt": "2025-01-30T15:43:36.859Z",
-    "updatedAt": "2026-12-05T12:14:22.278Z",
+    "updatedAt": "2026-12-06T12:10:48.453Z",
     "communityTopicId": null
   },
   {
@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.54.4",
+    "version": "3.55.0",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-05T12:14:22.278Z",
+    "updatedAt": "2026-12-06T12:10:48.454Z",
     "communityTopicId": 147496
   },
   {
@@ -14348,10 +14348,10 @@
     "name": "Panasonic Comfort Cloud",
     "developerName": "Johnny Espesete",
     "developerId": "69be6930699c29709c9e5744",
-    "version": "2.1.35",
+    "version": "2.1.36",
     "sourceRepository": "",
     "publishedAt": "2026-03-21T09:54:35.939Z",
-    "updatedAt": "2026-12-01T21:29:37.035Z",
+    "updatedAt": "2026-12-06T12:10:48.454Z",
     "communityTopicId": null
   },
   {
@@ -15943,10 +15943,10 @@
     "name": "MCP AI Bridge",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "6.3.23",
+    "version": "6.3.25",
     "sourceRepository": "",
     "publishedAt": "2026-05-26T17:17:27.891Z",
-    "updatedAt": "2026-12-05T12:14:22.279Z",
+    "updatedAt": "2026-12-06T12:10:48.454Z",
     "communityTopicId": null
   },
   {
@@ -17274,10 +17274,10 @@
     "name": "Nordlux Smart Light",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.4.5",
+    "version": "1.4.6",
     "sourceRepository": "https://github.com/smarthomesven/homey-nordlux",
     "publishedAt": "2026-08-09T21:24:19.617Z",
-    "updatedAt": "2026-11-15T11:11:44.871Z",
+    "updatedAt": "2026-12-06T12:10:48.454Z",
     "communityTopicId": 158091
   },
   {
