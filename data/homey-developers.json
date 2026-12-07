@@ -2748,6 +2748,12 @@
     "forumUsername": null
   },
   {
+    "developerId": "6af6d92f0f89e422d5f56fe0",
+    "developerName": "Koos Slachter",
+    "forumUserID": 40792,
+    "forumUsername": "Koos_Slachter"
+  },
+  {
     "developerId": "5dcabb631c90c866f9365935",
     "developerName": "Kresten van Leeuwen",
     "forumUserID": null,
@@ -3406,6 +3412,12 @@
     "developerName": "Merijn van Mourik",
     "forumUserID": 43869,
     "forumUsername": "Merijn"
+  },
+  {
+    "developerId": "6ae891245776bdf41f8abeaa",
+    "developerName": "Merit Watt",
+    "forumUserID": null,
+    "forumUsername": null
   },
   {
     "developerId": "68c9913ecbb72125ed0e6ee3",
