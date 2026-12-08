@@ -658,5 +658,29 @@
     "updatedAt": "2026-12-07T13:47:36.229Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-07T13:47:34.591Z"
+  },
+  {
+    "appId": "com.roypedrinis.climawise",
+    "name": "ClimaWise",
+    "developerName": "Roy PEDRINIS",
+    "developerId": "6adbcbe447d7399db6cc41b2",
+    "version": "1.1.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-08T04:41:57.832Z",
+    "updatedAt": "2026-12-08T04:41:57.832Z",
+    "communityTopicId": 162417,
+    "discoveredAt": "2026-12-08T04:41:57.832Z"
+  },
+  {
+    "appId": "com.andresensoft.zendureclassic",
+    "name": "Zendure Classic",
+    "developerName": "Lars Andresen",
+    "developerId": "6ac0acc5bdc7ced970ff7032",
+    "version": "2.0.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-08T04:41:57.832Z",
+    "updatedAt": "2026-12-08T04:41:57.832Z",
+    "communityTopicId": 160523,
+    "discoveredAt": "2026-12-08T04:41:57.832Z"
   }
 ]
