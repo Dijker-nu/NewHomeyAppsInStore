@@ -682,5 +682,17 @@
     "updatedAt": "2026-12-08T04:41:57.832Z",
     "communityTopicId": 160523,
     "discoveredAt": "2026-12-08T04:41:57.832Z"
+  },
+  {
+    "appId": "be.lukdg.naviclim",
+    "name": "Naviclim",
+    "developerName": "Luk De Groote",
+    "developerId": "6af59e0c0f89e422d5f31147",
+    "version": "2026.1124.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-08T14:38:30.616Z",
+    "updatedAt": "2026-12-08T14:38:30.616Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-08T14:38:30.616Z"
   }
 ]
