@@ -48,10 +48,10 @@
     "name": "Aeotec",
     "developerName": "Aeotec Group",
     "developerId": "5f589222eae76b0597a1b12d",
-    "version": "3.20.3",
+    "version": "3.20.5",
     "sourceRepository": "",
     "publishedAt": "2019-11-12T13:51:42.892Z",
-    "updatedAt": "2026-11-12T11:28:40.928Z",
+    "updatedAt": "2026-12-09T16:58:49.077Z",
     "communityTopicId": null
   },
   {
@@ -1929,10 +1929,10 @@
     "name": "Simple (Sys) Log",
     "developerName": "Arie J. Godschalk",
     "developerId": "602458d0ea27a57b4456e559",
-    "version": "4.0.3",
+    "version": "4.0.4",
     "sourceRepository": "https://github.com/Qluster-IT/nl.qluster-it.SimpleSysLog/",
     "publishedAt": "2019-11-12T14:01:12.633Z",
-    "updatedAt": "2026-12-04T04:31:22.805Z",
+    "updatedAt": "2026-12-09T16:58:49.078Z",
     "communityTopicId": 77533
   },
   {
@@ -2215,10 +2215,10 @@
     "name": "TP-Link KASA LAN",
     "developerName": "Bretislav Kubesa",
     "developerId": "65aea98ae366acd9f08cc0f1",
-    "version": "0.3.11",
+    "version": "0.3.14",
     "sourceRepository": "https://github.com/shaarkys/nu.baretta.tplink",
     "publishedAt": "2019-11-12T14:02:23.813Z",
-    "updatedAt": "2026-11-04T11:08:59.495Z",
+    "updatedAt": "2026-12-09T16:58:49.078Z",
     "communityTopicId": 1045
   },
   {
@@ -3667,10 +3667,10 @@
     "name": "Namron",
     "developerName": "Namron AS",
     "developerId": "6aaaadaf99b954171239f0bf",
-    "version": "2.3.13",
+    "version": "2.3.18",
     "sourceRepository": "",
     "publishedAt": "2019-11-12T14:08:02.877Z",
-    "updatedAt": "2026-11-25T13:10:44.584Z",
+    "updatedAt": "2026-12-09T16:58:49.078Z",
     "communityTopicId": null
   },
   {
@@ -4052,10 +4052,10 @@
     "name": "Weather Underground",
     "developerName": "Adrian Rockall",
     "developerId": "6582174b559f0bfcc1d7bce5",
-    "version": "4.0.11",
+    "version": "4.0.12",
     "sourceRepository": "https://github.com/AdyRock/com.weatherunderground",
     "publishedAt": "2020-02-25T19:20:32.622Z",
-    "updatedAt": "2026-11-16T11:40:55.314Z",
+    "updatedAt": "2026-12-09T16:58:49.078Z",
     "communityTopicId": 26309
   },
   {
@@ -4162,10 +4162,10 @@
     "name": "ONVIF Camera",
     "developerName": "Adrian Rockall",
     "developerId": "6582174b559f0bfcc1d7bce5",
-    "version": "2.0.70",
+    "version": "2.0.76",
     "sourceRepository": "https://github.com/AdyRock/com.onvif",
     "publishedAt": "2020-04-14T17:00:12.738Z",
-    "updatedAt": "2026-07-18T20:29:57.870Z",
+    "updatedAt": "2026-12-09T16:58:49.078Z",
     "communityTopicId": 28377
   },
   {
@@ -4558,10 +4558,10 @@
     "name": "LK Systems",
     "developerName": "Christian Ek",
     "developerId": "5f50c646eae76b0597eaa0a5",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "sourceRepository": "https://github.com/christian-ek/se.lksystems.mylk",
     "publishedAt": "2020-09-03T10:47:41.217Z",
-    "updatedAt": "2026-12-08T14:39:09.479Z",
+    "updatedAt": "2026-12-09T16:58:49.079Z",
     "communityTopicId": null
   },
   {
@@ -4602,10 +4602,10 @@
     "name": "Telldus Live",
     "developerName": "Bjørnar Almli",
     "developerId": "5dcabbee1c90c866f9366031",
-    "version": "1.3.2",
+    "version": "1.3.3",
     "sourceRepository": "https://github.com/balmli/com.telldus.live",
     "publishedAt": "2020-09-19T06:26:45.398Z",
-    "updatedAt": "2026-12-08T14:39:09.479Z",
+    "updatedAt": "2026-12-09T16:58:49.079Z",
     "communityTopicId": 34779
   },
   {
@@ -4888,10 +4888,10 @@
     "name": "SwitchBot",
     "developerName": "SwitchBot",
     "developerId": "6a87f49394f0069d62c7f0c6",
-    "version": "2.0.96",
+    "version": "2.0.108",
     "sourceRepository": "https://github.com/AdyRock/com.switchbot",
     "publishedAt": "2021-01-28T18:35:20.566Z",
-    "updatedAt": "2026-10-04T09:55:25.657Z",
+    "updatedAt": "2026-12-09T16:58:49.079Z",
     "communityTopicId": 42296
   },
   {
@@ -5328,10 +5328,10 @@
     "name": "Misol and Ecowitt",
     "developerName": "Adrian Rockall",
     "developerId": "6582174b559f0bfcc1d7bce5",
-    "version": "0.2.36",
+    "version": "0.2.40",
     "sourceRepository": "https://github.com/AdyRock/com.misol",
     "publishedAt": "2021-05-05T00:40:02.262Z",
-    "updatedAt": "2026-11-20T11:53:24.284Z",
+    "updatedAt": "2026-12-09T16:58:49.079Z",
     "communityTopicId": 47076
   },
   {
@@ -6868,10 +6868,10 @@
     "name": "Intesis AirConWithMe",
     "developerName": "Marien den Besten",
     "developerId": "63821cda2c8e04f69dc68c65",
-    "version": "1.0.7",
+    "version": "1.0.10",
     "sourceRepository": "https://github.com/mariendev/com.intesis.acwm",
     "publishedAt": "2022-11-26T14:04:10.411Z",
-    "updatedAt": "2023-08-23T15:42:42.205Z",
+    "updatedAt": "2026-12-09T16:58:49.079Z",
     "communityTopicId": null
   },
   {
@@ -8595,10 +8595,10 @@
     "name": "Nous",
     "developerName": "Nous Technology",
     "developerId": "6afd82467e8ffc36374e7066",
-    "version": "2.23.3",
+    "version": "2.23.11",
     "sourceRepository": "",
     "publishedAt": "2023-12-30T18:24:31.292Z",
-    "updatedAt": "2026-11-21T11:21:59.641Z",
+    "updatedAt": "2026-12-09T16:58:49.079Z",
     "communityTopicId": 99614
   },
   {
@@ -9519,10 +9519,10 @@
     "name": "EcoFlow",
     "developerName": "EcoFlow Technology",
     "developerId": "6aa7ec7f99b9541712bb1416",
-    "version": "2.1.3",
+    "version": "2.2.0",
     "sourceRepository": "",
     "publishedAt": "2024-08-13T09:47:36.233Z",
-    "updatedAt": "2026-10-06T10:29:51.571Z",
+    "updatedAt": "2026-12-09T16:58:49.079Z",
     "communityTopicId": 143564
   },
   {
@@ -10003,10 +10003,10 @@
     "name": "Viessmann",
     "developerName": "Kenny Moens",
     "developerId": "66ffa09c645b24bd5bc1b47f",
-    "version": "2.4.0",
+    "version": "2.5.3",
     "sourceRepository": "https://gitlab.com/functor-solutions/homey/viessmann",
     "publishedAt": "2024-10-22T06:14:41.957Z",
-    "updatedAt": "2026-11-27T12:43:03.153Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": 116744
   },
   {
@@ -10355,10 +10355,10 @@
     "name": "SolarEdge",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "2.3.0",
+    "version": "2.3.2",
     "sourceRepository": "https://github.com/gruijter/com.solaredge",
     "publishedAt": "2025-01-11T18:27:36.623Z",
-    "updatedAt": "2026-11-05T11:09:18.809Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": 134605
   },
   {
@@ -10399,10 +10399,10 @@
     "name": "Roborock Cloud",
     "developerName": "Kenny Moens",
     "developerId": "66ffa09c645b24bd5bc1b47f",
-    "version": "5.4.1",
+    "version": "5.6.2",
     "sourceRepository": "https://gitlab.com/functor-solutions/homey/roborock",
     "publishedAt": "2025-01-17T15:31:33.430Z",
-    "updatedAt": "2026-11-27T12:43:03.153Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": 128559
   },
   {
@@ -11476,11 +11476,11 @@
     "appId": "ch.whatwatt",
     "name": "whatwatt",
     "developerName": "whatwatt AG",
-    "developerId": "68af15a72fee65054eae7da3",
-    "version": "1.0.1",
+    "developerId": "6b181ebfff901a4a468a150e",
+    "version": "1.1.0",
     "sourceRepository": "https://github.com/Doekse/whatwatt-homey",
     "publishedAt": "2025-08-27T14:26:47.564Z",
-    "updatedAt": "2026-11-02T22:14:56.894Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": 143334
   },
   {
@@ -11829,10 +11829,10 @@
     "name": "YoLink",
     "developerName": "RockSoft Solutions",
     "developerId": "6a8839af94f0069d62d2bb7f",
-    "version": "1.0.29",
+    "version": "1.0.33",
     "sourceRepository": "",
     "publishedAt": "2025-10-05T16:38:02.848Z",
-    "updatedAt": "2026-11-02T22:14:56.894Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": 143373
   },
   {
@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.55.5",
+    "version": "3.57.2",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-08T14:39:09.480Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": 147496
   },
   {
@@ -12588,10 +12588,10 @@
     "name": "Itho Daalderop Amber",
     "developerName": "Lex Ruesink",
     "developerId": "694515e32f0b99832c01e762",
-    "version": "1.0.4",
+    "version": "1.0.6",
     "sourceRepository": "",
     "publishedAt": "2025-12-19T09:08:21.603Z",
-    "updatedAt": "2026-03-27T16:58:51.311Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": null
   },
   {
@@ -13215,10 +13215,10 @@
     "name": "ESPHome Controller",
     "developerName": "Uğur BENEK",
     "developerId": "697f46341aed127334df8978",
-    "version": "1.3.53",
+    "version": "1.3.54",
     "sourceRepository": "",
     "publishedAt": "2026-02-02T19:04:22.779Z",
-    "updatedAt": "2026-11-12T11:28:40.930Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": 150421
   },
   {
@@ -13292,10 +13292,10 @@
     "name": "Flexit GO",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "1.14.2",
+    "version": "1.15.0",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.flexit",
     "publishedAt": "2026-02-07T06:11:27.584Z",
-    "updatedAt": "2026-11-26T12:49:58.546Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": 151048
   },
   {
@@ -13697,12 +13697,12 @@
   {
     "appId": "no.powerguard",
     "name": "Power Guard",
-    "developerName": "by NorthGuard Labs",
+    "developerName": "NorthGuard Labs",
     "developerId": "6ac6a04c46da7c02088b1e66",
     "version": "1.3.21",
     "sourceRepository": "https://github.com/Finn-Cato/power-guard",
     "publishedAt": "2026-02-24T11:08:56.740Z",
-    "updatedAt": "2026-12-08T14:39:09.480Z",
+    "updatedAt": "2026-12-09T16:58:49.080Z",
     "communityTopicId": 156607
   },
   {
@@ -14172,10 +14172,10 @@
     "name": "Skoda",
     "developerName": "Škoda Auto",
     "developerId": "6aa8fe2a3bf2cee70abf525a",
-    "version": "2.9.0",
+    "version": "2.10.0",
     "sourceRepository": "https://gitlab.com/functor-solutions/homey/skoda",
     "publishedAt": "2026-03-16T15:23:15.534Z",
-    "updatedAt": "2026-11-27T12:43:03.153Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": 152568
   },
   {
@@ -14293,10 +14293,10 @@
     "name": "Shelly Control",
     "developerName": "Allterco Robotics",
     "developerId": "6a8c4b90222a4450aa38d020",
-    "version": "1.5.0",
+    "version": "1.6.0",
     "sourceRepository": "https://github.com/drenso/cloud.shelly.control",
     "publishedAt": "2026-03-19T14:22:46.032Z",
-    "updatedAt": "2026-12-04T04:31:22.807Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": 152695
   },
   {
@@ -14447,10 +14447,10 @@
     "name": "Adax with Power Estimation",
     "developerName": "Thomas Jahnsen",
     "developerId": "69c10924699c29709c9eecab",
-    "version": "0.3.88",
+    "version": "0.3.100",
     "sourceRepository": "",
     "publishedAt": "2026-03-23T10:07:34.613Z",
-    "updatedAt": "2026-11-04T11:08:59.497Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": 160949
   },
   {
@@ -14513,10 +14513,10 @@
     "name": "Zendo",
     "developerName": "Zendo Smart Home and Office",
     "developerId": "699f0612af832c1e46277c29",
-    "version": "2.0.7",
+    "version": "2.1.0",
     "sourceRepository": "",
     "publishedAt": "2026-03-25T14:07:04.988Z",
-    "updatedAt": "2026-11-14T10:38:36.284Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": null
   },
   {
@@ -14623,10 +14623,10 @@
     "name": "Remeha",
     "developerName": "Paul Vermeulen",
     "developerId": "69c95873699c29709ca12b8f",
-    "version": "2.2.3",
+    "version": "2.4.0",
     "sourceRepository": "",
     "publishedAt": "2026-03-29T16:50:59.707Z",
-    "updatedAt": "2026-11-05T11:09:18.810Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": 153938
   },
   {
@@ -14678,10 +14678,10 @@
     "name": "HeatMeister",
     "developerName": "Paul Vermeulen",
     "developerId": "69c95873699c29709ca12b8f",
-    "version": "1.4.3",
+    "version": "1.4.4",
     "sourceRepository": "",
     "publishedAt": "2026-04-01T16:16:42.693Z",
-    "updatedAt": "2026-11-05T11:09:18.810Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": null
   },
   {
@@ -14689,10 +14689,10 @@
     "name": "Fronius Wattpilot",
     "developerName": "Remco Bosshard",
     "developerId": "6994c1f8cd19af4229e3533e",
-    "version": "1.0.18",
+    "version": "1.0.21",
     "sourceRepository": "",
     "publishedAt": "2026-04-02T20:20:12.101Z",
-    "updatedAt": "2026-08-09T16:44:19.502Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": 153357
   },
   {
@@ -15129,10 +15129,10 @@
     "name": "myAudi",
     "developerName": "Andi W.",
     "developerId": "69bf44e3699c29709c9e7cd5",
-    "version": "1.1.6",
+    "version": "1.1.7",
     "sourceRepository": "https://github.com/andiwirz/com.audi.etron",
     "publishedAt": "2026-04-24T21:44:36.116Z",
-    "updatedAt": "2026-11-19T11:51:46.155Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": 155543
   },
   {
@@ -15503,10 +15503,10 @@
     "name": "hOn Haier Smart",
     "developerName": "Luca Amoroso",
     "developerId": "69daa5fffb6dd7068a780acb",
-    "version": "1.3.7",
+    "version": "1.3.9",
     "sourceRepository": "",
     "publishedAt": "2026-05-09T16:28:23.199Z",
-    "updatedAt": "2026-11-16T11:40:55.316Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": null
   },
   {
@@ -15679,10 +15679,10 @@
     "name": "L",
     "developerName": "Guray Kircuvaloglu",
     "developerId": "6998c049cd19af4229e59694",
-    "version": "2.0.1",
-    "sourceRepository": "",
+    "version": "2.3.0",
+    "sourceRepository": "https://github.com/kircuvaloglu/legrand-homekit-homey",
     "publishedAt": "2026-05-17T21:24:21.702Z",
-    "updatedAt": "2026-07-10T06:36:43.895Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": 155017
   },
   {
@@ -15943,10 +15943,10 @@
     "name": "MCP AI Bridge",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "6.3.37",
+    "version": "6.3.40",
     "sourceRepository": "",
     "publishedAt": "2026-05-26T17:17:27.891Z",
-    "updatedAt": "2026-12-08T14:39:09.480Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": null
   },
   {
@@ -16262,10 +16262,10 @@
     "name": "Salus Controls",
     "developerName": "Justin Zarb",
     "developerId": "6a35d775cafd650bab526624",
-    "version": "1.2.17",
+    "version": "1.2.19",
     "sourceRepository": "",
     "publishedAt": "2026-06-20T20:51:39.627Z",
-    "updatedAt": "2026-10-12T11:03:24.486Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": null
   },
   {
@@ -16372,10 +16372,10 @@
     "name": "Solis Local Hybrid Inverter",
     "developerName": "Remco Bosshard",
     "developerId": "6994c1f8cd19af4229e3533e",
-    "version": "1.0.0",
+    "version": "1.0.4",
     "sourceRepository": "",
     "publishedAt": "2026-06-30T11:14:56.666Z",
-    "updatedAt": "2026-10-14T08:50:55.598Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": 156730
   },
   {
@@ -17527,10 +17527,10 @@
     "name": "Mesh Mate",
     "developerName": "Johan Vestlin Kajne",
     "developerId": "6a827895c6a80eeabce40e58",
-    "version": "0.4.2",
+    "version": "0.5.0",
     "sourceRepository": "",
     "publishedAt": "2026-08-17T02:57:25.900Z",
-    "updatedAt": "2026-09-13T22:23:12.209Z",
+    "updatedAt": "2026-12-09T16:58:49.081Z",
     "communityTopicId": null
   },
   {
@@ -18275,10 +18275,10 @@
     "name": "HomeFlux EMS",
     "developerName": "Davy Bert",
     "developerId": "6a7c412dc6a80eeabce17592",
-    "version": "1.2.41",
+    "version": "1.5.17",
     "sourceRepository": "",
     "publishedAt": "2026-09-17T08:45:14.130Z",
-    "updatedAt": "2026-11-12T11:28:40.931Z",
+    "updatedAt": "2026-12-09T16:58:49.082Z",
     "communityTopicId": 158982
   },
   {
@@ -18341,10 +18341,10 @@
     "name": "Ticker Tapes",
     "developerName": "Rene van Ginkel",
     "developerId": "6aa2d6504b2b66c115905e09",
-    "version": "0.1.2",
+    "version": "0.2.1",
     "sourceRepository": "",
     "publishedAt": "2026-09-19T08:08:54.962Z",
-    "updatedAt": "2026-09-19T08:08:54.962Z",
+    "updatedAt": "2026-12-09T16:58:49.082Z",
     "communityTopicId": null
   },
   {
@@ -18638,10 +18638,10 @@
     "name": "ESPanel",
     "developerName": "Leopold Junkers",
     "developerId": "6abaa70730dc90a8d6e5b566",
-    "version": "1.19.0",
+    "version": "1.28.0",
     "sourceRepository": "",
     "publishedAt": "2026-09-30T09:49:12.856Z",
-    "updatedAt": "2026-12-01T21:29:37.036Z",
+    "updatedAt": "2026-12-09T16:58:49.082Z",
     "communityTopicId": 161065
   },
   {
@@ -19188,10 +19188,10 @@
     "name": "Fox ESS",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "sourceRepository": "https://github.com/gruijter/com.foxess",
     "publishedAt": "2026-10-13T10:45:39.282Z",
-    "updatedAt": "2026-11-07T10:25:34.160Z",
+    "updatedAt": "2026-12-09T16:58:49.082Z",
     "communityTopicId": 159666
   },
   {
@@ -19507,10 +19507,10 @@
     "name": "WebPanel",
     "developerName": "Leopold Junkers",
     "developerId": "6abaa70730dc90a8d6e5b566",
-    "version": "1.24.0",
+    "version": "1.28.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-21T16:13:45.803Z",
-    "updatedAt": "2026-12-08T14:39:09.481Z",
+    "updatedAt": "2026-12-09T16:58:49.082Z",
     "communityTopicId": 161151
   },
   {
@@ -19967,12 +19967,12 @@
   {
     "appId": "no.husmodus",
     "name": "House Guard",
-    "developerName": "by NorthGuard Labs",
+    "developerName": "NorthGuard Labs",
     "developerId": "6ac6a04c46da7c02088b1e66",
     "version": "1.0.2",
     "sourceRepository": "",
     "publishedAt": "2026-11-06T18:37:37.571Z",
-    "updatedAt": "2026-11-12T11:28:40.931Z",
+    "updatedAt": "2026-12-09T16:58:49.082Z",
     "communityTopicId": null
   },
   {
@@ -20123,10 +20123,10 @@
     "name": "Dashboard Alarm Keypad",
     "developerName": "Simon Salvin",
     "developerId": "6acd2e5bbdc8421d78c61bff",
-    "version": "1.3.1",
+    "version": "1.4.1",
     "sourceRepository": "",
     "publishedAt": "2026-11-12T19:25:21.109Z",
-    "updatedAt": "2026-12-04T04:31:22.808Z",
+    "updatedAt": "2026-12-09T16:58:49.082Z",
     "communityTopicId": 161154
   },
   {
@@ -20634,5 +20634,27 @@
     "publishedAt": "2026-12-08T14:38:30.616Z",
     "updatedAt": "2026-12-08T14:38:30.616Z",
     "communityTopicId": null
+  },
+  {
+    "appId": "com.roypedrinis.sunshade",
+    "name": "ShadeWise",
+    "developerName": "Roy PEDRINIS",
+    "developerId": "6adbcbe447d7399db6cc41b2",
+    "version": "1.6.7",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-09T16:58:24.724Z",
+    "updatedAt": "2026-12-09T16:58:24.724Z",
+    "communityTopicId": 162169
+  },
+  {
+    "appId": "com.roypedrinis.gardenwise",
+    "name": "GardenWise",
+    "developerName": "Roy PEDRINIS",
+    "developerId": "6adbcbe447d7399db6cc41b2",
+    "version": "1.0.6",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-09T16:58:24.724Z",
+    "updatedAt": "2026-12-09T16:58:24.724Z",
+    "communityTopicId": 162439
   }
 ]

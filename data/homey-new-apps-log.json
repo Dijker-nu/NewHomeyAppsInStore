@@ -1,17 +1,5 @@
 [
   {
-    "appId": "com.mariomark.energyflow",
-    "name": "Energy Flow",
-    "developerName": "Mark Moorlag",
-    "developerId": "6ab593e330dc90a8d6e447b6",
-    "version": "0.5.4",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-09T11:46:31.854Z",
-    "updatedAt": "2026-11-09T11:46:31.854Z",
-    "communityTopicId": 161321,
-    "discoveredAt": "2026-11-09T11:46:31.854Z"
-  },
-  {
     "appId": "com.community.anycubicconnect",
     "name": "Anycubic Connect",
     "developerName": "Maurice Vd waarsenburg",
@@ -694,5 +682,29 @@
     "updatedAt": "2026-12-08T14:38:30.616Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-08T14:38:30.616Z"
+  },
+  {
+    "appId": "com.roypedrinis.sunshade",
+    "name": "ShadeWise",
+    "developerName": "Roy PEDRINIS",
+    "developerId": "6adbcbe447d7399db6cc41b2",
+    "version": "1.6.7",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-09T16:58:24.724Z",
+    "updatedAt": "2026-12-09T16:58:24.724Z",
+    "communityTopicId": 162169,
+    "discoveredAt": "2026-12-09T16:58:24.723Z"
+  },
+  {
+    "appId": "com.roypedrinis.gardenwise",
+    "name": "GardenWise",
+    "developerName": "Roy PEDRINIS",
+    "developerId": "6adbcbe447d7399db6cc41b2",
+    "version": "1.0.6",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-09T16:58:24.724Z",
+    "updatedAt": "2026-12-09T16:58:24.724Z",
+    "communityTopicId": 162439,
+    "discoveredAt": "2026-12-09T16:58:24.723Z"
   }
 ]

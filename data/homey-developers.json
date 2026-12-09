@@ -612,12 +612,6 @@
     "forumUsername": null
   },
   {
-    "developerId": "6ac6a04c46da7c02088b1e66",
-    "developerName": "by NorthGuard Labs",
-    "forumUserID": null,
-    "forumUsername": null
-  },
-  {
     "developerId": "699f42abaf832c1e46278a1d",
     "developerName": "Caesar NN",
     "forumUserID": null,
@@ -3756,6 +3750,12 @@
     "forumUsername": null
   },
   {
+    "developerId": "6ac6a04c46da7c02088b1e66",
+    "developerName": "NorthGuard Labs",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "6afd82467e8ffc36374e7066",
     "developerName": "Nous Technology",
     "forumUserID": 30022,
@@ -5707,6 +5707,12 @@
   },
   {
     "developerId": "68af15a72fee65054eae7da3",
+    "developerName": "whatwatt AG",
+    "forumUserID": 33362,
+    "forumUsername": "Doekse"
+  },
+  {
+    "developerId": "6b181ebfff901a4a468a150e",
     "developerName": "whatwatt AG",
     "forumUserID": 33362,
     "forumUsername": "Doekse"
