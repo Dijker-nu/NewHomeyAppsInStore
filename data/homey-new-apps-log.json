@@ -634,5 +634,17 @@
     "updatedAt": "2026-12-10T11:52:20.872Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-10T11:52:20.871Z"
+  },
+  {
+    "appId": "com.risco.lightsys",
+    "name": "RISCO LightSYS",
+    "developerName": "Dawid Stryjewski",
+    "developerId": "6b0209427a55d7d559939cf9",
+    "version": "1.0.10",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-10T18:31:20.343Z",
+    "updatedAt": "2026-12-10T18:31:20.343Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-10T18:31:20.342Z"
   }
 ]

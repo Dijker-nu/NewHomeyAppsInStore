@@ -2765,10 +2765,10 @@
     "name": "BLE Christmas Lights",
     "developerName": "Robin de Gruijter",
     "developerId": "5dcab95d1c90c866f9364089",
-    "version": "2.1.2",
+    "version": "2.2.0",
     "sourceRepository": "https://github.com/gruijter/com.gruijter.clusterlights/",
     "publishedAt": "2019-11-12T14:04:21.349Z",
-    "updatedAt": "2023-12-23T14:42:40.065Z",
+    "updatedAt": "2026-12-10T18:32:13.539Z",
     "communityTopicId": 4839
   },
   {
@@ -4690,10 +4690,10 @@
     "name": "SONOFF Zigbee",
     "developerName": "Johan Bendz",
     "developerId": "5dcabbf91c90c866f936612d",
-    "version": "0.0.29",
+    "version": "0.0.43",
     "sourceRepository": "https://github.com/JohanBendz/tech.sonoff",
     "publishedAt": "2020-10-23T21:28:12.504Z",
-    "updatedAt": "2024-10-10T18:42:21.009Z",
+    "updatedAt": "2026-12-10T18:32:13.539Z",
     "communityTopicId": 36418
   },
   {
@@ -4976,10 +4976,10 @@
     "name": "Google Services",
     "developerName": "Arie J. Godschalk",
     "developerId": "602458d0ea27a57b4456e559",
-    "version": "3.2.1",
+    "version": "3.2.2",
     "sourceRepository": "https://github.com/Qluster-IT/nl.qluster-it.GoogleServices/",
     "publishedAt": "2021-02-16T10:36:49.509Z",
-    "updatedAt": "2026-12-08T14:39:09.480Z",
+    "updatedAt": "2026-12-10T18:32:13.539Z",
     "communityTopicId": 43257
   },
   {
@@ -5053,10 +5053,10 @@
     "name": "LEDVANCE SMART+",
     "developerName": "Ledvance GmbH",
     "developerId": "6a44dd0d935e917a36af79be",
-    "version": "5.1.0",
+    "version": "5.1.3",
     "sourceRepository": "",
     "publishedAt": "2021-03-02T03:32:51.808Z",
-    "updatedAt": "2026-08-11T07:22:11.368Z",
+    "updatedAt": "2026-12-10T18:32:13.539Z",
     "communityTopicId": null
   },
   {
@@ -8133,10 +8133,10 @@
     "name": "HomeKit Controller",
     "developerName": "Martin Verbeek",
     "developerId": "602ad593ea27a57b44539bd7",
-    "version": "3.3.7",
+    "version": "3.5.10",
     "sourceRepository": "",
     "publishedAt": "2023-10-27T21:30:31.895Z",
-    "updatedAt": "2026-11-04T11:08:59.496Z",
+    "updatedAt": "2026-12-10T18:32:13.540Z",
     "communityTopicId": 93007
   },
   {
@@ -9343,10 +9343,10 @@
     "name": "Blauberg Vento",
     "developerName": "Vincent Boer",
     "developerId": "5dcabcc71c90c866f9366a3f",
-    "version": "1.4.12",
+    "version": "1.6.0",
     "sourceRepository": "https://github.com/kaohlive/com.blauberg.vento",
     "publishedAt": "2024-06-10T22:25:25.545Z",
-    "updatedAt": "2026-11-17T12:02:36.342Z",
+    "updatedAt": "2026-12-10T18:32:13.540Z",
     "communityTopicId": 111339
   },
   {
@@ -9629,10 +9629,10 @@
     "name": "Inovelli",
     "developerName": "Inovelli LLC",
     "developerId": "67f3fbda00dfe95f8d678c32",
-    "version": "1.0.24",
+    "version": "1.0.33",
     "sourceRepository": "",
     "publishedAt": "2024-08-28T09:44:19.942Z",
-    "updatedAt": "2026-09-16T23:19:44.427Z",
+    "updatedAt": "2026-12-10T18:32:13.540Z",
     "communityTopicId": null
   },
   {
@@ -9992,10 +9992,10 @@
     "name": "Viessmann ViCare",
     "developerName": "Pelle Rosengren",
     "developerId": "671694d27cb24ac675418322",
-    "version": "1.0.14",
+    "version": "1.0.16",
     "sourceRepository": "https://github.com/pelleros/se.forint.pelle.viessmann",
     "publishedAt": "2024-10-21T20:55:59.859Z",
-    "updatedAt": "2025-10-27T20:09:11.654Z",
+    "updatedAt": "2026-12-10T18:32:13.540Z",
     "communityTopicId": 118749
   },
   {
@@ -10135,10 +10135,10 @@
     "name": "Vandebron",
     "developerName": "Wouter Janson-Korhorn",
     "developerId": "666f3b42c783db54ae2276df",
-    "version": "1.1.1",
+    "version": "1.1.3",
     "sourceRepository": "https://github.com/WaldoAndFriends/tv.waldoandfriends.vandebron",
     "publishedAt": "2024-11-14T20:05:00.261Z",
-    "updatedAt": "2026-02-19T14:10:58.998Z",
+    "updatedAt": "2026-12-10T18:32:13.540Z",
     "communityTopicId": null
   },
   {
@@ -10289,10 +10289,10 @@
     "name": "EcoHub Control",
     "developerName": "Sverre L. Petersen",
     "developerId": "676411a5ba38533f5bf3520d",
-    "version": "2.2.14",
+    "version": "2.2.16",
     "sourceRepository": "",
     "publishedAt": "2024-12-21T14:58:47.334Z",
-    "updatedAt": "2026-09-24T20:36:35.045Z",
+    "updatedAt": "2026-12-10T18:32:13.540Z",
     "communityTopicId": 146330
   },
   {
@@ -11125,10 +11125,10 @@
     "name": "Stiebel Eltron Heat Pumps",
     "developerName": "Michel Hoek",
     "developerId": "6900cf9a3c9d7a64051f5ef2",
-    "version": "1.5.3",
+    "version": "1.6.0",
     "sourceRepository": "",
     "publishedAt": "2025-06-19T19:22:29.405Z",
-    "updatedAt": "2026-08-18T09:12:15.675Z",
+    "updatedAt": "2026-12-10T18:32:13.540Z",
     "communityTopicId": null
   },
   {
@@ -11873,10 +11873,10 @@
     "name": "Sigenergy",
     "developerName": "Richard Barkestam",
     "developerId": "5dcabbb31c90c866f9365da2",
-    "version": "0.8.0",
+    "version": "0.9.0",
     "sourceRepository": "https://github.com/ricott/homey-com.sigenergy",
     "publishedAt": "2025-10-09T19:56:42.691Z",
-    "updatedAt": "2026-11-05T11:09:18.810Z",
+    "updatedAt": "2026-12-10T18:32:13.540Z",
     "communityTopicId": 143965
   },
   {
@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.57.2",
+    "version": "3.57.3",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-09T16:58:49.080Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 147496
   },
   {
@@ -12390,10 +12390,10 @@
     "name": "WarmteWizard",
     "developerName": "Warmte Wizard",
     "developerId": "68ed4f8b78936837cbe81bee",
-    "version": "1.2.13",
+    "version": "1.2.14",
     "sourceRepository": "",
     "publishedAt": "2025-12-11T00:56:34.461Z",
-    "updatedAt": "2026-11-15T11:11:44.870Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": null
   },
   {
@@ -12566,10 +12566,10 @@
     "name": "MyNissan",
     "developerName": "Simon Andersson",
     "developerId": "67a91ca562b00d00c4d1af7a",
-    "version": "0.0.19",
+    "version": "0.0.21",
     "sourceRepository": "",
     "publishedAt": "2025-12-17T22:55:38.416Z",
-    "updatedAt": "2026-11-28T11:58:39.219Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 147954
   },
   {
@@ -12665,10 +12665,10 @@
     "name": "Teslemetry",
     "developerName": "Teslemetry .com",
     "developerId": "694912082f0b99832c0311e8",
-    "version": "1.9.0",
+    "version": "1.10.0",
     "sourceRepository": "https://github.com/teslemetry/homey",
     "publishedAt": "2025-12-22T09:47:07.638Z",
-    "updatedAt": "2026-11-13T11:12:41.905Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 147636
   },
   {
@@ -13325,10 +13325,10 @@
     "name": "HomeKit Device Bridge",
     "developerName": "Uğur BENEK",
     "developerId": "697f46341aed127334df8978",
-    "version": "2.2.4",
+    "version": "2.2.5",
     "sourceRepository": "",
     "publishedAt": "2026-02-08T11:37:58.911Z",
-    "updatedAt": "2026-11-27T12:43:03.153Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 150931
   },
   {
@@ -13677,10 +13677,10 @@
     "name": "Insteon",
     "developerName": "Douglas Krug",
     "developerId": "6998befbcd19af4229e5965e",
-    "version": "1.8.4",
+    "version": "1.9.0",
     "sourceRepository": "https://github.com/logname/com.insteon",
     "publishedAt": "2026-02-23T19:06:56.287Z",
-    "updatedAt": "2026-10-14T08:50:55.598Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 151182
   },
   {
@@ -14579,10 +14579,10 @@
     "name": "Power Profiler",
     "developerName": "Andy van Dongen",
     "developerId": "693fd43f66abe4254753dd39",
-    "version": "1.11.2",
+    "version": "1.12.0",
     "sourceRepository": "",
     "publishedAt": "2026-03-28T10:51:30.738Z",
-    "updatedAt": "2026-11-27T12:43:03.153Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 153056
   },
   {
@@ -15459,10 +15459,10 @@
     "name": "Sheets Log Dispatcher",
     "developerName": "Pascal Nohl",
     "developerId": "69898b6b608b9fa107cc795c",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "sourceRepository": "",
     "publishedAt": "2026-05-09T07:40:17.009Z",
-    "updatedAt": "2026-05-11T09:04:19.945Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 154675
   },
   {
@@ -15943,10 +15943,10 @@
     "name": "MCP AI Bridge",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "6.3.40",
+    "version": "6.3.44",
     "sourceRepository": "",
     "publishedAt": "2026-05-26T17:17:27.891Z",
-    "updatedAt": "2026-12-09T16:58:49.081Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": null
   },
   {
@@ -15965,10 +15965,10 @@
     "name": "Enphase Controller",
     "developerName": "Bram Tops",
     "developerId": "6a16131b4d288cb6b98499f1",
-    "version": "2.0.8",
+    "version": "2.1.0",
     "sourceRepository": "https://github.com/BramTops/Homey-EnphaseController",
     "publishedAt": "2026-05-26T21:39:39.974Z",
-    "updatedAt": "2026-11-10T11:23:16.740Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 155720
   },
   {
@@ -16042,10 +16042,10 @@
     "name": "Recycle België",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "2.5.6",
+    "version": "2.6.1",
     "sourceRepository": "",
     "publishedAt": "2026-06-03T20:12:38.983Z",
-    "updatedAt": "2026-11-14T10:38:36.284Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 155726
   },
   {
@@ -16218,10 +16218,10 @@
     "name": "VW Group Vehicles",
     "developerName": "Andi W.",
     "developerId": "69bf44e3699c29709c9e7cd5",
-    "version": "0.1.9",
+    "version": "0.2.4",
     "sourceRepository": "https://github.com/andiwirz/com.vwgroup.vehiclevata",
     "publishedAt": "2026-06-19T18:12:51.015Z",
-    "updatedAt": "2026-11-19T11:51:46.155Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 156345
   },
   {
@@ -16559,10 +16559,10 @@
     "name": "OSRAM SMART+",
     "developerName": "Ledvance GmbH",
     "developerId": "6a44dd0d935e917a36af79be",
-    "version": "5.1.0",
+    "version": "5.1.3",
     "sourceRepository": "",
     "publishedAt": "2026-07-10T09:21:09.080Z",
-    "updatedAt": "2026-08-11T07:21:48.815Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": null
   },
   {
@@ -16856,10 +16856,10 @@
     "name": "Verisure Alarm",
     "developerName": "Evgeny Bugakov",
     "developerId": "6a606ef728cddd02f8ef95e1",
-    "version": "2.2.0",
+    "version": "2.3.0",
     "sourceRepository": "",
     "publishedAt": "2026-07-22T07:19:19.795Z",
-    "updatedAt": "2026-10-21T08:42:36.035Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 157648
   },
   {
@@ -16911,10 +16911,10 @@
     "name": "Device Watchdog",
     "developerName": "Richard Dubs",
     "developerId": "6a63505128cddd02f8f07066",
-    "version": "1.9.63",
+    "version": "1.9.64",
     "sourceRepository": "https://github.com/RickD-CH/com.rickd.devicewatchdog",
     "publishedAt": "2026-07-24T11:45:21.817Z",
-    "updatedAt": "2026-12-01T21:29:37.036Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 157537
   },
   {
@@ -16933,10 +16933,10 @@
     "name": "Rheem EcoNet",
     "developerName": "John DellArciprete",
     "developerId": "6a63472028cddd02f8f06f2d",
-    "version": "1.1.1",
+    "version": "1.3.0",
     "sourceRepository": "https://github.com/johndellarciprete/rheem",
     "publishedAt": "2026-07-25T11:24:08.655Z",
-    "updatedAt": "2026-08-27T11:51:12.792Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": null
   },
   {
@@ -17153,10 +17153,10 @@
     "name": "Local webOS TV Controller",
     "developerName": "John Bear",
     "developerId": "6a67bb7c32b0f6166a4af9ac",
-    "version": "1.0.43",
+    "version": "2.0.7",
     "sourceRepository": "",
     "publishedAt": "2026-08-03T11:58:59.457Z",
-    "updatedAt": "2026-08-21T11:30:49.785Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": null
   },
   {
@@ -17395,10 +17395,10 @@
     "name": "OpenQuatt",
     "developerName": "OpenQuatt",
     "developerId": "6a88174ac8d34196bd67ba17",
-    "version": "1.22.0",
+    "version": "1.23.0",
     "sourceRepository": "https://github.com/OpenQuatt/homey-openquatt",
     "publishedAt": "2026-08-14T09:19:18.960Z",
-    "updatedAt": "2026-11-24T13:55:55.249Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": null
   },
   {
@@ -17472,10 +17472,10 @@
     "name": "HomeFlux",
     "developerName": "Davy Bert",
     "developerId": "6a7c412dc6a80eeabce17592",
-    "version": "1.0.2",
+    "version": "1.0.5",
     "sourceRepository": "https://github.com/DavyBert/homey-dashboard-HomeFlux",
     "publishedAt": "2026-08-15T20:24:19.753Z",
-    "updatedAt": "2026-11-22T11:39:10.566Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 161252
   },
   {
@@ -17879,10 +17879,10 @@
     "name": "MOVA Vacuum",
     "developerName": "Didier Van Uffelen",
     "developerId": "6a988123336db3df05abe174",
-    "version": "1.1.0",
+    "version": "1.1.3",
     "sourceRepository": "https://github.com/didiervanuffelen/Homey.Mova",
     "publishedAt": "2026-09-02T20:03:47.085Z",
-    "updatedAt": "2026-09-21T19:38:51.453Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 159177
   },
   {
@@ -18121,10 +18121,10 @@
     "name": "Porsche Connect",
     "developerName": "error404.nl",
     "developerId": "6aa64db23bf2cee70a44dbf7",
-    "version": "1.4.5",
+    "version": "1.4.6",
     "sourceRepository": "",
     "publishedAt": "2026-09-14T22:49:51.407Z",
-    "updatedAt": "2026-11-10T11:23:16.740Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": null
   },
   {
@@ -18539,10 +18539,10 @@
     "name": "Lepro",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.1.6",
+    "version": "1.1.7",
     "sourceRepository": "https://github.com/smarthomesven/homey-lepro",
     "publishedAt": "2026-09-25T08:55:34.645Z",
-    "updatedAt": "2026-12-01T21:29:37.036Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 159951
   },
   {
@@ -18594,10 +18594,10 @@
     "name": "Aikion",
     "developerName": "Innomenta",
     "developerId": "6ab0409e2c418bed59fba3ec",
-    "version": "3.6.0",
+    "version": "3.8.0",
     "sourceRepository": "",
     "publishedAt": "2026-09-28T09:56:22.527Z",
-    "updatedAt": "2026-11-20T11:53:24.285Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": null
   },
   {
@@ -18946,10 +18946,10 @@
     "name": "OCPP Bridge",
     "developerName": "Wisse Koelman",
     "developerId": "6a9e8ad4336db3df05ad62f1",
-    "version": "1.1.20",
+    "version": "1.3.4",
     "sourceRepository": "",
     "publishedAt": "2026-10-06T01:00:55.654Z",
-    "updatedAt": "2026-10-30T10:12:31.890Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": null
   },
   {
@@ -19100,10 +19100,10 @@
     "name": "Marstek B2500",
     "developerName": "dez ware",
     "developerId": "6a5240abce38f245588dd30d",
-    "version": "0.5.0",
+    "version": "0.6.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-08T18:05:27.778Z",
-    "updatedAt": "2026-11-20T11:53:24.286Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 160375
   },
   {
@@ -19199,10 +19199,10 @@
     "name": "Solarwatt",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "sourceRepository": "https://github.com/gruijter/com.solarwatt",
     "publishedAt": "2026-10-13T10:45:39.282Z",
-    "updatedAt": "2026-10-28T09:49:50.164Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 157511
   },
   {
@@ -19232,10 +19232,10 @@
     "name": "PV Forecast",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "2.10.6",
+    "version": "2.10.7",
     "sourceRepository": "",
     "publishedAt": "2026-10-14T16:05:13.081Z",
-    "updatedAt": "2026-12-08T14:39:09.481Z",
+    "updatedAt": "2026-12-10T18:32:13.541Z",
     "communityTopicId": 160366
   },
   {
@@ -19353,10 +19353,10 @@
     "name": "HeatSmart",
     "developerName": "Thomas Ekdahl",
     "developerId": "6a22e9d956adb8c38bb8327a",
-    "version": "1.2.0",
+    "version": "2.3.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-16T08:18:14.025Z",
-    "updatedAt": "2026-11-13T11:12:41.906Z",
+    "updatedAt": "2026-12-10T18:32:13.542Z",
     "communityTopicId": null
   },
   {
@@ -19364,10 +19364,10 @@
     "name": "PowerWorld",
     "developerName": "Remco Gykm",
     "developerId": "6a208efc095776559e79a6e6",
-    "version": "0.5.4",
+    "version": "1.0.2",
     "sourceRepository": "",
     "publishedAt": "2026-10-16T15:41:37.430Z",
-    "updatedAt": "2026-10-16T15:41:37.430Z",
+    "updatedAt": "2026-12-10T18:32:13.542Z",
     "communityTopicId": null
   },
   {
@@ -19584,10 +19584,10 @@
     "name": "Drivie - Companion",
     "developerName": "Cyril Hendriks",
     "developerId": "6996ebeccd19af4229e539d5",
-    "version": "1.10.1",
+    "version": "1.11.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-23T08:39:47.523Z",
-    "updatedAt": "2026-11-28T11:58:39.221Z",
+    "updatedAt": "2026-12-10T18:32:13.542Z",
     "communityTopicId": 161211
   },
   {
@@ -19727,10 +19727,10 @@
     "name": "MeteoVeo",
     "developerName": "Zsolt Reinhardt",
     "developerId": "624609ffcd04c7cc9ac94de6",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "sourceRepository": "https://github.com/Meteoveo/homey-meteoveo",
     "publishedAt": "2026-10-28T17:32:11.848Z",
-    "updatedAt": "2026-10-28T17:32:11.848Z",
+    "updatedAt": "2026-12-10T18:32:13.542Z",
     "communityTopicId": null
   },
   {
@@ -20328,17 +20328,6 @@
     "communityTopicId": 159528
   },
   {
-    "appId": "com.komobimoto",
-    "name": "Komobi Moto",
-    "developerName": "Stefan Simon",
-    "developerId": "5dcaba1e1c90c866f9364835",
-    "version": "1.2.0",
-    "sourceRepository": "https://github.com/StefanIndustries/HomeyKomobi",
-    "publishedAt": "2026-11-23T13:08:33.309Z",
-    "updatedAt": "2026-11-23T13:08:33.309Z",
-    "communityTopicId": 162236
-  },
-  {
     "appId": "nl.monkeysoft.resol",
     "name": "Resol VBus",
     "developerName": "Stèphan Eizinga (MonkeySoft)",
@@ -20677,6 +20666,17 @@
     "sourceRepository": "https://github.com/SorenHJohansen/homey-duka",
     "publishedAt": "2026-12-10T11:52:20.872Z",
     "updatedAt": "2026-12-10T11:52:20.872Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.risco.lightsys",
+    "name": "RISCO LightSYS",
+    "developerName": "Dawid Stryjewski",
+    "developerId": "6b0209427a55d7d559939cf9",
+    "version": "1.0.10",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-10T18:31:20.343Z",
+    "updatedAt": "2026-12-10T18:31:20.343Z",
     "communityTopicId": null
   }
 ]
