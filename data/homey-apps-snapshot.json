@@ -20656,5 +20656,27 @@
     "publishedAt": "2026-12-09T16:58:24.724Z",
     "updatedAt": "2026-12-09T16:58:24.724Z",
     "communityTopicId": 162439
+  },
+  {
+    "appId": "com.djp.intuisconnect",
+    "name": "Intuis Connect",
+    "developerName": "JP D",
+    "developerId": "69bacf29699c29709c9d91e2",
+    "version": "1.0.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-10T11:52:20.871Z",
+    "updatedAt": "2026-12-10T11:52:20.871Z",
+    "communityTopicId": 163313
+  },
+  {
+    "appId": "dk.hjohansen.duka",
+    "name": "DUKA",
+    "developerName": "Søren Johansen",
+    "developerId": "6b02d66f7a55d7d55993f039",
+    "version": "2.0.2",
+    "sourceRepository": "https://github.com/SorenHJohansen/homey-duka",
+    "publishedAt": "2026-12-10T11:52:20.872Z",
+    "updatedAt": "2026-12-10T11:52:20.872Z",
+    "communityTopicId": null
   }
 ]

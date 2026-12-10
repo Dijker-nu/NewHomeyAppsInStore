@@ -1,101 +1,5 @@
 [
   {
-    "appId": "com.community.anycubicconnect",
-    "name": "Anycubic Connect",
-    "developerName": "Maurice Vd waarsenburg",
-    "developerId": "6aca5f25bdc8421d78c578a6",
-    "version": "1.1.2",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-09T23:53:43.450Z",
-    "updatedAt": "2026-11-09T23:53:43.450Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-09T23:53:43.450Z"
-  },
-  {
-    "appId": "com.patrick.bekendmakingennl",
-    "name": "Bekendmakingen NL",
-    "developerName": "Patrick Blijie",
-    "developerId": "6a9c30f0336db3df05acdb4e",
-    "version": "1.0.0",
-    "sourceRepository": "https://github.com/glijie/bekendmakingennl-homey",
-    "publishedAt": "2026-11-09T23:53:44.223Z",
-    "updatedAt": "2026-11-09T23:53:44.223Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-09T23:53:43.450Z"
-  },
-  {
-    "appId": "digital.o1.homematic-hcu",
-    "name": "Homematic HCU",
-    "developerName": "Mario Kempter",
-    "developerId": "6910d5e0ae1d27bf09a08cf9",
-    "version": "0.9.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-09T23:53:44.615Z",
-    "updatedAt": "2026-11-09T23:53:44.615Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-09T23:53:43.450Z"
-  },
-  {
-    "appId": "nl.jeffreydebruijn.fuelprices",
-    "name": "Fuel Prices",
-    "developerName": "JdeB Web Solutions",
-    "developerId": "6aecf65372573f07ae70a60c",
-    "version": "1.0.0",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-09T23:53:45.021Z",
-    "updatedAt": "2026-11-09T23:53:45.021Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-09T23:53:43.450Z"
-  },
-  {
-    "appId": "nl.bcare.moon.unofficial",
-    "name": "B-Care Baby Monitor",
-    "developerName": "Jan Harm Veenstra",
-    "developerId": "6aecbd6e47152fc80b7e401a",
-    "version": "1.0.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-09T23:53:45.459Z",
-    "updatedAt": "2026-11-09T23:53:45.459Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-09T23:53:43.450Z"
-  },
-  {
-    "appId": "com.flinx.garage",
-    "name": "F-linX Garage Door",
-    "developerName": "JanosKevin Bakacs",
-    "developerId": "6aea3b7247152fc80b7cb495",
-    "version": "1.0.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-09T23:53:45.876Z",
-    "updatedAt": "2026-11-09T23:53:45.876Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-09T23:53:43.450Z"
-  },
-  {
-    "appId": "com.byluto.appcleaner",
-    "name": "App Cleaner",
-    "developerName": "MR Luto",
-    "developerId": "69b564d3816882ede9249e65",
-    "version": "1.10.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-09T23:53:46.333Z",
-    "updatedAt": "2026-11-09T23:53:46.333Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-09T23:53:43.450Z"
-  },
-  {
-    "appId": "com.ozonos.aircleaner",
-    "name": "Ozonos",
-    "developerName": "Danee de Kruyff",
-    "developerId": "5dcaba6f1c90c866f9364c85",
-    "version": "1.0.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-10T11:22:38.019Z",
-    "updatedAt": "2026-11-10T11:22:38.019Z",
-    "communityTopicId": 159217,
-    "discoveredAt": "2026-11-10T11:22:38.019Z"
-  },
-  {
     "appId": "app.tiledash",
     "name": "Tiledash",
     "developerName": "Wim Haanstra",
@@ -706,5 +610,29 @@
     "updatedAt": "2026-12-09T16:58:24.724Z",
     "communityTopicId": 162439,
     "discoveredAt": "2026-12-09T16:58:24.723Z"
+  },
+  {
+    "appId": "com.djp.intuisconnect",
+    "name": "Intuis Connect",
+    "developerName": "JP D",
+    "developerId": "69bacf29699c29709c9d91e2",
+    "version": "1.0.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-10T11:52:20.871Z",
+    "updatedAt": "2026-12-10T11:52:20.871Z",
+    "communityTopicId": 163313,
+    "discoveredAt": "2026-12-10T11:52:20.871Z"
+  },
+  {
+    "appId": "dk.hjohansen.duka",
+    "name": "DUKA",
+    "developerName": "Søren Johansen",
+    "developerId": "6b02d66f7a55d7d55993f039",
+    "version": "2.0.2",
+    "sourceRepository": "https://github.com/SorenHJohansen/homey-duka",
+    "publishedAt": "2026-12-10T11:52:20.872Z",
+    "updatedAt": "2026-12-10T11:52:20.872Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-10T11:52:20.871Z"
   }
 ]

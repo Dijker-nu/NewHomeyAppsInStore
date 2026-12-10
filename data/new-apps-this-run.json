@@ -1,1817 +1,391 @@
 [
   {
-    "id": "com.roypedrinis.sunshade",
+    "id": "com.djp.intuisconnect",
     "rating": null,
     "liveBuild": {
-      "id": 11,
+      "id": 2,
       "name": {
-        "en": "ShadeWise",
-        "fr": "ShadeWise",
-        "de": "ShadeWise",
-        "nl": "ShadeWise"
+        "en": "Intuis Connect",
+        "fr": "Intuis Connect",
+        "it": "Intuis Connect",
+        "de": "Intuis Connect",
+        "es": "Intuis Connect"
       },
-      "version": "1.6.7",
+      "version": "1.0.1",
       "readme": {
-        "en": "ShadeWise moves each of your blinds at the right moment, facade by facade. It follows the sun across the sky and knows when it really shines on each window, then combines this with the outside and inside temperature, the measured light and the Open-Meteo forecast. In summer the sunny facades close as the heat rises, in winter they open wide to let the sun warm your home, and at night the blinds close to keep the warmth in. Each season has its own settings, and you choose when the blinds may open in the morning, on weekdays and at the weekend, and how late they close in the evening to keep the view on your garden.\n\nIt works with blinds and sensors from any brand, or with Open-Meteo alone if you have no sensors. It retracts exterior blinds in strong wind or rain, never lowers a blind in front of an open French window, leaves a blind alone after you move it by hand, and warns you when a blind does not respond. A day simulation, statistics and four dashboard widgets show what ShadeWise does and why.\n\nShadeWise also includes a separate, optional section for gates, wickets and garage doors (Access tab, \"My gates\" widget and Flow cards), off by default. It can close them automatically after a delay or at sunset, open them when someone in the family arrives home, switch on a light at night and alert you when an access stays open or opens while nobody is home. It is fully independent from the blinds: a blind can never command a gate, and the other way round. Automatic closing relies on the safety photocells of your gate motor.\n",
-        "de": "ShadeWise bewegt jeden deiner Rollläden im richtigen Moment, Fassade für Fassade. Es folgt der Sonne über den Himmel und weiß, wann sie wirklich auf jedes Fenster scheint, und verbindet das mit der Außen- und Innentemperatur, der gemessenen Helligkeit und der Vorhersage von Open-Meteo. Im Sommer schließen sich die sonnigen Fassaden, wenn die Hitze steigt, im Winter öffnen sie sich weit, damit die Sonne dein Zuhause wärmt, und nachts schließen die Rollläden, um die Wärme drinnen zu halten. Jede Jahreszeit hat eigene Einstellungen, und du bestimmst, ab wann die Rollläden morgens öffnen dürfen, werktags wie am Wochenende, und wie lange sie abends offen bleiben, damit du den Blick in den Garten behältst.\n\nEs funktioniert mit Rollläden und Sensoren jeder Marke oder allein mit Open-Meteo, wenn du keine Sensoren hast. Es fährt Außenrollläden bei starkem Wind oder Regen ein, senkt nie einen Rollladen vor einer offenen Terrassentür, lässt einen Rollladen in Ruhe, nachdem du ihn von Hand bewegt hast, und warnt dich, wenn ein Rollladen nicht reagiert. Eine Tagessimulation, Statistiken und vier Dashboard-Widgets zeigen, was ShadeWise tut und warum.\n\nShadeWise enthält außerdem einen eigenen, optionalen und standardmäßig ausgeschalteten Bereich für Tore, Gartentüren und Garagentore (Reiter Zugänge, Widget „Meine Tore\" und Flow-Karten). Er kann sie nach einer Wartezeit oder bei Sonnenuntergang automatisch schließen, sie öffnen, wenn ein Familienmitglied nach Hause kommt, nachts ein Licht einschalten und dich warnen, wenn ein Zugang offen bleibt oder sich öffnet, während niemand zu Hause ist. Er ist völlig unabhängig von den Rollläden: Ein Rollladen kann nie ein Tor steuern und umgekehrt. Das automatische Schließen setzt die Sicherheits-Lichtschranken des Torantriebs voraus.\n",
-        "fr": "ShadeWise bouge chacun de vos stores au bon moment, façade par façade. Il suit le soleil dans le ciel et sait quand il frappe vraiment chaque fenêtre, puis croise cela avec la température extérieure et intérieure, la luminosité mesurée et les prévisions d'Open-Meteo. L'été, les façades ensoleillées se ferment à mesure que la chaleur monte ; l'hiver, elles s'ouvrent en grand pour laisser le soleil chauffer la maison ; la nuit, les stores se ferment pour garder la chaleur. Chaque saison a ses propres réglages, et vous choisissez à partir de quelle heure les stores peuvent s'ouvrir le matin, en semaine comme le week-end, et jusqu'à quelle heure ils restent ouverts le soir pour garder la vue sur le jardin.\n\nIl fonctionne avec les stores et les sondes de toutes les marques, ou avec Open-Meteo seul si vous n'avez pas de sonde. Il remonte les stores extérieurs par vent fort ou par pluie, ne descend jamais un store devant une porte-fenêtre ouverte, laisse tranquille un store que vous avez bougé à la main et vous prévient quand un store ne répond pas. Une simulation de la journée, des statistiques et quatre widgets de tableau de bord montrent ce que fait ShadeWise et pourquoi.\n\nShadeWise comprend aussi une section à part, facultative et désactivée par défaut, pour les portails, portillons et portes de garage (onglet Accès, widget « Mes accès » et cartes Flow). Elle peut les refermer automatiquement après un délai ou au coucher du soleil, les ouvrir quand un membre de la famille rentre, allumer un éclairage la nuit et vous alerter quand un accès reste ouvert ou s'ouvre alors que personne n'est là. Elle est totalement indépendante des stores : un store ne peut jamais commander un portail, et inversement. La refermeture automatique repose sur les cellules de sécurité du moteur.\n",
-        "nl": "ShadeWise beweegt elk van je rolluiken op het juiste moment, gevel per gevel. Het volgt de zon langs de hemel en weet wanneer die echt op elk raam schijnt, en combineert dat met de buiten- en binnentemperatuur, de gemeten lichtsterkte en de verwachting van Open-Meteo. In de zomer sluiten de zonnige gevels naarmate het warmer wordt, in de winter gaan ze wijd open zodat de zon je huis verwarmt, en 's nachts gaan de rolluiken dicht om de warmte binnen te houden. Elk seizoen heeft eigen instellingen, en jij kiest vanaf wanneer de rolluiken 's ochtends open mogen, doordeweeks en in het weekend, en hoe lang ze 's avonds open blijven voor het uitzicht op je tuin.\n\nHet werkt met rolluiken en sensoren van elk merk, of alleen met Open-Meteo als je geen sensoren hebt. Het haalt buitenrolluiken op bij harde wind of regen, laat nooit een rolluik zakken voor een open terrasdeur, laat een rolluik met rust nadat je het met de hand hebt bewogen en waarschuwt je als een rolluik niet reageert. Een dagsimulatie, statistieken en vier dashboardwidgets laten zien wat ShadeWise doet en waarom.\n\nShadeWise bevat ook een apart, optioneel en standaard uitgeschakeld onderdeel voor poorten, tuindeuren en garagedeuren (tabblad Toegang, widget „Mijn poorten\" en Flow-kaarten). Het kan ze na een wachttijd of bij zonsondergang automatisch sluiten, openen wanneer een gezinslid thuiskomt, 's nachts een lamp aanzetten en je waarschuwen als een toegang open blijft of opengaat terwijl er niemand thuis is. Het staat volledig los van de rolluiken: een rolluik kan nooit een poort bedienen, en omgekeerd. Automatisch sluiten vertrouwt op de veiligheidsfotocellen van de poortmotor.\n"
+        "en": "Add the electric radiators linked to your Intuis Connect account and make each room part of your daily routines. Set a temporary temperature or return to the heating schedule from your dashboard or a Flow.\n\nRadiators in the same Intuis room share its temperature setting. Each radiator appears as a separate device when Intuis identifies it individually. Models controlled by pilot wire offer the orders supported by the installation. This is a community integration and uses the Intuis Connect service.\n\n",
+        "de": "Füge die Elektroheizkörper deines Intuis-Connect-Kontos hinzu und binde jeden Raum in deine Routinen ein. Stelle im Dashboard oder in einem Flow vorübergehend eine Temperatur ein oder kehre zum Heizzeitplan zurück.\n\nHeizkörper im selben Intuis-Raum teilen sich ihre Solltemperatur. Jeder Heizkörper erscheint als eigenes Gerät, sofern Intuis ihn einzeln erkennt. Geräte mit Steuerdraht bieten die von der Anlage unterstützten Befehle. Diese Community-Integration nutzt den Dienst Intuis Connect.\n\n",
+        "es": "Añade los radiadores eléctricos de tu cuenta Intuis Connect e incorpora cada habitación a tus rutinas. Ajusta una temperatura temporal o vuelve al programa de calefacción desde el panel o un Flow.\n\nLos radiadores de una misma habitación Intuis comparten su consigna. Cada radiador aparece como dispositivo separado cuando Intuis lo identifica individualmente. Los equipos con hilo piloto ofrecen las órdenes admitidas por la instalación. Esta integración comunitaria utiliza el servicio Intuis Connect.\n\n",
+        "fr": "Ajoutez les radiateurs électriques de votre compte Intuis Connect et intégrez chaque pièce à vos routines. Réglez une température temporaire ou revenez au planning de chauffage depuis le tableau de bord ou un Flow.\n\nLes radiateurs d’une même pièce Intuis partagent sa consigne. Chaque radiateur apparaît séparément lorsqu’Intuis l’identifie individuellement. Les appareils à fil pilote proposent les ordres pris en charge par l’installation. Cette intégration communautaire utilise le service Intuis Connect.\n\n",
+        "it": "Aggiungi i radiatori elettrici del tuo account Intuis Connect e inserisci ogni stanza nelle tue routine. Imposta una temperatura temporanea o riprendi il programma di riscaldamento dal pannello di controllo o da un Flow.\n\nI radiatori nella stessa stanza Intuis condividono la temperatura impostata. Ogni radiatore compare separatamente quando Intuis lo identifica singolarmente. I dispositivi con filo pilota offrono gli ordini supportati dall’impianto. Questa integrazione della comunità usa il servizio Intuis Connect.\n\n"
       },
       "description": {
-        "en": "Smart blinds that follow the sun, the heat and the forecast",
-        "fr": "Des stores qui suivent le soleil, la chaleur et la météo à venir",
-        "de": "Intelligente Rollläden, die Sonne, Hitze und Wettervorhersage folgen",
-        "nl": "Slimme rolluiken die de zon, de warmte en de weersverwachting volgen"
+        "en": "Bring room-by-room warmth to your routines",
+        "fr": "Le chauffage pièce par pièce au rythme de vos routines",
+        "it": "Il riscaldamento stanza per stanza segue le tue routine",
+        "de": "Wärme für jeden Raum, passend zu deinem Alltag",
+        "es": "Calor habitación por habitación al ritmo de tus rutinas"
       },
       "category": "climate",
-      "brandColor": "#D97706",
-      "icon": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/assets/icon.svg",
-      "imageSmall": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/assets/images/small.png",
-      "imageLarge": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/assets/images/large.png",
+      "brandColor": "#29434B",
+      "icon": "https://apps.homeycdn.net/app/com.djp.intuisconnect/2/5b842f29-5ca7-4579-8bd1-ca7c02567ad0/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.djp.intuisconnect/2/5b842f29-5ca7-4579-8bd1-ca7c02567ad0/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.djp.intuisconnect/2/5b842f29-5ca7-4579-8bd1-ca7c02567ad0/assets/images/large.png",
       "drivers": [
         {
-          "id": "blind",
+          "id": "radiator",
           "name": {
-            "en": "ShadeWise blind",
-            "fr": "Store ShadeWise",
-            "de": "ShadeWise-Rollladen",
-            "nl": "ShadeWise-rolluik"
+            "en": "Electric radiator",
+            "fr": "Radiateur électrique",
+            "it": "Radiatore elettrico",
+            "de": "Elektroheizkörper",
+            "es": "Radiador eléctrico"
           },
-          "class": "other",
+          "class": "thermostat",
           "capabilities": [
-            "sunshade_auto",
-            "sunshade_position",
-            "sunshade_reason",
-            "sunshade_moves_today",
-            "sunshade_heat_today",
-            "alarm_generic"
+            "measure_temperature",
+            "target_temperature",
+            "thermostat_mode",
+            "alarm_connectivity"
           ],
           "capabilitiesOptions": {
-            "alarm_generic": {
+            "target_temperature": {
+              "min": 7,
+              "max": 28,
+              "step": 0.5
+            },
+            "thermostat_mode": {
+              "values": [
+                {
+                  "id": "auto",
+                  "title": {
+                    "en": "Schedule",
+                    "fr": "Planning",
+                    "it": "Programma",
+                    "de": "Zeitplan",
+                    "es": "Programa"
+                  }
+                },
+                {
+                  "id": "heat",
+                  "title": {
+                    "en": "Timed override",
+                    "fr": "Dérogation temporaire",
+                    "it": "Modifica temporanea",
+                    "de": "Zeitweise Änderung",
+                    "es": "Anulación temporal"
+                  }
+                }
+              ]
+            },
+            "alarm_contact": {
               "title": {
-                "en": "Command problem",
-                "fr": "Problème de commande",
-                "de": "Steuerungsproblem",
-                "nl": "Bedieningsprobleem"
-              },
-              "insights": true
+                "en": "Open window detected",
+                "fr": "Fenêtre ouverte détectée",
+                "it": "Finestra aperta rilevata",
+                "de": "Offenes Fenster erkannt",
+                "es": "Ventana abierta detectada"
+              }
             }
           },
-          "imageSmall": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/drivers/blind/assets/images/small.png",
-          "imageLarge": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/drivers/blind/assets/images/large.png",
+          "imageSmall": "https://apps.homeycdn.net/app/com.djp.intuisconnect/2/5b842f29-5ca7-4579-8bd1-ca7c02567ad0/drivers/radiator/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.djp.intuisconnect/2/5b842f29-5ca7-4579-8bd1-ca7c02567ad0/drivers/radiator/assets/images/large.png",
           "platforms": [
             "local"
           ],
-          "connectivity": [],
-          "icon": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/drivers/blind/assets/icon.svg"
+          "connectivity": [
+            "cloud"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.djp.intuisconnect/2/5b842f29-5ca7-4579-8bd1-ca7c02567ad0/drivers/radiator/assets/icon.svg"
         }
       ],
       "flow": {
         "triggers": [
           {
-            "id": "access_closed",
+            "id": "schedule_changed",
             "title": {
-              "en": "An access closed",
-              "fr": "Un accès s'est fermé",
-              "de": "Ein Zugang wurde geschlossen",
-              "nl": "Een toegang ging dicht"
-            },
-            "titleFormatted": {
-              "en": "[[access]] closed",
-              "fr": "[[access]] s'est fermé",
-              "de": "[[access]] wurde geschlossen",
-              "nl": "[[access]] ging dicht"
+              "en": "The schedule status changes",
+              "fr": "L’état du planning change",
+              "it": "Lo stato del programma cambia",
+              "de": "Der Zeitplanstatus ändert sich",
+              "es": "Cambia el estado del programa"
             },
             "args": [
               {
-                "type": "autocomplete",
-                "name": "access",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "placeholder": {
-                  "en": "Gate, garage…",
-                  "fr": "Portail, garage…",
-                  "de": "Tor, Garage…",
-                  "nl": "Poort, garage…"
-                }
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator"
               }
             ],
             "tokens": [
               {
-                "name": "access",
-                "type": "string",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "example": {
-                  "en": "Gate",
-                  "fr": "Portail",
-                  "de": "Tor",
-                  "nl": "Poort"
-                }
-              }
-            ]
-          },
-          {
-            "id": "access_failed",
-            "title": {
-              "en": "An access did not close",
-              "fr": "Un accès ne s'est pas fermé",
-              "de": "Ein Zugang hat nicht geschlossen",
-              "nl": "Een toegang ging niet dicht"
-            },
-            "titleFormatted": {
-              "en": "[[access]] did not close",
-              "fr": "[[access]] ne s'est pas fermé",
-              "de": "[[access]] hat nicht geschlossen",
-              "nl": "[[access]] ging niet dicht"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "access",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "placeholder": {
-                  "en": "Gate, garage…",
-                  "fr": "Portail, garage…",
-                  "de": "Tor, Garage…",
-                  "nl": "Poort, garage…"
-                }
-              }
-            ],
-            "tokens": [
-              {
-                "name": "access",
-                "type": "string",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "example": {
-                  "en": "Gate",
-                  "fr": "Portail",
-                  "de": "Tor",
-                  "nl": "Poort"
-                }
-              }
-            ]
-          },
-          {
-            "id": "access_left_open",
-            "title": {
-              "en": "An access was left open",
-              "fr": "Un accès est resté ouvert",
-              "de": "Ein Zugang blieb offen",
-              "nl": "Een toegang bleef open"
-            },
-            "titleFormatted": {
-              "en": "[[access]] was left open",
-              "fr": "[[access]] est resté ouvert",
-              "de": "[[access]] blieb offen",
-              "nl": "[[access]] bleef open"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "access",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "placeholder": {
-                  "en": "Gate, garage…",
-                  "fr": "Portail, garage…",
-                  "de": "Tor, Garage…",
-                  "nl": "Poort, garage…"
-                }
-              }
-            ],
-            "tokens": [
-              {
-                "name": "access",
-                "type": "string",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "example": {
-                  "en": "Gate",
-                  "fr": "Portail",
-                  "de": "Tor",
-                  "nl": "Poort"
-                }
-              },
-              {
-                "name": "minutes",
-                "type": "number",
-                "title": {
-                  "en": "Minutes",
-                  "fr": "Minutes",
-                  "de": "Minuten",
-                  "nl": "Minuten"
-                },
-                "example": 15
-              }
-            ]
-          },
-          {
-            "id": "access_opened",
-            "title": {
-              "en": "An access opened",
-              "fr": "Un accès s'est ouvert",
-              "de": "Ein Zugang wurde geöffnet",
-              "nl": "Een toegang ging open"
-            },
-            "titleFormatted": {
-              "en": "[[access]] opened",
-              "fr": "[[access]] s'est ouvert",
-              "de": "[[access]] wurde geöffnet",
-              "nl": "[[access]] ging open"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "access",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "placeholder": {
-                  "en": "Gate, garage…",
-                  "fr": "Portail, garage…",
-                  "de": "Tor, Garage…",
-                  "nl": "Poort, garage…"
-                }
-              }
-            ],
-            "tokens": [
-              {
-                "name": "access",
-                "type": "string",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "example": {
-                  "en": "Gate",
-                  "fr": "Portail",
-                  "de": "Tor",
-                  "nl": "Poort"
-                }
-              }
-            ]
-          },
-          {
-            "id": "app_resumed",
-            "title": {
-              "en": "ShadeWise resumed",
-              "fr": "ShadeWise a repris",
-              "de": "ShadeWise wurde fortgesetzt",
-              "nl": "ShadeWise is hervat"
-            }
-          },
-          {
-            "id": "app_suspended",
-            "title": {
-              "en": "ShadeWise was suspended",
-              "fr": "ShadeWise a été suspendu",
-              "de": "ShadeWise wurde ausgesetzt",
-              "nl": "ShadeWise is onderbroken"
-            },
-            "tokens": [
-              {
-                "name": "minutes",
-                "type": "number",
-                "title": {
-                  "en": "Minutes",
-                  "fr": "Minutes",
-                  "de": "Minuten",
-                  "nl": "Minuten"
-                },
-                "example": 120
-              }
-            ]
-          },
-          {
-            "id": "blind_paused",
-            "title": {
-              "en": "A blind was paused after a manual command",
-              "fr": "Un store a été mis en pause après une commande manuelle",
-              "de": "Ein Rollladen wurde nach einer manuellen Bedienung pausiert",
-              "nl": "Een rolluik is gepauzeerd na een handmatige bediening"
-            },
-            "tokens": [
-              {
-                "type": "string",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                },
-                "example": {
-                  "en": "Office blind",
-                  "fr": "Store Bureau",
-                  "de": "Rollladen Büro",
-                  "nl": "Rolluik kantoor"
-                }
-              },
-              {
-                "type": "number",
-                "name": "minutes",
-                "title": {
-                  "en": "Duration (min)",
-                  "fr": "Durée (min)",
-                  "de": "Dauer (min)",
-                  "nl": "Duur (min)"
-                },
-                "example": 60
-              },
-              {
-                "type": "string",
-                "name": "reason",
-                "title": {
-                  "en": "Reason",
-                  "fr": "Raison",
-                  "de": "Grund",
-                  "nl": "Reden"
-                },
-                "example": {
-                  "en": "Manual command",
-                  "fr": "Commande manuelle",
-                  "de": "Manuelle Bedienung",
-                  "nl": "Handmatige bediening"
-                }
-              }
-            ]
-          },
-          {
-            "id": "blind_problem",
-            "title": {
-              "en": "A blind is not responding",
-              "fr": "Un store ne répond pas",
-              "de": "Ein Rollladen reagiert nicht",
-              "nl": "Een rolluik reageert niet"
-            },
-            "hint": {
-              "en": "The blind did not reach the requested position after two attempts, or cannot be reached.",
-              "fr": "Le store n'a pas atteint la position demandée après deux essais, ou il est injoignable.",
-              "de": "Der Rollladen hat die gewünschte Position nach zwei Versuchen nicht erreicht oder ist nicht erreichbar.",
-              "nl": "Het rolluik heeft na twee pogingen de gevraagde positie niet bereikt, of is onbereikbaar."
-            },
-            "tokens": [
-              {
-                "type": "string",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                },
-                "example": {
-                  "en": "Office blind",
-                  "fr": "Store Bureau",
-                  "de": "Rollladen Büro",
-                  "nl": "Rolluik kantoor"
-                }
-              },
-              {
-                "type": "string",
-                "name": "problem",
-                "title": {
-                  "en": "Problem",
-                  "fr": "Problème",
-                  "de": "Problem",
-                  "nl": "Probleem"
-                },
-                "example": {
-                  "en": "Position not reached (40 % instead of 100 %)",
-                  "fr": "Position non atteinte (40 % au lieu de 100 %)",
-                  "de": "Position nicht erreicht (40 % statt 100 %)",
-                  "nl": "Positie niet bereikt (40 % in plaats van 100 %)"
-                }
-              }
-            ]
-          },
-          {
-            "id": "blind_resumed",
-            "title": {
-              "en": "A blind resumed automatic control",
-              "fr": "Un store a repris le suivi automatique",
-              "de": "Ein Rollladen ist wieder im Automatikbetrieb",
-              "nl": "Een rolluik is terug in automatische modus"
-            },
-            "tokens": [
-              {
-                "type": "string",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                },
-                "example": {
-                  "en": "Office blind",
-                  "fr": "Store Bureau",
-                  "de": "Rollladen Büro",
-                  "nl": "Rolluik kantoor"
-                }
-              },
-              {
-                "type": "string",
-                "name": "reason",
-                "title": {
-                  "en": "Reason",
-                  "fr": "Raison",
-                  "de": "Grund",
-                  "nl": "Reden"
-                },
-                "example": {
-                  "en": "The sun left the facade",
-                  "fr": "Le soleil a quitté la façade",
-                  "de": "Die Sonne hat die Fassade verlassen",
-                  "nl": "De zon heeft de gevel verlaten"
-                }
-              }
-            ]
-          },
-          {
-            "id": "nap_ended",
-            "title": {
-              "en": "A nap ended",
-              "fr": "Une sieste est terminée",
-              "de": "Ein Mittagsschlaf ist beendet",
-              "nl": "Een middagdutje is voorbij"
-            },
-            "tokens": [
-              {
-                "type": "string",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                },
-                "example": {
-                  "en": "Romain's blind",
-                  "fr": "Store Chambre de Romain",
-                  "de": "Rollladen Kinderzimmer",
-                  "nl": "Rolluik kinderkamer"
-                }
-              },
-              {
-                "type": "string",
-                "name": "reason",
-                "title": {
-                  "en": "Reason",
-                  "fr": "Raison",
-                  "de": "Grund",
-                  "nl": "Reden"
-                },
-                "example": {
-                  "en": "raised by hand",
-                  "fr": "relevé à la main",
-                  "de": "von Hand hochgefahren",
-                  "nl": "met de hand opgehaald"
-                }
-              }
-            ]
-          },
-          {
-            "id": "nap_started",
-            "title": {
-              "en": "A nap started",
-              "fr": "Une sieste a commencé",
-              "de": "Ein Mittagsschlaf hat begonnen",
-              "nl": "Een middagdutje is begonnen"
-            },
-            "hint": {
-              "en": "A blind with nap mode was closed by hand during the nap hours: ShadeWise leaves it alone until it is raised again.",
-              "fr": "Un store en mode sieste a été fermé à la main pendant la plage de sieste : ShadeWise n'y touche plus jusqu'à ce qu'il soit relevé.",
-              "de": "Ein Rollladen mit Mittagsschlaf-Modus wurde in der Schlafzeit von Hand geschlossen: ShadeWise lässt ihn in Ruhe, bis er wieder hochgefahren wird.",
-              "nl": "Een rolluik met dutjesmodus werd tijdens de dutjesuren met de hand gesloten: ShadeWise laat het met rust tot het weer wordt opgehaald."
-            },
-            "tokens": [
-              {
-                "type": "string",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                },
-                "example": {
-                  "en": "Romain's blind",
-                  "fr": "Store Chambre de Romain",
-                  "de": "Rollladen Kinderzimmer",
-                  "nl": "Rolluik kinderkamer"
-                }
-              },
-              {
-                "type": "string",
-                "name": "until",
-                "title": {
-                  "en": "At the latest until",
-                  "fr": "Au plus tard jusqu'à",
-                  "de": "Spätestens bis",
-                  "nl": "Uiterlijk tot"
-                },
-                "example": {
-                  "en": "16:45",
-                  "fr": "16:45",
-                  "de": "16:45",
-                  "nl": "16:45"
-                }
-              }
-            ]
-          },
-          {
-            "id": "position_calculated",
-            "title": {
-              "en": "A new blind position was calculated",
-              "fr": "Une nouvelle position de store a été calculée",
-              "de": "Eine neue Rollladenposition wurde berechnet",
-              "nl": "Er is een nieuwe rolluikpositie berekend"
-            },
-            "titleFormatted": {
-              "en": "A new position was calculated for [[blind]]",
-              "fr": "Une nouvelle position a été calculée pour [[blind]]",
-              "de": "Für [[blind]] wurde eine neue Position berechnet",
-              "nl": "Er is een nieuwe positie berekend voor [[blind]]"
-            },
-            "hint": {
-              "en": "Use this card to drive any blind, even one ShadeWise cannot control directly.",
-              "fr": "Utilisez cette carte pour piloter n'importe quel store, même s'il n'est pas contrôlé directement par ShadeWise.",
-              "de": "Mit dieser Karte steuerst du jeden Rollladen, auch einen, den ShadeWise nicht direkt bedienen kann.",
-              "nl": "Met deze kaart stuur je elk rolluik aan, ook een dat ShadeWise niet rechtstreeks kan bedienen."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                },
-                "placeholder": {
-                  "en": "Choose a blind",
-                  "fr": "Choisissez un store",
-                  "de": "Rollladen wählen",
-                  "nl": "Kies een rolluik"
-                }
-              }
-            ],
-            "tokens": [
-              {
-                "type": "number",
-                "name": "position",
-                "title": {
-                  "en": "Opening (%)",
-                  "fr": "Ouverture (%)",
-                  "de": "Öffnung (%)",
-                  "nl": "Opening (%)"
-                },
-                "example": 40
-              },
-              {
-                "type": "string",
-                "name": "reason",
-                "title": {
-                  "en": "Reason",
-                  "fr": "Raison",
-                  "de": "Grund",
-                  "nl": "Reden"
-                },
-                "example": {
-                  "en": "Heat protection",
-                  "fr": "Protection contre la chaleur",
-                  "de": "Hitzeschutz",
-                  "nl": "Hittebescherming"
-                }
-              },
-              {
+                "name": "scheduled",
                 "type": "boolean",
-                "name": "sun_on_facade",
                 "title": {
-                  "en": "Sun on facade",
-                  "fr": "Soleil sur la façade",
-                  "de": "Sonne auf der Fassade",
-                  "nl": "Zon op de gevel"
-                },
-                "example": true
-              }
-            ]
-          },
-          {
-            "id": "safety_changed",
-            "title": {
-              "en": "A weather safety was activated or lifted",
-              "fr": "Une sécurité météo s'est déclenchée ou a été levée",
-              "de": "Eine Wettersicherung wurde aktiviert oder aufgehoben",
-              "nl": "Een weerbeveiliging is geactiveerd of opgeheven"
-            },
-            "hint": {
-              "en": "Wind, rain or frost. Handy to get a notification.",
-              "fr": "Vent, pluie ou gel. Pratique pour recevoir une notification.",
-              "de": "Wind, Regen oder Frost. Praktisch für eine Benachrichtigung.",
-              "nl": "Wind, regen of vorst. Handig voor een melding."
-            },
-            "tokens": [
-              {
-                "type": "string",
-                "name": "safety",
-                "title": {
-                  "en": "Safety",
-                  "fr": "Sécurité",
-                  "de": "Sicherung",
-                  "nl": "Beveiliging"
-                },
-                "example": {
-                  "en": "Strong wind",
-                  "fr": "Vent fort",
-                  "de": "Starker Wind",
-                  "nl": "Harde wind"
+                  "en": "Schedule active",
+                  "fr": "Planning actif",
+                  "it": "Programma attivo",
+                  "de": "Zeitplan aktiv",
+                  "es": "Programa activo"
                 }
-              },
-              {
-                "type": "boolean",
-                "name": "active",
-                "title": {
-                  "en": "Active",
-                  "fr": "Active",
-                  "de": "Aktiv",
-                  "nl": "Actief"
-                },
-                "example": true
-              }
-            ]
-          },
-          {
-            "id": "season_changed",
-            "title": {
-              "en": "The season changed",
-              "fr": "La saison a changé",
-              "de": "Die Jahreszeit hat gewechselt",
-              "nl": "Het seizoen is veranderd"
-            },
-            "hint": {
-              "en": "In automatic mode, the season follows the months, adjusted by the outside temperature (last 24 h and tomorrow's forecast), unless a season is forced.",
-              "fr": "En mode automatique, la saison suit les mois, corrigée par la température extérieure (dernières 24 h et prévision de demain), sauf si une saison est forcée.",
-              "de": "Im Automatikmodus folgt die Jahreszeit den Monaten, korrigiert durch die Außentemperatur (letzte 24 h und Vorhersage für morgen), sofern keine Jahreszeit erzwungen ist.",
-              "nl": "In automatische modus volgt het seizoen de maanden, bijgestuurd door de buitentemperatuur (laatste 24 u en de voorspelling voor morgen), tenzij een seizoen is geforceerd."
-            },
-            "tokens": [
-              {
-                "type": "string",
-                "name": "season",
-                "title": {
-                  "en": "Season",
-                  "fr": "Saison",
-                  "de": "Jahreszeit",
-                  "nl": "Seizoen"
-                },
-                "example": {
-                  "en": "Summer",
-                  "fr": "Été",
-                  "de": "Sommer",
-                  "nl": "Zomer"
-                }
-              },
-              {
-                "type": "number",
-                "name": "average",
-                "title": {
-                  "en": "Reference temperature (°C)",
-                  "fr": "Température de référence (°C)",
-                  "de": "Referenztemperatur (°C)",
-                  "nl": "Referentietemperatuur (°C)"
-                },
-                "example": 19.5
               }
             ]
           }
         ],
         "conditions": [
           {
-            "id": "access_is_open",
+            "id": "is_scheduled",
             "title": {
-              "en": "Access !{{is|is not}} open",
-              "fr": "Accès !{{ouvert|fermé}}",
-              "de": "Zugang !{{ist|ist nicht}} offen",
-              "nl": "Toegang !{{is|is niet}} open"
-            },
-            "titleFormatted": {
-              "en": "[[access]] !{{is|is not}} open",
-              "fr": "[[access]] !{{est|n'est pas}} ouvert",
-              "de": "[[access]] !{{ist|ist nicht}} offen",
-              "nl": "[[access]] !{{is|is niet}} open"
+              "en": "Follows the schedule",
+              "fr": "Suit le planning",
+              "it": "Segue il programma",
+              "de": "Folgt dem Zeitplan",
+              "es": "Sigue el programa"
             },
             "args": [
               {
-                "type": "autocomplete",
-                "name": "access",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "placeholder": {
-                  "en": "Gate, garage…",
-                  "fr": "Portail, garage…",
-                  "de": "Tor, Garage…",
-                  "nl": "Poort, garage…"
-                }
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator"
               }
             ]
-          },
-          {
-            "id": "automation_active",
-            "title": {
-              "en": "ShadeWise automation !{{is|is not}} active",
-              "fr": "L'automatisation ShadeWise !{{est|n'est pas}} active",
-              "de": "Die ShadeWise-Automatik !{{ist|ist nicht}} aktiv",
-              "nl": "De ShadeWise-automatisering !{{is|is niet}} actief"
-            },
-            "hint": {
-              "en": "Active means turned on and not suspended.",
-              "fr": "Active signifie activée et non suspendue.",
-              "de": "Aktiv bedeutet eingeschaltet und nicht ausgesetzt.",
-              "nl": "Actief betekent ingeschakeld en niet onderbroken."
-            }
-          },
-          {
-            "id": "has_problem",
-            "title": {
-              "en": "A blind !{{is|is not}} faulty",
-              "fr": "Un store !{{est|n'est pas}} en défaut",
-              "de": "Ein Rollladen !{{hat|hat keine}} Störung",
-              "nl": "Een rolluik !{{heeft|heeft geen}} storing"
-            },
-            "titleFormatted": {
-              "en": "[[blind]] !{{is|is not}} faulty",
-              "fr": "[[blind]] !{{est|n'est pas}} en défaut",
-              "de": "[[blind]] !{{hat|hat keine}} Störung",
-              "nl": "[[blind]] !{{heeft|heeft geen}} storing"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                }
-              }
-            ]
-          },
-          {
-            "id": "is_napping",
-            "title": {
-              "en": "Nap !{{in progress|not in progress}}",
-              "fr": "Sieste !{{en cours|pas en cours}}",
-              "de": "Mittagsschlaf !{{läuft|läuft nicht}}",
-              "nl": "Dutje !{{bezig|niet bezig}}"
-            },
-            "titleFormatted": {
-              "en": "Nap !{{in progress|not in progress}} for [[blind]]",
-              "fr": "Sieste !{{en cours|pas en cours}} pour [[blind]]",
-              "de": "Mittagsschlaf !{{läuft|läuft nicht}} bei [[blind]]",
-              "nl": "Dutje !{{bezig|niet bezig}} bij [[blind]]"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                }
-              }
-            ]
-          },
-          {
-            "id": "is_paused",
-            "title": {
-              "en": "Automation !{{is|is not}} paused",
-              "fr": "L'automatisation !{{est|n'est pas}} en pause",
-              "de": "Die Automatik !{{ist|ist nicht}} pausiert",
-              "nl": "De automatisering !{{is|is niet}} gepauzeerd"
-            },
-            "titleFormatted": {
-              "en": "Automation of [[blind]] !{{is|is not}} paused",
-              "fr": "L'automatisation de [[blind]] !{{est|n'est pas}} en pause",
-              "de": "Die Automatik von [[blind]] !{{ist|ist nicht}} pausiert",
-              "nl": "De automatisering van [[blind]] !{{is|is niet}} gepauzeerd"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                }
-              }
-            ]
-          },
-          {
-            "id": "season_is",
-            "title": {
-              "en": "The season !{{is|is not}}",
-              "fr": "La saison !{{est|n'est pas}}",
-              "de": "Die Jahreszeit !{{ist|ist nicht}}",
-              "nl": "Het seizoen !{{is|is niet}}"
-            },
-            "titleFormatted": {
-              "en": "The season !{{is|is not}} [[season]]",
-              "fr": "La saison !{{est|n'est pas}} [[season]]",
-              "de": "Die Jahreszeit !{{ist|ist nicht}} [[season]]",
-              "nl": "Het seizoen !{{is|is niet}} [[season]]"
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "season",
-                "title": {
-                  "en": "Season",
-                  "fr": "Saison",
-                  "de": "Jahreszeit",
-                  "nl": "Seizoen"
-                },
-                "values": [
-                  {
-                    "id": "summer",
-                    "label": {
-                      "en": "summer",
-                      "fr": "été",
-                      "de": "Sommer",
-                      "nl": "zomer"
-                    }
-                  },
-                  {
-                    "id": "mid",
-                    "label": {
-                      "en": "mid-season",
-                      "fr": "mi-saison",
-                      "de": "Übergangszeit",
-                      "nl": "tussenseizoen"
-                    }
-                  },
-                  {
-                    "id": "winter",
-                    "label": {
-                      "en": "winter",
-                      "fr": "hiver",
-                      "de": "Winter",
-                      "nl": "winter"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "sun_on_facade",
-            "title": {
-              "en": "The sun !{{shines|does not shine}} on the facade",
-              "fr": "Le soleil !{{éclaire|n'éclaire pas}} la façade",
-              "de": "Die Sonne !{{scheint|scheint nicht}} auf die Fassade",
-              "nl": "De zon !{{schijnt|schijnt niet}} op de gevel"
-            },
-            "titleFormatted": {
-              "en": "The sun !{{shines|does not shine}} on the facade of [[blind]]",
-              "fr": "Le soleil !{{éclaire|n'éclaire pas}} la façade de [[blind]]",
-              "de": "Die Sonne !{{scheint|scheint nicht}} auf die Fassade von [[blind]]",
-              "nl": "De zon !{{schijnt|schijnt niet}} op de gevel van [[blind]]"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                }
-              }
-            ]
-          },
-          {
-            "id": "vacation_active",
-            "title": {
-              "en": "Vacation mode !{{is|is not}} on",
-              "fr": "Le mode vacances !{{est|n'est pas}} activé",
-              "de": "Der Urlaubsmodus !{{ist|ist nicht}} aktiv",
-              "nl": "De vakantiemodus !{{staat|staat niet}} aan"
-            }
           }
         ],
         "actions": [
           {
-            "id": "access_close",
+            "id": "resume_schedule",
             "title": {
-              "en": "Close an access",
-              "fr": "Fermer un accès",
-              "de": "Einen Zugang schließen",
-              "nl": "Een toegang sluiten"
-            },
-            "titleFormatted": {
-              "en": "Close [[access]]",
-              "fr": "Fermer [[access]]",
-              "de": "[[access]] schließen",
-              "nl": "[[access]] sluiten"
+              "en": "Resume the schedule",
+              "fr": "Reprendre le planning",
+              "it": "Riprendi il programma",
+              "de": "Zeitplan fortsetzen",
+              "es": "Reanudar el programa"
             },
             "hint": {
-              "en": "With an opening sensor, ShadeWise only sends the pulse when it is needed (never the opposite of what you ask).",
-              "fr": "Avec un capteur d'ouverture, ShadeWise n'envoie l'impulsion que si elle est utile (jamais l'inverse de ce qui est demandé).",
-              "de": "Mit einem Öffnungssensor sendet ShadeWise den Impuls nur, wenn er nötig ist (nie das Gegenteil des Gewünschten).",
-              "nl": "Met een openingssensor stuurt ShadeWise de puls alleen als het nodig is (nooit het omgekeerde van wat je vraagt)."
+              "en": "Applies to every radiator in the same Intuis room.",
+              "fr": "S’applique à tous les radiateurs de la même pièce Intuis.",
+              "it": "Si applica a tutti i radiatori della stessa stanza Intuis.",
+              "de": "Gilt für alle Heizkörper im selben Intuis-Raum.",
+              "es": "Se aplica a todos los radiadores de la misma habitación Intuis."
             },
             "args": [
               {
-                "type": "autocomplete",
-                "name": "access",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "placeholder": {
-                  "en": "Gate, garage…",
-                  "fr": "Portail, garage…",
-                  "de": "Tor, Garage…",
-                  "nl": "Poort, garage…"
-                }
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator"
               }
             ]
           },
           {
-            "id": "access_close_all",
+            "id": "temporary_pilot_order",
             "title": {
-              "en": "Close all open accesses",
-              "fr": "Fermer tous les accès ouverts",
-              "de": "Alle offenen Zugänge schließen",
-              "nl": "Alle open toegangen sluiten"
+              "en": "Set a temporary pilot-wire order",
+              "fr": "Appliquer un ordre fil pilote temporaire",
+              "it": "Imposta un ordine temporaneo del filo pilota",
+              "de": "Steuerdrahtbefehl vorübergehend einstellen",
+              "es": "Aplicar una orden temporal del hilo piloto"
+            },
+            "titleFormatted": {
+              "en": "Set [[order]] for [[minutes]] min",
+              "fr": "Appliquer [[order]] pendant [[minutes]] min",
+              "it": "Imposta [[order]] per [[minutes]] min",
+              "de": "[[order]] für [[minutes]] min einstellen",
+              "es": "Aplicar [[order]] durante [[minutes]] min"
             },
             "hint": {
-              "en": "Only accesses with an opening sensor (or a garage door device) are closed.",
-              "fr": "Seuls les accès avec un capteur d'ouverture (ou un appareil porte de garage) sont fermés.",
-              "de": "Nur Zugänge mit Öffnungssensor (oder Garagentor-Gerät) werden geschlossen.",
-              "nl": "Alleen toegangen met een openingssensor (of garagedeurapparaat) worden gesloten."
-            }
-          },
-          {
-            "id": "access_open",
-            "title": {
-              "en": "Open an access",
-              "fr": "Ouvrir un accès",
-              "de": "Einen Zugang öffnen",
-              "nl": "Een toegang openen"
-            },
-            "titleFormatted": {
-              "en": "Open [[access]]",
-              "fr": "Ouvrir [[access]]",
-              "de": "[[access]] öffnen",
-              "nl": "[[access]] openen"
-            },
-            "hint": {
-              "en": "With an opening sensor, ShadeWise only sends the pulse when it is needed (never the opposite of what you ask).",
-              "fr": "Avec un capteur d'ouverture, ShadeWise n'envoie l'impulsion que si elle est utile (jamais l'inverse de ce qui est demandé).",
-              "de": "Mit einem Öffnungssensor sendet ShadeWise den Impuls nur, wenn er nötig ist (nie das Gegenteil des Gewünschten).",
-              "nl": "Met een openingssensor stuurt ShadeWise de puls alleen als het nodig is (nooit het omgekeerde van wat je vraagt)."
+              "en": "Applies to every radiator in the same Intuis room.",
+              "fr": "S’applique à tous les radiateurs de la même pièce Intuis.",
+              "it": "Si applica a tutti i radiatori della stessa stanza Intuis.",
+              "de": "Gilt für alle Heizkörper im selben Intuis-Raum.",
+              "es": "Se aplica a todos los radiadores de la misma habitación Intuis."
             },
             "args": [
               {
-                "type": "autocomplete",
-                "name": "access",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "placeholder": {
-                  "en": "Gate, garage…",
-                  "fr": "Portail, garage…",
-                  "de": "Tor, Garage…",
-                  "nl": "Poort, garage…"
-                }
-              }
-            ]
-          },
-          {
-            "id": "access_toggle",
-            "title": {
-              "en": "Open or close an access",
-              "fr": "Ouvrir ou fermer un accès",
-              "de": "Einen Zugang öffnen oder schließen",
-              "nl": "Een toegang openen of sluiten"
-            },
-            "titleFormatted": {
-              "en": "Open or close [[access]]",
-              "fr": "Ouvrir ou fermer [[access]]",
-              "de": "[[access]] öffnen oder schließen",
-              "nl": "[[access]] openen of sluiten"
-            },
-            "hint": {
-              "en": "With an opening sensor, ShadeWise only sends the pulse when it is needed (never the opposite of what you ask).",
-              "fr": "Avec un capteur d'ouverture, ShadeWise n'envoie l'impulsion que si elle est utile (jamais l'inverse de ce qui est demandé).",
-              "de": "Mit einem Öffnungssensor sendet ShadeWise den Impuls nur, wenn er nötig ist (nie das Gegenteil des Gewünschten).",
-              "nl": "Met een openingssensor stuurt ShadeWise de puls alleen als het nodig is (nooit het omgekeerde van wat je vraagt)."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "access",
-                "title": {
-                  "en": "Access",
-                  "fr": "Accès",
-                  "de": "Zugang",
-                  "nl": "Toegang"
-                },
-                "placeholder": {
-                  "en": "Gate, garage…",
-                  "fr": "Portail, garage…",
-                  "de": "Tor, Garage…",
-                  "nl": "Poort, garage…"
-                }
-              }
-            ]
-          },
-          {
-            "id": "end_nap",
-            "title": {
-              "en": "End the nap",
-              "fr": "Terminer la sieste",
-              "de": "Mittagsschlaf beenden",
-              "nl": "Dutje beëindigen"
-            },
-            "titleFormatted": {
-              "en": "End the nap for [[blind]]",
-              "fr": "Terminer la sieste pour [[blind]]",
-              "de": "Mittagsschlaf für [[blind]] beenden",
-              "nl": "Dutje beëindigen voor [[blind]]"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                }
-              }
-            ]
-          },
-          {
-            "id": "pause_blind",
-            "title": {
-              "en": "Pause automation of a blind",
-              "fr": "Mettre en pause l'automatisation d'un store",
-              "de": "Automatik eines Rollladens pausieren",
-              "nl": "Automatisering van een rolluik pauzeren"
-            },
-            "titleFormatted": {
-              "en": "Pause automation of [[blind]] for [[minutes]] minutes",
-              "fr": "Mettre en pause [[blind]] pendant [[minutes]] minutes",
-              "de": "Automatik von [[blind]] für [[minutes]] Minuten pausieren",
-              "nl": "Automatisering van [[blind]] [[minutes]] minuten pauzeren"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                }
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator&capabilities=intuis_pilot_order"
               },
               {
-                "type": "number",
-                "name": "minutes",
-                "min": 1,
-                "max": 2880,
-                "step": 1,
-                "title": {
-                  "en": "Minutes",
-                  "fr": "Minutes",
-                  "de": "Minuten",
-                  "nl": "Minuten"
-                },
-                "placeholder": {
-                  "en": "60",
-                  "fr": "60",
-                  "de": "60",
-                  "nl": "60"
-                }
-              }
-            ]
-          },
-          {
-            "id": "recalculate",
-            "title": {
-              "en": "Recalculate and apply all blinds now",
-              "fr": "Recalculer et appliquer tous les stores maintenant",
-              "de": "Alle Rollläden jetzt neu berechnen und anwenden",
-              "nl": "Alle rolluiken nu opnieuw berekenen en toepassen"
-            }
-          },
-          {
-            "id": "resume_all",
-            "title": {
-              "en": "Resume ShadeWise",
-              "fr": "Reprendre ShadeWise",
-              "de": "ShadeWise fortsetzen",
-              "nl": "ShadeWise hervatten"
-            },
-            "hint": {
-              "en": "Ends a suspension (or turns automation back on) and recalculates every blind.",
-              "fr": "Met fin à une suspension (ou réactive l'automatisation) et recalcule tous les stores.",
-              "de": "Beendet eine Aussetzung (oder schaltet die Automatik wieder ein) und berechnet alle Rollläden neu.",
-              "nl": "Beëindigt een onderbreking (of zet de automatisering weer aan) en berekent alle rolluiken opnieuw."
-            }
-          },
-          {
-            "id": "resume_blind",
-            "title": {
-              "en": "Resume automation of a blind",
-              "fr": "Reprendre l'automatisation d'un store",
-              "de": "Automatik eines Rollladens fortsetzen",
-              "nl": "Automatisering van een rolluik hervatten"
-            },
-            "titleFormatted": {
-              "en": "Resume automation of [[blind]]",
-              "fr": "Reprendre l'automatisation de [[blind]]",
-              "de": "Automatik von [[blind]] fortsetzen",
-              "nl": "Automatisering van [[blind]] hervatten"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                }
-              }
-            ]
-          },
-          {
-            "id": "set_automation",
-            "title": {
-              "en": "Turn automation on or off",
-              "fr": "Activer ou désactiver l'automatisation",
-              "de": "Automatik ein- oder ausschalten",
-              "nl": "Automatisering aan- of uitzetten"
-            },
-            "titleFormatted": {
-              "en": "Turn ShadeWise automation [[state]]",
-              "fr": "Automatisation ShadeWise : [[state]]",
-              "de": "ShadeWise-Automatik [[state]]",
-              "nl": "ShadeWise-automatisering [[state]]"
-            },
-            "args": [
-              {
+                "name": "order",
                 "type": "dropdown",
-                "name": "state",
                 "title": {
-                  "en": "State",
-                  "fr": "État",
-                  "de": "Zustand",
-                  "nl": "Status"
+                  "en": "Pilot-wire order",
+                  "fr": "Ordre fil pilote",
+                  "it": "Ordine del filo pilota",
+                  "de": "Steuerdrahtbefehl",
+                  "es": "Orden del hilo piloto"
                 },
                 "values": [
                   {
-                    "id": "on",
-                    "label": {
-                      "en": "on",
-                      "fr": "activée",
-                      "de": "ein",
-                      "nl": "aan"
+                    "id": "comfort",
+                    "title": {
+                      "en": "Comfort",
+                      "fr": "Confort",
+                      "it": "Comfort",
+                      "de": "Komfort",
+                      "es": "Confort"
                     }
                   },
                   {
-                    "id": "off",
-                    "label": {
-                      "en": "off",
-                      "fr": "désactivée",
-                      "de": "aus",
-                      "nl": "uit"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "set_measure",
-            "title": {
-              "en": "Provide a measurement",
-              "fr": "Fournir une mesure",
-              "de": "Messwert übergeben",
-              "nl": "Meetwaarde doorgeven"
-            },
-            "titleFormatted": {
-              "en": "Set [[measure]] to [[value]]",
-              "fr": "Définir [[measure]] à [[value]]",
-              "de": "[[measure]] auf [[value]] setzen",
-              "nl": "[[measure]] instellen op [[value]]"
-            },
-            "hint": {
-              "en": "For sensors ShadeWise cannot read directly. Select the 'Flow' source in the settings. A value stays valid for 2 hours.",
-              "fr": "Pour les sondes que ShadeWise ne peut pas lire directement. Choisissez la source « Flow » dans les réglages. Une valeur reste valable 2 heures.",
-              "de": "Für Sensoren, die ShadeWise nicht direkt lesen kann. Wähle in den Einstellungen die Quelle „Flow“. Ein Wert bleibt 2 Stunden gültig.",
-              "nl": "Voor sensoren die ShadeWise niet rechtstreeks kan uitlezen. Kies in de instellingen de bron 'Flow'. Een waarde blijft 2 uur geldig."
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "measure",
-                "title": {
-                  "en": "Measurement",
-                  "fr": "Mesure",
-                  "de": "Messwert",
-                  "nl": "Meetwaarde"
-                },
-                "values": [
-                  {
-                    "id": "outside_temperature",
-                    "label": {
-                      "en": "outside temperature (°C)",
-                      "fr": "température extérieure (°C)",
-                      "de": "Außentemperatur (°C)",
-                      "nl": "buitentemperatuur (°C)"
+                    "id": "eco",
+                    "title": {
+                      "en": "Eco",
+                      "fr": "Éco",
+                      "it": "Eco",
+                      "de": "Eco",
+                      "es": "Eco"
                     }
                   },
                   {
-                    "id": "inside_temperature",
-                    "label": {
-                      "en": "inside temperature (°C)",
-                      "fr": "température intérieure (°C)",
-                      "de": "Innentemperatur (°C)",
-                      "nl": "binnentemperatuur (°C)"
-                    }
-                  },
-                  {
-                    "id": "luminance",
-                    "label": {
-                      "en": "luminance (lux)",
-                      "fr": "luminosité (lux)",
-                      "de": "Helligkeit (Lux)",
-                      "nl": "lichtsterkte (lux)"
-                    }
-                  },
-                  {
-                    "id": "wind_gust",
-                    "label": {
-                      "en": "wind gusts (km/h)",
-                      "fr": "rafales de vent (km/h)",
-                      "de": "Windböen (km/h)",
-                      "nl": "windstoten (km/u)"
-                    }
-                  },
-                  {
-                    "id": "rain",
-                    "label": {
-                      "en": "rain (mm/h)",
-                      "fr": "pluie (mm/h)",
-                      "de": "Regen (mm/h)",
-                      "nl": "regen (mm/u)"
+                    "id": "frost",
+                    "title": {
+                      "en": "Frost protection",
+                      "fr": "Hors-gel",
+                      "it": "Antigelo",
+                      "de": "Frostschutz",
+                      "es": "Antihielo"
                     }
                   }
                 ]
               },
               {
-                "type": "number",
-                "name": "value",
-                "title": {
-                  "en": "Value",
-                  "fr": "Valeur",
-                  "de": "Wert",
-                  "nl": "Waarde"
-                }
-              }
-            ]
-          },
-          {
-            "id": "set_season",
-            "title": {
-              "en": "Set the season",
-              "fr": "Choisir la saison",
-              "de": "Jahreszeit festlegen",
-              "nl": "Seizoen instellen"
-            },
-            "titleFormatted": {
-              "en": "Set the season to [[season]]",
-              "fr": "Régler la saison sur [[season]]",
-              "de": "Jahreszeit auf [[season]] setzen",
-              "nl": "Seizoen instellen op [[season]]"
-            },
-            "hint": {
-              "en": "\"automatic\" lets ShadeWise follow the temperature again.",
-              "fr": "« automatique » rend la main à la détection par la température.",
-              "de": "„automatisch“ lässt ShadeWise wieder der Temperatur folgen.",
-              "nl": "\"automatisch\" laat ShadeWise weer de temperatuur volgen."
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "season",
-                "title": {
-                  "en": "Season",
-                  "fr": "Saison",
-                  "de": "Jahreszeit",
-                  "nl": "Seizoen"
-                },
-                "values": [
-                  {
-                    "id": "auto",
-                    "label": {
-                      "en": "automatic",
-                      "fr": "automatique",
-                      "de": "automatisch",
-                      "nl": "automatisch"
-                    }
-                  },
-                  {
-                    "id": "summer",
-                    "label": {
-                      "en": "summer",
-                      "fr": "été",
-                      "de": "Sommer",
-                      "nl": "zomer"
-                    }
-                  },
-                  {
-                    "id": "mid",
-                    "label": {
-                      "en": "mid-season",
-                      "fr": "mi-saison",
-                      "de": "Übergangszeit",
-                      "nl": "tussenseizoen"
-                    }
-                  },
-                  {
-                    "id": "winter",
-                    "label": {
-                      "en": "winter",
-                      "fr": "hiver",
-                      "de": "Winter",
-                      "nl": "winter"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "set_vacation",
-            "title": {
-              "en": "Turn vacation mode on or off",
-              "fr": "Activer ou désactiver le mode vacances",
-              "de": "Urlaubsmodus ein- oder ausschalten",
-              "nl": "Vakantiemodus aan- of uitzetten"
-            },
-            "titleFormatted": {
-              "en": "Turn vacation mode [[state]]",
-              "fr": "Mode vacances : [[state]]",
-              "de": "Urlaubsmodus [[state]]",
-              "nl": "Vakantiemodus [[state]]"
-            },
-            "hint": {
-              "en": "Maximum heat protection, blinds closed every night at a slightly different time.",
-              "fr": "Protection maximale contre la chaleur, stores fermés chaque nuit à une heure qui varie légèrement.",
-              "de": "Maximaler Hitzeschutz, Rollläden jede Nacht zu einer leicht wechselnden Zeit geschlossen.",
-              "nl": "Maximale hittebescherming, rolluiken elke nacht op een iets ander tijdstip dicht."
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "state",
-                "title": {
-                  "en": "State",
-                  "fr": "État",
-                  "de": "Zustand",
-                  "nl": "Status"
-                },
-                "values": [
-                  {
-                    "id": "on",
-                    "label": {
-                      "en": "on",
-                      "fr": "activé",
-                      "de": "ein",
-                      "nl": "aan"
-                    }
-                  },
-                  {
-                    "id": "off",
-                    "label": {
-                      "en": "off",
-                      "fr": "désactivé",
-                      "de": "aus",
-                      "nl": "uit"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "start_nap",
-            "title": {
-              "en": "Start a nap",
-              "fr": "Démarrer une sieste",
-              "de": "Mittagsschlaf starten",
-              "nl": "Dutje starten"
-            },
-            "titleFormatted": {
-              "en": "Start a nap for [[blind]]",
-              "fr": "Démarrer une sieste pour [[blind]]",
-              "de": "Mittagsschlaf für [[blind]] starten",
-              "nl": "Dutje starten voor [[blind]]"
-            },
-            "hint": {
-              "en": "ShadeWise no longer moves this blind until the nap ends (blind raised by hand, end card, or maximum duration).",
-              "fr": "ShadeWise ne bouge plus ce store jusqu'à la fin de la sieste (store relevé à la main, carte de fin ou durée maximale).",
-              "de": "ShadeWise bewegt diesen Rollladen nicht mehr, bis der Mittagsschlaf endet (von Hand hochgefahren, Endkarte oder Höchstdauer).",
-              "nl": "ShadeWise beweegt dit rolluik niet meer tot het dutje voorbij is (met de hand opgehaald, eindkaart of maximale duur)."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "blind",
-                "title": {
-                  "en": "Blind",
-                  "fr": "Store",
-                  "de": "Rollladen",
-                  "nl": "Rolluik"
-                }
-              }
-            ]
-          },
-          {
-            "id": "suspend_all",
-            "title": {
-              "en": "Suspend ShadeWise for a while",
-              "fr": "Suspendre ShadeWise pendant un moment",
-              "de": "ShadeWise vorübergehend aussetzen",
-              "nl": "ShadeWise tijdelijk onderbreken"
-            },
-            "titleFormatted": {
-              "en": "Suspend all ShadeWise automation for [[minutes]] minutes",
-              "fr": "Suspendre toute l'automatisation ShadeWise pendant [[minutes]] minutes",
-              "de": "Die gesamte ShadeWise-Automatik für [[minutes]] Minuten aussetzen",
-              "nl": "Alle ShadeWise-automatisering [[minutes]] minuten onderbreken"
-            },
-            "hint": {
-              "en": "No blind is moved by ShadeWise until the time is up, then automation resumes on its own.",
-              "fr": "Aucun store n'est bougé par ShadeWise jusqu'à la fin du délai, puis l'automatisation reprend toute seule.",
-              "de": "ShadeWise bewegt bis zum Ablauf keinen Rollladen, danach läuft die Automatik von selbst weiter.",
-              "nl": "ShadeWise beweegt tot het einde geen enkel rolluik, daarna hervat de automatisering vanzelf."
-            },
-            "args": [
-              {
-                "type": "number",
                 "name": "minutes",
-                "min": 1,
-                "max": 10080,
+                "type": "number",
+                "min": 5,
+                "max": 720,
                 "step": 1,
-                "placeholder": {
-                  "en": "120",
-                  "fr": "120",
-                  "de": "120",
-                  "nl": "120"
-                },
                 "title": {
                   "en": "Minutes",
                   "fr": "Minutes",
+                  "it": "Minuti",
                   "de": "Minuten",
-                  "nl": "Minuten"
+                  "es": "Minutos"
+                }
+              }
+            ]
+          },
+          {
+            "id": "temporary_temperature",
+            "title": {
+              "en": "Set a temporary temperature",
+              "fr": "Régler une température temporaire",
+              "it": "Imposta una temperatura temporanea",
+              "de": "Temperatur vorübergehend einstellen",
+              "es": "Ajustar una temperatura temporal"
+            },
+            "titleFormatted": {
+              "en": "Set [[temperature]] °C for [[minutes]] min",
+              "fr": "Régler [[temperature]] °C pendant [[minutes]] min",
+              "it": "Imposta [[temperature]] °C per [[minutes]] min",
+              "de": "[[temperature]] °C für [[minutes]] min einstellen",
+              "es": "Ajustar [[temperature]] °C durante [[minutes]] min"
+            },
+            "hint": {
+              "en": "Applies to every radiator in the same Intuis room.",
+              "fr": "S’applique à tous les radiateurs de la même pièce Intuis.",
+              "it": "Si applica a tutti i radiatori della stessa stanza Intuis.",
+              "de": "Gilt für alle Heizkörper im selben Intuis-Raum.",
+              "es": "Se aplica a todos los radiadores de la misma habitación Intuis."
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator&capabilities=target_temperature"
+              },
+              {
+                "name": "temperature",
+                "type": "number",
+                "min": 7,
+                "max": 28,
+                "step": 0.5,
+                "title": {
+                  "en": "Temperature in °C",
+                  "fr": "Température en °C",
+                  "it": "Temperatura in °C",
+                  "de": "Temperatur in °C",
+                  "es": "Temperatura en °C"
+                }
+              },
+              {
+                "name": "minutes",
+                "type": "number",
+                "min": 5,
+                "max": 720,
+                "step": 1,
+                "title": {
+                  "en": "Minutes",
+                  "fr": "Minutes",
+                  "it": "Minuti",
+                  "de": "Minuten",
+                  "es": "Minutos"
                 }
               }
             ]
           }
         ]
       },
-      "widgets": {
-        "comfort": {
-          "name": {
-            "en": "Comfort report",
-            "fr": "Bilan confort",
-            "de": "Komfortbilanz",
-            "nl": "Comfortoverzicht"
-          },
-          "height": 380,
-          "settings": [
-            {
-              "id": "period",
-              "type": "dropdown",
-              "title": {
-                "en": "Period",
-                "fr": "Période",
-                "de": "Zeitraum",
-                "nl": "Periode"
-              },
-              "value": "7",
-              "values": [
-                {
-                  "id": "7",
-                  "title": {
-                    "en": "Last 7 days",
-                    "fr": "7 derniers jours",
-                    "de": "Letzte 7 Tage",
-                    "nl": "Laatste 7 dagen"
-                  }
-                },
-                {
-                  "id": "30",
-                  "title": {
-                    "en": "Last 30 days",
-                    "fr": "30 derniers jours",
-                    "de": "Letzte 30 Tage",
-                    "nl": "Laatste 30 dagen"
-                  }
-                }
-              ]
-            }
-          ],
-          "api": {
-            "getComfort": {
-              "method": "GET",
-              "path": "/"
-            }
-          },
-          "id": "comfort",
-          "previewDark": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/widgets/comfort/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/widgets/comfort/preview-light.png"
-        },
-        "my-access": {
-          "name": {
-            "en": "My gates",
-            "fr": "Mes accès",
-            "de": "Meine Tore",
-            "nl": "Mijn poorten"
-          },
-          "height": 160,
-          "api": {
-            "getAccess": {
-              "method": "GET",
-              "path": "/"
-            },
-            "command": {
-              "method": "POST",
-              "path": "/:id/:action"
-            }
-          },
-          "id": "my-access",
-          "settings": [],
-          "previewDark": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/widgets/my-access/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/widgets/my-access/preview-light.png"
-        },
-        "my-blinds": {
-          "name": {
-            "en": "My blinds",
-            "fr": "Mes stores",
-            "de": "Meine Rollläden",
-            "nl": "Mijn rolluiken"
-          },
-          "height": 520,
-          "settings": [
-            {
-              "id": "view",
-              "type": "dropdown",
-              "title": {
-                "en": "Display",
-                "fr": "Affichage",
-                "de": "Anzeige",
-                "nl": "Weergave"
-              },
-              "value": "both",
-              "values": [
-                {
-                  "id": "both",
-                  "title": {
-                    "en": "Compass and list",
-                    "fr": "Boussole et liste",
-                    "de": "Kompass und Liste",
-                    "nl": "Kompas en lijst"
-                  }
-                },
-                {
-                  "id": "compass",
-                  "title": {
-                    "en": "Compass only",
-                    "fr": "Boussole seule",
-                    "de": "Nur Kompass",
-                    "nl": "Alleen kompas"
-                  }
-                },
-                {
-                  "id": "list",
-                  "title": {
-                    "en": "List only",
-                    "fr": "Liste seule",
-                    "de": "Nur Liste",
-                    "nl": "Alleen lijst"
-                  }
-                }
-              ]
-            }
-          ],
-          "api": {
-            "getBlinds": {
-              "method": "GET",
-              "path": "/"
-            },
-            "resume": {
-              "method": "POST",
-              "path": "/resume/:id"
-            },
-            "suspend": {
-              "method": "POST",
-              "path": "/suspend"
-            },
-            "resumeAll": {
-              "method": "POST",
-              "path": "/resume-all"
-            },
-            "setPosition": {
-              "method": "POST",
-              "path": "/set/:id"
-            }
-          },
-          "id": "my-blinds",
-          "previewDark": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/widgets/my-blinds/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/widgets/my-blinds/preview-light.png"
-        },
-        "sun-day": {
-          "name": {
-            "en": "Sunny day",
-            "fr": "Ma journée ensoleillée",
-            "de": "Sonniger Tag",
-            "nl": "Zonnige dag"
-          },
-          "height": 325,
-          "settings": [
-            {
-              "id": "showTemp",
-              "type": "checkbox",
-              "title": {
-                "en": "Temperature curve",
-                "fr": "Courbe de température",
-                "de": "Temperaturkurve",
-                "nl": "Temperatuurcurve"
-              },
-              "value": true
-            },
-            {
-              "id": "showLux",
-              "type": "checkbox",
-              "title": {
-                "en": "Light strip",
-                "fr": "Bande de luminosité",
-                "de": "Lichtleiste",
-                "nl": "Lichtstrook"
-              },
-              "value": true
-            }
-          ],
-          "api": {
-            "getDay": {
-              "method": "GET",
-              "path": "/"
-            }
-          },
-          "id": "sun-day",
-          "previewDark": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/widgets/sun-day/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/widgets/sun-day/preview-light.png"
-        }
-      },
+      "widgets": null,
       "screensavers": [],
-      "homeyCommunityTopicId": 162169,
+      "homeyCommunityTopicId": null,
       "state": "live",
-      "stateChangedAt": "2026-12-09T12:26:39.465Z",
+      "stateChangedAt": "2026-12-10T09:41:52.577Z",
       "bugs": null,
       "homepage": null,
-      "support": "mailto:roypedrinis@me.com",
+      "support": null,
       "source": null,
       "contributors": null,
       "contributing": null,
-      "permissions": [
-        "homey:manager:api",
-        "homey:manager:geolocation",
-        "homey:app:com.roypedrinis.poolwise",
-        "homey:app:com.roypedrinis.gardenwise",
-        "homey:app:com.roypedrinis.climawise",
-        "homey:app:com.roypedrinis.airwise",
-        "homey:app:com.roypedrinis.lightwise",
-        "homey:app:com.roypedrinis.powerwise"
-      ],
+      "permissions": [],
       "apiScopes": null,
       "changelog": {
-        "fr": "Nouvel aperçu du widget « Mes accès ». La description de l'app présente maintenant la section Accès (portails et portes de garage).",
-        "en": "New preview for the \"My gates\" widget. The app description now presents the Access section (gates and garage doors).",
-        "de": "Neue Vorschau für das Widget „Meine Tore\". Die App-Beschreibung stellt jetzt den Bereich Zugänge (Tore und Garagentore) vor.",
-        "nl": "Nieuwe voorvertoning voor de widget „Mijn poorten\". De app-beschrijving stelt nu het onderdeel Toegang (poorten en garagedeuren) voor."
+        "en": "Update Intuis account connection for the app release.",
+        "fr": "Met à jour la connexion au compte Intuis pour la diffusion de l’app.",
+        "it": "Aggiorna la connessione all’account Intuis per il rilascio dell’app.",
+        "de": "Aktualisiert die Intuis-Kontoanmeldung für die Veröffentlichung der App.",
+        "es": "Actualiza la conexión con la cuenta Intuis para publicar la app."
       },
-      "compatibility": ">=12.3.0",
+      "compatibility": ">=12.9.0",
       "tags": {
         "en": [
-          "blinds",
-          "shutters",
-          "sun",
-          "solar",
-          "shade",
-          "heat",
-          "orientation",
-          "weather",
-          "open-meteo",
-          "wind",
-          "glare"
+          "radiator",
+          "heating",
+          "thermostat",
+          "campa",
+          "muller",
+          "netatmo"
         ],
         "fr": [
-          "stores",
-          "volets",
-          "soleil",
-          "solaire",
-          "ombrage",
-          "chaleur",
-          "orientation",
-          "météo",
-          "open-meteo",
-          "vent",
-          "éblouissement"
+          "radiateur",
+          "chauffage",
+          "thermostat",
+          "campa",
+          "muller",
+          "netatmo"
+        ],
+        "it": [
+          "radiatore",
+          "riscaldamento",
+          "termostato",
+          "campa",
+          "muller",
+          "netatmo"
         ],
         "de": [
-          "Rollladen",
-          "Jalousie",
-          "Markise",
-          "Sonne",
-          "Beschattung",
-          "Hitze",
-          "Ausrichtung",
-          "Wetter",
-          "open-meteo",
-          "Wind",
-          "Blendschutz"
+          "heizkörper",
+          "heizung",
+          "thermostat",
+          "campa",
+          "muller",
+          "netatmo"
         ],
-        "nl": [
-          "rolluik",
-          "zonwering",
-          "screen",
-          "zon",
-          "schaduw",
-          "warmte",
-          "oriëntatie",
-          "weer",
-          "open-meteo",
-          "wind",
-          "verblinding"
+        "es": [
+          "radiador",
+          "calefacción",
+          "termostato",
+          "campa",
+          "muller",
+          "netatmo"
         ]
       },
       "platforms": [
@@ -1822,960 +396,816 @@
       "platformLocalOptionalFeatures": [],
       "runtime": "nodejs"
     },
-    "liveVersion": "1.6.7",
-    "testBuild": null,
-    "testVersion": null,
-    "private": false,
-    "sponsoredUrl": {},
-    "author": {
-      "id": "6adbcbe447d7399db6cc41b2",
-      "type": "user",
-      "userId": "5e88c050efcb2f0c762f36c8",
-      "name": "Roy PEDRINIS",
-      "verified": false
-    },
-    "communityTopicId": 162169
-  },
-  {
-    "id": "com.roypedrinis.gardenwise",
-    "rating": null,
-    "liveBuild": {
+    "liveVersion": "1.0.1",
+    "testBuild": {
       "id": 3,
       "name": {
-        "en": "GardenWise",
-        "fr": "GardenWise",
-        "de": "GardenWise",
-        "nl": "GardenWise"
+        "en": "Intuis Connect",
+        "fr": "Intuis Connect",
+        "it": "Intuis Connect",
+        "de": "Intuis Connect",
+        "es": "Intuis Connect"
       },
-      "version": "1.0.6",
+      "version": "1.0.2",
       "readme": {
-        "en": "GardenWise waters your garden only when it needs it. Every day it works out how much water each zone has lost, using the online evaporation forecast or your own weather station, your rain gauge and your soil sensors, and waters at dawn or at dusk for just the right time. It can also follow your own schedules.\n\nOne valve opens at a time and the garden stays protected: rain, frost, wind and storms, leaks and dry-running pumps, water restrictions and a low rainwater tank are all taken into account. GardenWise can also look after a robot mower, so it never mows a wet lawn, and work together with the other Wise apps of the house.\n",
-        "de": "GardenWise bewässert Ihren Garten nur, wenn er es braucht. Jeden Tag berechnet es, wie viel Wasser jede Zone verloren hat, anhand der online vorhergesagten Verdunstung oder Ihrer eigenen Wetterstation, Ihres Regenmessers und Ihrer Bodensensoren, und bewässert in der Morgen- oder Abenddämmerung genau so lange wie nötig. Es kann auch Ihren eigenen Zeitplänen folgen.\n\nEs öffnet sich immer nur ein Ventil, und der Garten bleibt geschützt: Regen, Frost, Wind und Gewitter, Lecks und trocken laufende Pumpen, Wasserbeschränkungen und ein zu niedriger Regenwassertank werden berücksichtigt. GardenWise kann auch einen Mähroboter steuern, damit nie ein nasser Rasen gemäht wird, und mit den anderen Wise-Apps des Hauses zusammenarbeiten.\n",
-        "fr": "GardenWise n'arrose votre jardin que lorsqu'il en a besoin. Chaque jour, il calcule l'eau perdue par chaque zone à partir de l'évaporation prévue en ligne ou de votre station météo, de votre pluviomètre et de vos sondes de sol, puis arrose à l'aube ou au crépuscule pendant juste le temps qu'il faut. Il peut aussi suivre vos propres programmes.\n\nUne seule vanne s'ouvre à la fois et le jardin reste protégé : pluie, gel, vent et orage, fuites et pompe à sec, restrictions d'eau et cuve de pluie trop basse sont pris en compte. GardenWise peut aussi piloter un robot tondeuse, pour ne jamais tondre une pelouse mouillée, et travailler avec les autres apps Wise de la maison.\n",
-        "nl": "GardenWise beregent uw tuin alleen als hij het nodig heeft. Elke dag berekent het hoeveel water elke zone heeft verloren, op basis van de online voorspelde verdamping of uw eigen weerstation, uw regenmeter en uw bodemsensoren, en beregent bij dageraad of schemering precies zo lang als nodig. Het kan ook uw eigen schema's volgen.\n\nEr gaat steeds maar één klep open en de tuin blijft beschermd: regen, vorst, wind en onweer, lekken en droogdraaiende pompen, waterbeperkingen en een te lage regenwatertank worden meegenomen. GardenWise kan ook een robotmaaier aansturen, zodat er nooit een nat gazon wordt gemaaid, en samenwerken met de andere Wise-apps van het huis.\n"
+        "en": "Add the electric radiators linked to your Intuis Connect account and make each room part of your daily routines. Set a temporary temperature or return to the heating schedule from your dashboard or a Flow.\n\nRadiators in the same Intuis room share its temperature setting. Each radiator appears as a separate device when Intuis identifies it individually. Models controlled by pilot wire offer the orders supported by the installation. This is a community integration and uses the Intuis Connect service.\n\n",
+        "de": "Füge die Elektroheizkörper deines Intuis-Connect-Kontos hinzu und binde jeden Raum in deine Routinen ein. Stelle im Dashboard oder in einem Flow vorübergehend eine Temperatur ein oder kehre zum Heizzeitplan zurück.\n\nHeizkörper im selben Intuis-Raum teilen sich ihre Solltemperatur. Jeder Heizkörper erscheint als eigenes Gerät, sofern Intuis ihn einzeln erkennt. Geräte mit Steuerdraht bieten die von der Anlage unterstützten Befehle. Diese Community-Integration nutzt den Dienst Intuis Connect.\n\n",
+        "es": "Añade los radiadores eléctricos de tu cuenta Intuis Connect e incorpora cada habitación a tus rutinas. Ajusta una temperatura temporal o vuelve al programa de calefacción desde el panel o un Flow.\n\nLos radiadores de una misma habitación Intuis comparten su consigna. Cada radiador aparece como dispositivo separado cuando Intuis lo identifica individualmente. Los equipos con hilo piloto ofrecen las órdenes admitidas por la instalación. Esta integración comunitaria utiliza el servicio Intuis Connect.\n\n",
+        "fr": "Ajoutez les radiateurs électriques de votre compte Intuis Connect et intégrez chaque pièce à vos routines. Réglez une température temporaire ou revenez au planning de chauffage depuis le tableau de bord ou un Flow.\n\nLes radiateurs d’une même pièce Intuis partagent sa consigne. Chaque radiateur apparaît séparément lorsqu’Intuis l’identifie individuellement. Les appareils à fil pilote proposent les ordres pris en charge par l’installation. Cette intégration communautaire utilise le service Intuis Connect.\n\n",
+        "it": "Aggiungi i radiatori elettrici del tuo account Intuis Connect e inserisci ogni stanza nelle tue routine. Imposta una temperatura temporanea o riprendi il programma di riscaldamento dal pannello di controllo o da un Flow.\n\nI radiatori nella stessa stanza Intuis condividono la temperatura impostata. Ogni radiatore compare separatamente quando Intuis lo identifica singolarmente. I dispositivi con filo pilota offrono gli ordini supportati dall’impianto. Questa integrazione della comunità usa il servizio Intuis Connect.\n\n"
       },
       "description": {
-        "en": "Water your garden only when it really needs it",
-        "fr": "N'arrosez votre jardin que lorsqu'il en a vraiment besoin",
-        "de": "Bewässern Sie Ihren Garten nur, wenn er es wirklich braucht",
-        "nl": "Beregen uw tuin alleen als hij het echt nodig heeft"
+        "en": "Bring room-by-room warmth to your routines",
+        "fr": "Le chauffage pièce par pièce au rythme de vos routines",
+        "it": "Il riscaldamento stanza per stanza segue le tue routine",
+        "de": "Wärme für jeden Raum, passend zu deinem Alltag",
+        "es": "Calor habitación por habitación al ritmo de tus rutinas"
       },
       "category": "climate",
-      "brandColor": "#689F38",
-      "icon": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/assets/icon.svg",
-      "imageSmall": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/assets/images/small.jpg",
-      "imageLarge": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/assets/images/large.jpg",
+      "brandColor": "#29434B",
+      "icon": "https://apps.homeycdn.net/app/com.djp.intuisconnect/3/7819f37a-72aa-4ac4-897e-1b03f9ac4c88/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.djp.intuisconnect/3/7819f37a-72aa-4ac4-897e-1b03f9ac4c88/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.djp.intuisconnect/3/7819f37a-72aa-4ac4-897e-1b03f9ac4c88/assets/images/large.png",
       "drivers": [
         {
-          "id": "garden",
+          "id": "radiator",
           "name": {
-            "en": "Garden (monitoring and control)",
-            "fr": "Jardin (suivi et commandes)",
-            "de": "Garten (Überwachung und Steuerung)",
-            "nl": "Tuin (bewaking en bediening)"
+            "en": "Electric radiator",
+            "fr": "Radiateur électrique",
+            "it": "Radiatore elettrico",
+            "de": "Elektroheizkörper",
+            "es": "Radiador eléctrico"
           },
-          "class": "other",
+          "class": "thermostat",
           "capabilities": [
-            "onoff",
-            "gardenwise_vacation",
-            "gardenwise_rain_delay",
-            "gardenwise_skip_today",
-            "gardenwise_pause",
-            "button.stop",
-            "gardenwise_status",
-            "gardenwise_zone",
-            "gardenwise_next",
-            "gardenwise_plan",
-            "gardenwise_today",
-            "gardenwise_week",
-            "gardenwise_et0",
-            "gardenwise_rain",
-            "gardenwise_weather",
             "measure_temperature",
-            "measure_humidity",
-            "gardenwise_tank",
-            "gardenwise_tank_days",
-            "gardenwise_flow",
-            "measure_power",
-            "gardenwise_mower",
-            "gardenwise_lawn_wet",
-            "button.mow",
-            "button.dock",
-            "gardenwise_restriction",
-            "gardenwise_alert",
-            "alarm_generic",
-            "alarm_water",
-            "button.test",
-            "button.recal"
+            "target_temperature",
+            "thermostat_mode",
+            "alarm_connectivity"
           ],
           "capabilitiesOptions": {
-            "onoff": {
-              "title": {
-                "en": "GardenWise on",
-                "fr": "GardenWise activé",
-                "de": "GardenWise ein",
-                "nl": "GardenWise aan"
-              }
+            "target_temperature": {
+              "min": 7,
+              "max": 28,
+              "step": 0.5
             },
-            "measure_temperature": {
-              "title": {
-                "en": "Air temperature",
-                "fr": "Température de l'air",
-                "de": "Lufttemperatur",
-                "nl": "Luchttemperatuur"
-              }
+            "thermostat_mode": {
+              "values": [
+                {
+                  "id": "auto",
+                  "title": {
+                    "en": "Schedule",
+                    "fr": "Planning",
+                    "it": "Programma",
+                    "de": "Zeitplan",
+                    "es": "Programa"
+                  }
+                },
+                {
+                  "id": "heat",
+                  "title": {
+                    "en": "Timed override",
+                    "fr": "Dérogation temporaire",
+                    "it": "Modifica temporanea",
+                    "de": "Zeitweise Änderung",
+                    "es": "Anulación temporal"
+                  }
+                }
+              ]
             },
-            "measure_humidity": {
+            "alarm_contact": {
               "title": {
-                "en": "Air humidity",
-                "fr": "Humidité de l'air",
-                "de": "Luftfeuchte",
-                "nl": "Luchtvochtigheid"
-              }
-            },
-            "measure_power": {
-              "title": {
-                "en": "Pump",
-                "fr": "Pompe",
-                "de": "Pumpe",
-                "nl": "Pomp"
-              }
-            },
-            "alarm_generic": {
-              "title": {
-                "en": "Alert",
-                "fr": "Alerte",
-                "de": "Warnung",
-                "nl": "Melding"
-              }
-            },
-            "alarm_water": {
-              "title": {
-                "en": "Leak or flood",
-                "fr": "Fuite ou inondation",
-                "de": "Leck oder Überschwemmung",
-                "nl": "Lek of overstroming"
-              }
-            },
-            "button.stop": {
-              "title": {
-                "en": "Stop all watering",
-                "fr": "Tout arrêter",
-                "de": "Alles stoppen",
-                "nl": "Alles stoppen"
-              }
-            },
-            "button.mow": {
-              "title": {
-                "en": "Mow now",
-                "fr": "Tondre maintenant",
-                "de": "Jetzt mähen",
-                "nl": "Nu maaien"
-              }
-            },
-            "button.dock": {
-              "title": {
-                "en": "Send mower home",
-                "fr": "Rentrer la tondeuse",
-                "de": "Mäher zur Station",
-                "nl": "Maaier naar huis"
-              }
-            },
-            "button.test": {
-              "maintenanceAction": true,
-              "title": {
-                "en": "Test every valve (1 min)",
-                "fr": "Tester chaque vanne (1 min)",
-                "de": "Jedes Ventil testen (1 Min.)",
-                "nl": "Elke klep testen (1 min)"
-              }
-            },
-            "button.recal": {
-              "maintenanceAction": true,
-              "title": {
-                "en": "Restart soil-sensor calibration",
-                "fr": "Refaire la calibration par les sondes",
-                "de": "Kalibrierung über Sensoren neu starten",
-                "nl": "Kalibratie via sensoren opnieuw starten"
+                "en": "Open window detected",
+                "fr": "Fenêtre ouverte détectée",
+                "it": "Finestra aperta rilevata",
+                "de": "Offenes Fenster erkannt",
+                "es": "Ventana abierta detectada"
               }
             }
           },
-          "imageSmall": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/drivers/garden/assets/images/small.png",
-          "imageLarge": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/drivers/garden/assets/images/large.png",
+          "imageSmall": "https://apps.homeycdn.net/app/com.djp.intuisconnect/3/7819f37a-72aa-4ac4-897e-1b03f9ac4c88/drivers/radiator/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.djp.intuisconnect/3/7819f37a-72aa-4ac4-897e-1b03f9ac4c88/drivers/radiator/assets/images/large.png",
           "platforms": [
             "local"
           ],
-          "icon": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/drivers/garden/assets/icon.svg",
-          "connectivity": null
-        },
-        {
-          "id": "zone",
-          "name": {
-            "en": "Watering zone",
-            "fr": "Zone d'arrosage",
-            "de": "Bewässerungszone",
-            "nl": "Beregeningszone"
-          },
-          "class": "sprinkler",
-          "capabilities": [
-            "gardenwise_water",
-            "gardenwise_minutes",
-            "gardenwise_zone_state",
-            "gardenwise_need",
-            "gardenwise_moisture",
-            "gardenwise_liters",
-            "gardenwise_last"
+          "connectivity": [
+            "cloud"
           ],
-          "imageSmall": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/drivers/zone/assets/images/small.png",
-          "imageLarge": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/drivers/zone/assets/images/large.png",
-          "platforms": [
-            "local"
-          ],
-          "icon": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/drivers/zone/assets/icon.svg",
-          "connectivity": null
+          "icon": "https://apps.homeycdn.net/app/com.djp.intuisconnect/3/7819f37a-72aa-4ac4-897e-1b03f9ac4c88/drivers/radiator/assets/icon.svg"
         }
       ],
       "flow": {
         "triggers": [
           {
-            "id": "alert_raised",
+            "id": "schedule_changed",
             "title": {
-              "en": "An alert was raised",
-              "fr": "Une alerte est apparue",
-              "de": "Eine Warnung wurde ausgelöst",
-              "nl": "Er is een melding gegeven"
+              "en": "The schedule status changes",
+              "fr": "L’état du planning change",
+              "it": "Lo stato del programma cambia",
+              "de": "Der Zeitplanstatus ändert sich",
+              "es": "Cambia el estado del programa"
             },
-            "tokens": [
+            "args": [
               {
-                "name": "alert",
-                "type": "string",
-                "title": {
-                  "en": "Alert code",
-                  "fr": "Code d'alerte",
-                  "de": "Warncode",
-                  "nl": "Meldingscode"
-                },
-                "example": {
-                  "en": "valveStuck",
-                  "fr": "valveStuck",
-                  "de": "valveStuck",
-                  "nl": "valveStuck"
-                }
-              },
-              {
-                "name": "message",
-                "type": "string",
-                "title": {
-                  "en": "Message",
-                  "fr": "Message",
-                  "de": "Nachricht",
-                  "nl": "Bericht"
-                },
-                "example": {
-                  "en": "Lawn 1: the valve does not close",
-                  "fr": "Gazon 1 : la vanne ne se ferme pas",
-                  "de": "Rasen 1: das Ventil schließt nicht",
-                  "nl": "Gazon 1: de klep sluit niet"
-                }
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator"
               }
-            ]
-          },
-          {
-            "id": "app_disabled",
-            "title": {
-              "en": "GardenWise was switched off",
-              "fr": "GardenWise a été désactivé",
-              "de": "GardenWise wurde ausgeschaltet",
-              "nl": "GardenWise is uitgeschakeld"
-            }
-          },
-          {
-            "id": "app_enabled",
-            "title": {
-              "en": "GardenWise was switched on",
-              "fr": "GardenWise a été activé",
-              "de": "GardenWise wurde eingeschaltet",
-              "nl": "GardenWise is ingeschakeld"
-            }
-          },
-          {
-            "id": "lawn_dry",
-            "title": {
-              "en": "The lawn is dry again",
-              "fr": "Le gazon est de nouveau sec",
-              "de": "Der Rasen ist wieder trocken",
-              "nl": "Het gazon is weer droog"
-            }
-          },
-          {
-            "id": "lawn_wet",
-            "title": {
-              "en": "The lawn became wet",
-              "fr": "Le gazon est devenu mouillé",
-              "de": "Der Rasen ist nass geworden",
-              "nl": "Het gazon is nat geworden"
-            }
-          },
-          {
-            "id": "leak_detected",
-            "title": {
-              "en": "A leak or flood was detected",
-              "fr": "Une fuite ou une inondation a été détectée",
-              "de": "Ein Leck oder Wasser wurde erkannt",
-              "nl": "Er is een lek of water gedetecteerd"
-            },
+            ],
             "tokens": [
               {
-                "name": "message",
-                "type": "string",
+                "name": "scheduled",
+                "type": "boolean",
                 "title": {
-                  "en": "Message",
-                  "fr": "Message",
-                  "de": "Nachricht",
-                  "nl": "Bericht"
-                },
-                "example": {
-                  "en": "Lawn 1: abnormal flow",
-                  "fr": "Gazon 1 : débit anormal",
-                  "de": "Rasen 1: ungewöhnlicher Durchfluss",
-                  "nl": "Gazon 1: abnormaal debiet"
+                  "en": "Schedule active",
+                  "fr": "Planning actif",
+                  "it": "Programma attivo",
+                  "de": "Zeitplan aktiv",
+                  "es": "Programa activo"
                 }
-              }
-            ]
-          },
-          {
-            "id": "mowing_started",
-            "title": {
-              "en": "GardenWise started the mower",
-              "fr": "GardenWise a lancé la tondeuse",
-              "de": "GardenWise hat den Mäher gestartet",
-              "nl": "GardenWise heeft de maaier gestart"
-            }
-          },
-          {
-            "id": "mowing_stopped",
-            "title": {
-              "en": "Mowing stopped",
-              "fr": "La tonte s'est arrêtée",
-              "de": "Das Mähen wurde beendet",
-              "nl": "Het maaien is gestopt"
-            },
-            "tokens": [
-              {
-                "name": "reason",
-                "type": "string",
-                "title": {
-                  "en": "Reason",
-                  "fr": "Raison",
-                  "de": "Grund",
-                  "nl": "Reden"
-                },
-                "example": {
-                  "en": "rain",
-                  "fr": "pluie",
-                  "de": "Regen",
-                  "nl": "regen"
-                }
-              }
-            ]
-          },
-          {
-            "id": "season_reminder",
-            "title": {
-              "en": "Season reminder",
-              "fr": "Rappel de saison",
-              "de": "Saisonerinnerung",
-              "nl": "Seizoensherinnering"
-            },
-            "tokens": [
-              {
-                "name": "season",
-                "type": "string",
-                "title": {
-                  "en": "Season",
-                  "fr": "Saison",
-                  "de": "Saison",
-                  "nl": "Seizoen"
-                },
-                "example": {
-                  "en": "End of season",
-                  "fr": "Fin de saison",
-                  "de": "Saisonende",
-                  "nl": "Einde seizoen"
-                }
-              }
-            ]
-          },
-          {
-            "id": "storm_detected",
-            "title": {
-              "en": "A storm is nearby",
-              "fr": "Un orage est proche",
-              "de": "Ein Gewitter ist in der Nähe",
-              "nl": "Er is onweer in de buurt"
-            },
-            "tokens": [
-              {
-                "name": "distance",
-                "type": "number",
-                "title": {
-                  "en": "Distance (km)",
-                  "fr": "Distance (km)",
-                  "de": "Entfernung (km)",
-                  "nl": "Afstand (km)"
-                },
-                "example": 8
-              }
-            ]
-          },
-          {
-            "id": "watering_finished",
-            "title": {
-              "en": "Watering finished",
-              "fr": "Un arrosage est terminé",
-              "de": "Eine Bewässerung ist beendet",
-              "nl": "Een beregening is klaar"
-            },
-            "tokens": [
-              {
-                "name": "zone",
-                "type": "string",
-                "title": {
-                  "en": "Zone",
-                  "fr": "Zone",
-                  "de": "Zone",
-                  "nl": "Zone"
-                },
-                "example": {
-                  "en": "Lawn 1",
-                  "fr": "Gazon 1",
-                  "de": "Rasen 1",
-                  "nl": "Gazon 1"
-                }
-              },
-              {
-                "name": "minutes",
-                "type": "number",
-                "title": {
-                  "en": "Minutes",
-                  "fr": "Minutes",
-                  "de": "Minuten",
-                  "nl": "Minuten"
-                },
-                "example": 5
-              },
-              {
-                "name": "liters",
-                "type": "number",
-                "title": {
-                  "en": "Litres",
-                  "fr": "Litres",
-                  "de": "Liter",
-                  "nl": "Liter"
-                },
-                "example": 60
-              }
-            ]
-          },
-          {
-            "id": "watering_skipped",
-            "title": {
-              "en": "Watering skipped",
-              "fr": "Un arrosage n'a pas eu lieu",
-              "de": "Eine Bewässerung wurde ausgelassen",
-              "nl": "Een beregening is overgeslagen"
-            },
-            "tokens": [
-              {
-                "name": "zone",
-                "type": "string",
-                "title": {
-                  "en": "Zone",
-                  "fr": "Zone",
-                  "de": "Zone",
-                  "nl": "Zone"
-                },
-                "example": {
-                  "en": "Lawn 1",
-                  "fr": "Gazon 1",
-                  "de": "Rasen 1",
-                  "nl": "Gazon 1"
-                }
-              },
-              {
-                "name": "reason",
-                "type": "string",
-                "title": {
-                  "en": "Reason",
-                  "fr": "Raison",
-                  "de": "Grund",
-                  "nl": "Reden"
-                },
-                "example": {
-                  "en": "rain expected",
-                  "fr": "pluie annoncée",
-                  "de": "Regen erwartet",
-                  "nl": "regen verwacht"
-                }
-              }
-            ]
-          },
-          {
-            "id": "watering_started",
-            "title": {
-              "en": "Watering started",
-              "fr": "Un arrosage a commencé",
-              "de": "Eine Bewässerung hat begonnen",
-              "nl": "Een beregening is gestart"
-            },
-            "tokens": [
-              {
-                "name": "zone",
-                "type": "string",
-                "title": {
-                  "en": "Zone",
-                  "fr": "Zone",
-                  "de": "Zone",
-                  "nl": "Zone"
-                },
-                "example": {
-                  "en": "Lawn 1",
-                  "fr": "Gazon 1",
-                  "de": "Rasen 1",
-                  "nl": "Gazon 1"
-                }
-              },
-              {
-                "name": "minutes",
-                "type": "number",
-                "title": {
-                  "en": "Minutes",
-                  "fr": "Minutes",
-                  "de": "Minuten",
-                  "nl": "Minuten"
-                },
-                "example": 5
-              }
-            ]
-          },
-          {
-            "id": "weekly_report",
-            "title": {
-              "en": "Weekly report",
-              "fr": "Rapport de la semaine",
-              "de": "Wochenbericht",
-              "nl": "Weekrapport"
-            },
-            "tokens": [
-              {
-                "name": "text",
-                "type": "string",
-                "title": {
-                  "en": "Report",
-                  "fr": "Rapport",
-                  "de": "Bericht",
-                  "nl": "Rapport"
-                },
-                "example": {
-                  "en": "Week: 820 L",
-                  "fr": "Semaine : 820 L",
-                  "de": "Woche: 820 L",
-                  "nl": "Week: 820 L"
-                }
-              },
-              {
-                "name": "liters",
-                "type": "number",
-                "title": {
-                  "en": "Litres",
-                  "fr": "Litres",
-                  "de": "Liter",
-                  "nl": "Liter"
-                },
-                "example": 820
-              }
-            ]
-          },
-          {
-            "id": "wise_plan_changed",
-            "title": {
-              "en": "Heatwave or cold plan changed",
-              "fr": "Le plan canicule ou grand froid a changé",
-              "de": "Hitze- oder Kälteplan geändert",
-              "nl": "Hitte- of vorstplan gewijzigd"
-            },
-            "tokens": [
-              {
-                "name": "mode",
-                "type": "string",
-                "title": {
-                  "en": "Plan (heatwave, cold, none)",
-                  "fr": "Plan (heatwave, cold, none)",
-                  "de": "Plan (heatwave, cold, none)",
-                  "nl": "Plan (heatwave, cold, none)"
-                },
-                "example": "heatwave"
               }
             ]
           }
         ],
         "conditions": [
           {
-            "id": "is_enabled",
+            "id": "is_scheduled",
             "title": {
-              "en": "GardenWise is !{{on|off}}",
-              "fr": "GardenWise !{{est|n'est pas}} activé",
-              "de": "GardenWise ist !{{ein|aus}}",
-              "nl": "GardenWise staat !{{aan|uit}}"
-            }
-          },
-          {
-            "id": "is_watering",
-            "title": {
-              "en": "A zone !{{is|is not}} being watered",
-              "fr": "Un arrosage !{{est|n'est pas}} en cours",
-              "de": "Eine Zone wird !{{|nicht}} bewässert",
-              "nl": "Er wordt !{{|niet}} beregend"
-            }
-          },
-          {
-            "id": "lawn_is_wet",
-            "title": {
-              "en": "The lawn !{{is|is not}} wet",
-              "fr": "Le gazon !{{est|n'est pas}} mouillé",
-              "de": "Der Rasen ist !{{|nicht}} nass",
-              "nl": "Het gazon is !{{|niet}} nat"
-            }
-          },
-          {
-            "id": "mower_allowed",
-            "title": {
-              "en": "Mowing !{{is|is not}} allowed now",
-              "fr": "La tonte !{{est|n'est pas}} permise maintenant",
-              "de": "Mähen ist jetzt !{{|nicht}} erlaubt",
-              "nl": "Maaien is nu !{{|niet}} toegestaan"
-            }
-          },
-          {
-            "id": "rain_delay_active",
-            "title": {
-              "en": "Rain delay !{{is|is not}} active",
-              "fr": "Le report pluie !{{est|n'est pas}} actif",
-              "de": "Regenpause ist !{{|nicht}} aktiv",
-              "nl": "Regenuitstel is !{{|niet}} actief"
-            }
-          },
-          {
-            "id": "restriction_active",
-            "title": {
-              "en": "Water restriction !{{is|is not}} in force",
-              "fr": "La restriction d'eau !{{est|n'est pas}} en vigueur",
-              "de": "Wasserbeschränkung gilt !{{|nicht}}",
-              "nl": "Waterbeperking is !{{|niet}} van kracht"
-            }
-          },
-          {
-            "id": "vacation_active",
-            "title": {
-              "en": "Vacation mode !{{is|is not}} on",
-              "fr": "Le mode vacances !{{est|n'est pas}} activé",
-              "de": "Urlaubsmodus ist !{{|nicht}} aktiv",
-              "nl": "Vakantiemodus is !{{|niet}} actief"
-            }
-          },
-          {
-            "id": "zone_watering",
-            "title": {
-              "en": "Zone !{{is|is not}} being watered",
-              "fr": "La zone !{{est|n'est pas}} en cours d'arrosage",
-              "de": "Zone wird !{{|nicht}} bewässert",
-              "nl": "Zone wordt !{{|niet}} beregend"
-            },
-            "titleFormatted": {
-              "en": "[[zone]] !{{is|is not}} being watered",
-              "fr": "[[zone]] !{{est|n'est pas}} en cours d'arrosage",
-              "de": "[[zone]] wird !{{|nicht}} bewässert",
-              "nl": "[[zone]] wordt !{{|niet}} beregend"
+              "en": "Follows the schedule",
+              "fr": "Suit le planning",
+              "it": "Segue il programma",
+              "de": "Folgt dem Zeitplan",
+              "es": "Sigue el programa"
             },
             "args": [
               {
-                "type": "autocomplete",
-                "name": "zone",
-                "title": {
-                  "en": "Zone",
-                  "fr": "Zone",
-                  "de": "Zone",
-                  "nl": "Zone"
-                },
-                "placeholder": {
-                  "en": "Zone",
-                  "fr": "Zone",
-                  "de": "Zone",
-                  "nl": "Zone"
-                }
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator"
               }
             ]
           }
         ],
         "actions": [
           {
-            "id": "disable",
+            "id": "resume_schedule",
             "title": {
-              "en": "Switch GardenWise off",
-              "fr": "Désactiver GardenWise",
-              "de": "GardenWise ausschalten",
-              "nl": "GardenWise uitschakelen"
-            }
-          },
-          {
-            "id": "enable",
-            "title": {
-              "en": "Switch GardenWise on",
-              "fr": "Activer GardenWise",
-              "de": "GardenWise einschalten",
-              "nl": "GardenWise inschakelen"
-            }
-          },
-          {
-            "id": "establish_zone",
-            "title": {
-              "en": "Seeding or planting mode",
-              "fr": "Mode semis ou plantation",
-              "de": "Aussaat- oder Pflanzmodus",
-              "nl": "Inzaai- of plantmodus"
+              "en": "Resume the schedule",
+              "fr": "Reprendre le planning",
+              "it": "Riprendi il programma",
+              "de": "Zeitplan fortsetzen",
+              "es": "Reanudar el programa"
             },
-            "titleFormatted": {
-              "en": "[[zone]]: [[mode]] mode for [[weeks]] weeks",
-              "fr": "[[zone]] : mode [[mode]] pendant [[weeks]] semaines",
-              "de": "[[zone]]: Modus [[mode]] für [[weeks]] Wochen",
-              "nl": "[[zone]]: modus [[mode]] gedurende [[weeks]] weken"
+            "hint": {
+              "en": "Applies to every radiator in the same Intuis room.",
+              "fr": "S’applique à tous les radiateurs de la même pièce Intuis.",
+              "it": "Si applica a tutti i radiatori della stessa stanza Intuis.",
+              "de": "Gilt für alle Heizkörper im selben Intuis-Raum.",
+              "es": "Se aplica a todos los radiadores de la misma habitación Intuis."
             },
             "args": [
               {
-                "type": "autocomplete",
-                "name": "zone",
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator"
+              }
+            ]
+          },
+          {
+            "id": "temporary_pilot_order",
+            "title": {
+              "en": "Set a temporary pilot-wire order",
+              "fr": "Appliquer un ordre fil pilote temporaire",
+              "it": "Imposta un ordine temporaneo del filo pilota",
+              "de": "Steuerdrahtbefehl vorübergehend einstellen",
+              "es": "Aplicar una orden temporal del hilo piloto"
+            },
+            "titleFormatted": {
+              "en": "Set [[order]] for [[minutes]] min",
+              "fr": "Appliquer [[order]] pendant [[minutes]] min",
+              "it": "Imposta [[order]] per [[minutes]] min",
+              "de": "[[order]] für [[minutes]] min einstellen",
+              "es": "Aplicar [[order]] durante [[minutes]] min"
+            },
+            "hint": {
+              "en": "Applies to every radiator in the same Intuis room.",
+              "fr": "S’applique à tous les radiateurs de la même pièce Intuis.",
+              "it": "Si applica a tutti i radiatori della stessa stanza Intuis.",
+              "de": "Gilt für alle Heizkörper im selben Intuis-Raum.",
+              "es": "Se aplica a todos los radiadores de la misma habitación Intuis."
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator&capabilities=intuis_pilot_order"
+              },
+              {
+                "name": "order",
+                "type": "dropdown",
                 "title": {
-                  "en": "Zone",
-                  "fr": "Zone",
-                  "de": "Zone",
-                  "nl": "Zone"
+                  "en": "Pilot-wire order",
+                  "fr": "Ordre fil pilote",
+                  "it": "Ordine del filo pilota",
+                  "de": "Steuerdrahtbefehl",
+                  "es": "Orden del hilo piloto"
                 },
-                "placeholder": {
-                  "en": "Zone",
-                  "fr": "Zone",
-                  "de": "Zone",
-                  "nl": "Zone"
+                "values": [
+                  {
+                    "id": "comfort",
+                    "title": {
+                      "en": "Comfort",
+                      "fr": "Confort",
+                      "it": "Comfort",
+                      "de": "Komfort",
+                      "es": "Confort"
+                    }
+                  },
+                  {
+                    "id": "eco",
+                    "title": {
+                      "en": "Eco",
+                      "fr": "Éco",
+                      "it": "Eco",
+                      "de": "Eco",
+                      "es": "Eco"
+                    }
+                  },
+                  {
+                    "id": "frost",
+                    "title": {
+                      "en": "Frost protection",
+                      "fr": "Hors-gel",
+                      "it": "Antigelo",
+                      "de": "Frostschutz",
+                      "es": "Antihielo"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "minutes",
+                "type": "number",
+                "min": 5,
+                "max": 720,
+                "step": 1,
+                "title": {
+                  "en": "Minutes",
+                  "fr": "Minutes",
+                  "it": "Minuti",
+                  "de": "Minuten",
+                  "es": "Minutos"
                 }
+              }
+            ]
+          },
+          {
+            "id": "temporary_temperature",
+            "title": {
+              "en": "Set a temporary temperature",
+              "fr": "Régler une température temporaire",
+              "it": "Imposta una temperatura temporanea",
+              "de": "Temperatur vorübergehend einstellen",
+              "es": "Ajustar una temperatura temporal"
+            },
+            "titleFormatted": {
+              "en": "Set [[temperature]] °C for [[minutes]] min",
+              "fr": "Régler [[temperature]] °C pendant [[minutes]] min",
+              "it": "Imposta [[temperature]] °C per [[minutes]] min",
+              "de": "[[temperature]] °C für [[minutes]] min einstellen",
+              "es": "Ajustar [[temperature]] °C durante [[minutes]] min"
+            },
+            "hint": {
+              "en": "Applies to every radiator in the same Intuis room.",
+              "fr": "S’applique à tous les radiateurs de la même pièce Intuis.",
+              "it": "Si applica a tutti i radiatori della stessa stanza Intuis.",
+              "de": "Gilt für alle Heizkörper im selben Intuis-Raum.",
+              "es": "Se aplica a todos los radiadores de la misma habitación Intuis."
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=radiator&capabilities=target_temperature"
+              },
+              {
+                "name": "temperature",
+                "type": "number",
+                "min": 7,
+                "max": 28,
+                "step": 0.5,
+                "title": {
+                  "en": "Temperature in °C",
+                  "fr": "Température en °C",
+                  "it": "Temperatura in °C",
+                  "de": "Temperatur in °C",
+                  "es": "Temperatura en °C"
+                }
+              },
+              {
+                "name": "minutes",
+                "type": "number",
+                "min": 5,
+                "max": 720,
+                "step": 1,
+                "title": {
+                  "en": "Minutes",
+                  "fr": "Minutes",
+                  "it": "Minuti",
+                  "de": "Minuten",
+                  "es": "Minutos"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": 163313,
+      "state": "in_review",
+      "stateChangedAt": "2026-12-10T11:02:46.707Z",
+      "bugs": null,
+      "homepage": null,
+      "support": "https://community.homey.app/t/app-pro-intuis-connect/163313",
+      "source": null,
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "Add links to the Homey Community topic for support and feedback.",
+        "fr": "Ajoute des liens vers le sujet du forum Homey pour l’assistance et les retours.",
+        "it": "Aggiunge i link alla discussione sul forum Homey per assistenza e feedback.",
+        "de": "Verlinkt den Beitrag im Homey-Forum für Hilfe und Rückmeldungen.",
+        "es": "Añade enlaces al hilo del foro de Homey para pedir ayuda y dejar comentarios."
+      },
+      "compatibility": ">=12.9.0",
+      "tags": {
+        "en": [
+          "radiator",
+          "heating",
+          "thermostat",
+          "campa",
+          "muller",
+          "netatmo"
+        ],
+        "fr": [
+          "radiateur",
+          "chauffage",
+          "thermostat",
+          "campa",
+          "muller",
+          "netatmo"
+        ],
+        "it": [
+          "radiatore",
+          "riscaldamento",
+          "termostato",
+          "campa",
+          "muller",
+          "netatmo"
+        ],
+        "de": [
+          "heizkörper",
+          "heizung",
+          "thermostat",
+          "campa",
+          "muller",
+          "netatmo"
+        ],
+        "es": [
+          "radiador",
+          "calefacción",
+          "termostato",
+          "campa",
+          "muller",
+          "netatmo"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "testVersion": "1.0.2",
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "69bacf29699c29709c9d91e2",
+      "type": "user",
+      "userId": "673c552812cfbcfce7a9aef2",
+      "name": "JP D",
+      "verified": false
+    },
+    "communityTopicId": 163313
+  },
+  {
+    "id": "dk.hjohansen.duka",
+    "rating": null,
+    "liveBuild": {
+      "id": 3,
+      "name": {
+        "en": "DUKA",
+        "da": "DUKA"
+      },
+      "version": "2.0.2",
+      "readme": {
+        "en": "DUKA connects your DUKA ventilation units to Homey over your local network, without a cloud service. Control the indoor climate from the device tile or Homey Flows, and let the app find your units during pairing. It requires Homey Pro or Homey Self-Hosted Server with LAN access.\n\nThis is an unofficial app and is not affiliated with DUKA Ventilation.\n",
+        "da": "DUKA forbinder dine DUKA-ventilationsenheder med Homey på dit lokale netværk uden en cloudtjeneste. Styr indeklimaet fra enhedsflisen eller Homey Flow, og lad appen finde dine enheder under parringen. Den kræver Homey Pro eller Homey Self-Hosted Server med adgang til det lokale netværk.\n\nDette er en uofficiel app uden tilknytning til DUKA Ventilation.\n"
+      },
+      "description": {
+        "en": "Fresh air, on your schedule.",
+        "da": "Frisk luft, når du vil."
+      },
+      "category": "climate",
+      "brandColor": "#cd2439",
+      "icon": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/assets/images/small.jpg",
+      "imageLarge": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/assets/images/large.jpg",
+      "drivers": [
+        {
+          "id": "duka",
+          "name": {
+            "en": "DUKA S6W",
+            "da": "DUKA S6W"
+          },
+          "class": "fan",
+          "capabilities": [
+            "onoff",
+            "duka_fan_speed",
+            "duka_humidity_setpoint",
+            "measure_humidity",
+            "duka_mode",
+            "duka_timer_mode",
+            "duka_timer_minutes",
+            "duka_schedule",
+            "duka_schedule_text",
+            "duka_analog_level",
+            "duka_humidity_boost",
+            "duka_analog_boost",
+            "duka_relay_active",
+            "alarm_generic",
+            "alarm_filter",
+            "duka_filter_days",
+            "button.reset_filter"
+          ],
+          "capabilitiesOptions": {
+            "button.reset_filter": {
+              "maintenanceAction": true,
+              "title": {
+                "en": "Reset filter timer",
+                "da": "Nulstil filtertimer"
+              },
+              "desc": {
+                "en": "Tells the unit that the filter has been replaced and starts a new 90 day filter period.",
+                "da": "Fortæller enheden at filteret er skiftet og starter en ny 90 dages filterperiode."
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/drivers/duka/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/drivers/duka/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/drivers/duka/assets/icon.svg"
+        },
+        {
+          "id": "duka_smart",
+          "name": {
+            "en": "DUKA smart fan",
+            "da": "DUKA smart ventilator"
+          },
+          "class": "fan",
+          "capabilities": [
+            "onoff",
+            "measure_humidity",
+            "measure_temperature",
+            "duka_boost",
+            "duka_24h",
+            "duka_interval",
+            "duka_silent_speed",
+            "duka_max_speed",
+            "duka_fan_rpm",
+            "duka_boost_minutes",
+            "duka_silent_active",
+            "duka_interval_active"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/drivers/duka_smart/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/drivers/duka_smart/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/drivers/duka_smart/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "duka_mode_changed",
+            "title": {
+              "en": "The ventilation mode changed",
+              "da": "Ventilationstilstanden blev ændret"
+            },
+            "hint": {
+              "en": "The mode is one of in, out or inout.",
+              "da": "Tilstanden er en af in, out eller inout."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "duka_mode",
+                "type": "string",
+                "title": {
+                  "en": "Mode",
+                  "da": "Tilstand"
+                },
+                "example": {
+                  "en": "inout",
+                  "da": "inout"
+                }
+              }
+            ]
+          },
+          {
+            "id": "alarm_filter_true",
+            "title": {
+              "en": "The filter needs replacing",
+              "da": "Filteret skal skiftes"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
+              }
+            ]
+          },
+          {
+            "id": "alarm_filter_false",
+            "title": {
+              "en": "The filter alarm was cleared",
+              "da": "Filteralarmen blev ryddet"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
+              }
+            ]
+          },
+          {
+            "id": "duka_boost_true",
+            "title": {
+              "en": "Boost turned on",
+              "da": "Boost blev slået til"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              }
+            ]
+          },
+          {
+            "id": "duka_boost_false",
+            "title": {
+              "en": "Boost turned off",
+              "da": "Boost blev slået fra"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              }
+            ]
+          },
+          {
+            "id": "duka_24h_true",
+            "title": {
+              "en": "24 hour mode turned on",
+              "da": "24-timers tilstand blev slået til"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              }
+            ]
+          },
+          {
+            "id": "duka_24h_false",
+            "title": {
+              "en": "24 hour mode turned off",
+              "da": "24-timers tilstand blev slået fra"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              }
+            ]
+          },
+          {
+            "id": "duka_interval_true",
+            "title": {
+              "en": "Interval ventilation turned on",
+              "da": "Intervalventilation blev slået til"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              }
+            ]
+          },
+          {
+            "id": "duka_interval_false",
+            "title": {
+              "en": "Interval ventilation turned off",
+              "da": "Intervalventilation blev slået fra"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              }
+            ]
+          },
+          {
+            "id": "duka_silent_speed_changed",
+            "title": {
+              "en": "The silent speed changed",
+              "da": "Den lydsvage hastighed blev ændret"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "duka_silent_speed",
+                "type": "number",
+                "title": {
+                  "en": "Speed",
+                  "da": "Hastighed"
+                },
+                "example": 60
+              }
+            ]
+          },
+          {
+            "id": "duka_max_speed_changed",
+            "title": {
+              "en": "The maximum speed changed",
+              "da": "Den maksimale hastighed blev ændret"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "duka_max_speed",
+                "type": "number",
+                "title": {
+                  "en": "Speed",
+                  "da": "Hastighed"
+                },
+                "example": 100
+              }
+            ]
+          }
+        ],
+        "conditions": null,
+        "actions": [
+          {
+            "id": "set_mode",
+            "title": {
+              "en": "Set ventilation mode",
+              "da": "Indstil ventilationstilstand"
+            },
+            "titleFormatted": {
+              "en": "Set ventilation mode to [[mode]]",
+              "da": "Indstil ventilationstilstand til [[mode]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
               },
               {
                 "type": "dropdown",
                 "name": "mode",
                 "title": {
                   "en": "Mode",
-                  "fr": "Mode",
-                  "de": "Modus",
-                  "nl": "Modus"
+                  "da": "Tilstand"
                 },
                 "values": [
                   {
-                    "id": "seed",
+                    "id": "inout",
                     "title": {
-                      "en": "Seeding",
-                      "fr": "Semis",
-                      "de": "Aussaat",
-                      "nl": "Inzaai"
+                      "en": "Heat recovery",
+                      "da": "Varmegenvinding"
                     }
                   },
                   {
-                    "id": "plant",
+                    "id": "in",
                     "title": {
-                      "en": "New planting",
-                      "fr": "Plantation",
-                      "de": "Neupflanzung",
-                      "nl": "Aanplant"
+                      "en": "Supply only",
+                      "da": "Kun indblæsning"
                     }
                   },
                   {
-                    "id": "off",
+                    "id": "out",
                     "title": {
-                      "en": "Normal",
-                      "fr": "Normal",
-                      "de": "Normal",
-                      "nl": "Normaal"
+                      "en": "Exhaust only",
+                      "da": "Kun udsugning"
                     }
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "id": "set_speed",
+            "title": {
+              "en": "Set fan speed",
+              "da": "Indstil blæserhastighed"
+            },
+            "titleFormatted": {
+              "en": "Set fan speed to [[speed]]",
+              "da": "Indstil blæserhastighed til [[speed]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
               },
               {
-                "type": "number",
-                "name": "weeks",
-                "min": 1,
-                "max": 12,
-                "step": 1,
-                "title": {
-                  "en": "Weeks",
-                  "fr": "Semaines",
-                  "de": "Wochen",
-                  "nl": "Weken"
-                },
-                "placeholder": {
-                  "en": "4",
-                  "fr": "4",
-                  "de": "4",
-                  "nl": "4"
-                }
-              }
-            ]
-          },
-          {
-            "id": "mower_dock",
-            "title": {
-              "en": "Send the mower to its dock",
-              "fr": "Renvoyer la tondeuse à sa base",
-              "de": "Mäher zur Station schicken",
-              "nl": "Maaier naar het station sturen"
-            }
-          },
-          {
-            "id": "mower_start",
-            "title": {
-              "en": "Start the mower",
-              "fr": "Lancer la tondeuse",
-              "de": "Mäher starten",
-              "nl": "Maaier starten"
-            }
-          },
-          {
-            "id": "presence_hold",
-            "title": {
-              "en": "Pause the garden",
-              "fr": "Mettre le jardin en pause",
-              "de": "Garten pausieren",
-              "nl": "Tuin pauzeren"
-            },
-            "titleFormatted": {
-              "en": "Pause watering and mowing for [[minutes]] min",
-              "fr": "Mettre l'arrosage et la tonte en pause [[minutes]] min",
-              "de": "Bewässerung und Mähen [[minutes]] Min. pausieren",
-              "nl": "Beregenen en maaien [[minutes]] min pauzeren"
-            },
-            "args": [
-              {
-                "type": "number",
-                "name": "minutes",
-                "min": 1,
-                "max": 600,
-                "step": 1,
-                "title": {
-                  "en": "Minutes",
-                  "fr": "Minutes",
-                  "de": "Minuten",
-                  "nl": "Minuten"
-                },
-                "placeholder": {
-                  "en": "60",
-                  "fr": "60",
-                  "de": "60",
-                  "nl": "60"
-                }
-              }
-            ]
-          },
-          {
-            "id": "rain_delay",
-            "title": {
-              "en": "Delay watering",
-              "fr": "Reporter l'arrosage",
-              "de": "Bewässerung verschieben",
-              "nl": "Beregening uitstellen"
-            },
-            "titleFormatted": {
-              "en": "Delay watering for [[hours]] h",
-              "fr": "Reporter l'arrosage de [[hours]] h",
-              "de": "Bewässerung um [[hours]] Std. verschieben",
-              "nl": "Beregening [[hours]] u uitstellen"
-            },
-            "args": [
-              {
-                "type": "number",
-                "name": "hours",
-                "min": 1,
-                "max": 168,
-                "step": 1,
-                "title": {
-                  "en": "Hours",
-                  "fr": "Heures",
-                  "de": "Stunden",
-                  "nl": "Uren"
-                },
-                "placeholder": {
-                  "en": "24",
-                  "fr": "24",
-                  "de": "24",
-                  "nl": "24"
-                }
-              }
-            ]
-          },
-          {
-            "id": "rain_delay_clear",
-            "title": {
-              "en": "Cancel the rain delay",
-              "fr": "Annuler le report pluie",
-              "de": "Regenpause aufheben",
-              "nl": "Regenuitstel annuleren"
-            }
-          },
-          {
-            "id": "restriction_set",
-            "title": {
-              "en": "Set the water restriction",
-              "fr": "Régler la restriction d'eau",
-              "de": "Wasserbeschränkung einstellen",
-              "nl": "Waterbeperking instellen"
-            },
-            "titleFormatted": {
-              "en": "Water restriction: [[state]]",
-              "fr": "Restriction d'eau : [[state]]",
-              "de": "Wasserbeschränkung: [[state]]",
-              "nl": "Waterbeperking: [[state]]"
-            },
-            "args": [
-              {
                 "type": "dropdown",
-                "name": "state",
+                "name": "speed",
                 "title": {
-                  "en": "State",
-                  "fr": "État",
-                  "de": "Zustand",
-                  "nl": "Toestand"
+                  "en": "Speed",
+                  "da": "Hastighed"
                 },
                 "values": [
                   {
-                    "id": "on",
-                    "title": {
-                      "en": "In force",
-                      "fr": "En vigueur",
-                      "de": "In Kraft",
-                      "nl": "Van kracht"
-                    }
-                  },
-                  {
                     "id": "off",
                     "title": {
-                      "en": "Lifted",
-                      "fr": "Levée",
-                      "de": "Aufgehoben",
-                      "nl": "Opgeheven"
+                      "en": "off",
+                      "da": "fra"
                     }
                   },
                   {
-                    "id": "period",
+                    "id": "low",
                     "title": {
-                      "en": "Follow the period",
-                      "fr": "Selon la période",
-                      "de": "Nach Zeitraum",
-                      "nl": "Volgens de periode"
+                      "en": "low",
+                      "da": "lav"
+                    }
+                  },
+                  {
+                    "id": "medium",
+                    "title": {
+                      "en": "medium",
+                      "da": "mellem"
+                    }
+                  },
+                  {
+                    "id": "high",
+                    "title": {
+                      "en": "high",
+                      "da": "høj"
                     }
                   }
                 ]
@@ -2783,100 +1213,134 @@
             ]
           },
           {
-            "id": "skip_today",
+            "id": "set_manual_speed",
             "title": {
-              "en": "Skip today's watering",
-              "fr": "Passer les arrosages du jour",
-              "de": "Heutige Bewässerung auslassen",
-              "nl": "Beregening van vandaag overslaan"
-            }
-          },
-          {
-            "id": "stop_all",
-            "title": {
-              "en": "Stop all watering",
-              "fr": "Arrêter tous les arrosages",
-              "de": "Alle Bewässerungen stoppen",
-              "nl": "Alle beregening stoppen"
-            }
-          },
-          {
-            "id": "test_zones",
-            "title": {
-              "en": "Test all zones",
-              "fr": "Tester toutes les zones",
-              "de": "Alle Zonen testen",
-              "nl": "Alle zones testen"
+              "en": "Set manual fan speed",
+              "da": "Indstil manuel blæserhastighed"
             },
             "titleFormatted": {
-              "en": "Test all zones, [[minutes]] min each",
-              "fr": "Tester toutes les zones, [[minutes]] min chacune",
-              "de": "Alle Zonen testen, je [[minutes]] Min.",
-              "nl": "Alle zones testen, [[minutes]] min elk"
+              "en": "Set manual fan speed to [[speed]] %",
+              "da": "Indstil manuel blæserhastighed til [[speed]] %"
             },
             "args": [
               {
-                "type": "number",
-                "name": "minutes",
-                "min": 1,
-                "max": 10,
-                "step": 1,
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
+              },
+              {
+                "type": "range",
+                "name": "speed",
                 "title": {
-                  "en": "Minutes",
-                  "fr": "Minutes",
-                  "de": "Minuten",
-                  "nl": "Minuten"
+                  "en": "Speed",
+                  "da": "Hastighed"
                 },
-                "placeholder": {
-                  "en": "1",
-                  "fr": "1",
-                  "de": "1",
-                  "nl": "1"
-                }
+                "min": 0,
+                "max": 100,
+                "step": 1,
+                "label": "%"
               }
             ]
           },
           {
-            "id": "vacation_set",
+            "id": "reset_filter",
             "title": {
-              "en": "Vacation mode",
-              "fr": "Mode vacances",
-              "de": "Urlaubsmodus",
-              "nl": "Vakantiemodus"
-            },
-            "titleFormatted": {
-              "en": "Turn vacation mode [[state]]",
-              "fr": "Mettre le mode vacances sur [[state]]",
-              "de": "Urlaubsmodus [[state]]",
-              "nl": "Vakantiemodus [[state]]"
+              "en": "Reset the filter timer",
+              "da": "Nulstil filtertiden"
             },
             "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
+              }
+            ]
+          },
+          {
+            "id": "set_timer_mode",
+            "title": {
+              "en": "Set the timer mode",
+              "da": "Indstil timertilstand"
+            },
+            "titleFormatted": {
+              "en": "Set the timer mode to [[mode]]",
+              "da": "Indstil timertilstand til [[mode]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
+              },
+              {
+                "type": "dropdown",
+                "name": "mode",
+                "title": {
+                  "en": "Mode",
+                  "da": "Tilstand"
+                },
+                "values": [
+                  {
+                    "id": "off",
+                    "title": {
+                      "en": "off",
+                      "da": "fra"
+                    }
+                  },
+                  {
+                    "id": "night",
+                    "title": {
+                      "en": "night",
+                      "da": "nat"
+                    }
+                  },
+                  {
+                    "id": "party",
+                    "title": {
+                      "en": "party",
+                      "da": "fest"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_schedule",
+            "title": {
+              "en": "Set the weekly schedule",
+              "da": "Indstil ugeprogrammet"
+            },
+            "titleFormatted": {
+              "en": "Turn the weekly schedule [[state]]",
+              "da": "Slå ugeprogrammet [[state]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
+              },
               {
                 "type": "dropdown",
                 "name": "state",
                 "title": {
                   "en": "State",
-                  "fr": "État",
-                  "de": "Zustand",
-                  "nl": "Toestand"
+                  "da": "Tilstand"
                 },
                 "values": [
                   {
                     "id": "on",
                     "title": {
                       "en": "on",
-                      "fr": "activé",
-                      "de": "ein",
-                      "nl": "aan"
+                      "da": "til"
                     }
                   },
                   {
                     "id": "off",
                     "title": {
                       "en": "off",
-                      "fr": "désactivé",
-                      "de": "aus",
-                      "nl": "uit"
+                      "da": "fra"
                     }
                   }
                 ]
@@ -2884,265 +1348,505 @@
             ]
           },
           {
-            "id": "water_zone",
+            "id": "set_schedule_period",
             "title": {
-              "en": "Water a zone",
-              "fr": "Arroser une zone",
-              "de": "Eine Zone bewässern",
-              "nl": "Een zone beregenen"
+              "en": "Set a schedule period",
+              "da": "Indstil en periode i ugeprogrammet"
             },
             "titleFormatted": {
-              "en": "Water [[zone]] for [[minutes]] min",
-              "fr": "Arroser [[zone]] pendant [[minutes]] min",
-              "de": "[[zone]] [[minutes]] Min. bewässern",
-              "nl": "[[zone]] [[minutes]] min beregenen"
+              "en": "Set [[weekday]] period [[period]] to [[speed]] ending at [[hours]]:[[minutes]]",
+              "da": "Indstil [[weekday]] periode [[period]] til [[speed]] der slutter [[hours]]:[[minutes]]"
+            },
+            "hint": {
+              "en": "A period runs until the next period starts. All days writes the same period to every weekday.",
+              "da": "En periode kører, indtil den næste starter. Alle dage skriver samme periode til hver ugedag."
             },
             "args": [
               {
-                "type": "autocomplete",
-                "name": "zone",
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
+              },
+              {
+                "type": "dropdown",
+                "name": "weekday",
                 "title": {
-                  "en": "Zone",
-                  "fr": "Zone",
-                  "de": "Zone",
-                  "nl": "Zone"
+                  "en": "Day",
+                  "da": "Dag"
                 },
+                "values": [
+                  {
+                    "id": "0",
+                    "title": {
+                      "en": "All days",
+                      "da": "Alle dage"
+                    }
+                  },
+                  {
+                    "id": "1",
+                    "title": {
+                      "en": "Monday",
+                      "da": "Mandag"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "title": {
+                      "en": "Tuesday",
+                      "da": "Tirsdag"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "title": {
+                      "en": "Wednesday",
+                      "da": "Onsdag"
+                    }
+                  },
+                  {
+                    "id": "4",
+                    "title": {
+                      "en": "Thursday",
+                      "da": "Torsdag"
+                    }
+                  },
+                  {
+                    "id": "5",
+                    "title": {
+                      "en": "Friday",
+                      "da": "Fredag"
+                    }
+                  },
+                  {
+                    "id": "6",
+                    "title": {
+                      "en": "Saturday",
+                      "da": "Lørdag"
+                    }
+                  },
+                  {
+                    "id": "7",
+                    "title": {
+                      "en": "Sunday",
+                      "da": "Søndag"
+                    }
+                  },
+                  {
+                    "id": "8",
+                    "title": {
+                      "en": "Monday to Friday",
+                      "da": "Mandag til fredag"
+                    }
+                  },
+                  {
+                    "id": "9",
+                    "title": {
+                      "en": "Saturday and Sunday",
+                      "da": "Lørdag og søndag"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "dropdown",
+                "name": "period",
+                "title": {
+                  "en": "Period",
+                  "da": "Periode"
+                },
+                "values": [
+                  {
+                    "id": "1",
+                    "title": {
+                      "en": "1",
+                      "da": "1"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "title": {
+                      "en": "2",
+                      "da": "2"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "title": {
+                      "en": "3",
+                      "da": "3"
+                    }
+                  },
+                  {
+                    "id": "4",
+                    "title": {
+                      "en": "4",
+                      "da": "4"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "dropdown",
+                "name": "speed",
+                "title": {
+                  "en": "Speed",
+                  "da": "Hastighed"
+                },
+                "values": [
+                  {
+                    "id": "0",
+                    "title": {
+                      "en": "Standby",
+                      "da": "Standby"
+                    }
+                  },
+                  {
+                    "id": "1",
+                    "title": {
+                      "en": "1",
+                      "da": "1"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "title": {
+                      "en": "2",
+                      "da": "2"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "title": {
+                      "en": "3",
+                      "da": "3"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "number",
+                "name": "hours",
+                "title": {
+                  "en": "Hours",
+                  "da": "Timer"
+                },
+                "min": 0,
+                "max": 24,
+                "step": 1,
                 "placeholder": {
-                  "en": "Zone",
-                  "fr": "Zone",
-                  "de": "Zone",
-                  "nl": "Zone"
+                  "en": "0",
+                  "da": "0"
                 }
               },
               {
                 "type": "number",
                 "name": "minutes",
-                "min": 1,
-                "max": 120,
-                "step": 1,
                 "title": {
                   "en": "Minutes",
-                  "fr": "Minutes",
-                  "de": "Minuten",
-                  "nl": "Minuten"
+                  "da": "Minutter"
                 },
+                "min": 0,
+                "max": 59,
+                "step": 1,
                 "placeholder": {
-                  "en": "5",
-                  "fr": "5",
-                  "de": "5",
-                  "nl": "5"
+                  "en": "0",
+                  "da": "0"
                 }
+              }
+            ]
+          },
+          {
+            "id": "read_schedule",
+            "title": {
+              "en": "Read the weekly schedule",
+              "da": "Læs ugeprogrammet"
+            },
+            "hint": {
+              "en": "Reads the schedule from the unit and outputs it as a summary.",
+              "da": "Læser ugeprogrammet fra enheden og sender det videre som en opsummering."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "summary",
+                "type": "string",
+                "title": {
+                  "en": "Schedule",
+                  "da": "Ugeprogram"
+                },
+                "example": {
+                  "en": "Mon 06:00 S1, 09:00 S1; Tue 06:00 S1, 09:00 S1",
+                  "da": "Man 06:00 S1, 09:00 S1; Tir 06:00 S1, 09:00 S1"
+                }
+              }
+            ]
+          },
+          {
+            "id": "set_boost",
+            "title": {
+              "en": "Set boost",
+              "da": "Indstil boost"
+            },
+            "titleFormatted": {
+              "en": "Turn boost [[state]]",
+              "da": "Slå boost [[state]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              },
+              {
+                "type": "dropdown",
+                "name": "state",
+                "title": {
+                  "en": "State",
+                  "da": "Tilstand"
+                },
+                "values": [
+                  {
+                    "id": "on",
+                    "title": {
+                      "en": "on",
+                      "da": "til"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "title": {
+                      "en": "off",
+                      "da": "fra"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_24h",
+            "title": {
+              "en": "Set 24 hour mode",
+              "da": "Indstil 24-timers tilstand"
+            },
+            "titleFormatted": {
+              "en": "Turn 24 hour mode [[state]]",
+              "da": "Slå 24-timers tilstand [[state]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              },
+              {
+                "type": "dropdown",
+                "name": "state",
+                "title": {
+                  "en": "State",
+                  "da": "Tilstand"
+                },
+                "values": [
+                  {
+                    "id": "on",
+                    "title": {
+                      "en": "on",
+                      "da": "til"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "title": {
+                      "en": "off",
+                      "da": "fra"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_interval",
+            "title": {
+              "en": "Set interval ventilation",
+              "da": "Indstil intervalventilation"
+            },
+            "titleFormatted": {
+              "en": "Turn interval ventilation [[state]]",
+              "da": "Slå intervalventilation [[state]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              },
+              {
+                "type": "dropdown",
+                "name": "state",
+                "title": {
+                  "en": "State",
+                  "da": "Tilstand"
+                },
+                "values": [
+                  {
+                    "id": "on",
+                    "title": {
+                      "en": "on",
+                      "da": "til"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "title": {
+                      "en": "off",
+                      "da": "fra"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_silent_speed",
+            "title": {
+              "en": "Set silent speed",
+              "da": "Indstil lydsvag hastighed"
+            },
+            "titleFormatted": {
+              "en": "Set silent speed to [[speed]] %",
+              "da": "Indstil lydsvag hastighed til [[speed]] %"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              },
+              {
+                "type": "range",
+                "name": "speed",
+                "title": {
+                  "en": "Speed",
+                  "da": "Hastighed"
+                },
+                "min": 0,
+                "max": 100,
+                "step": 1,
+                "label": "%"
+              }
+            ]
+          },
+          {
+            "id": "set_max_speed",
+            "title": {
+              "en": "Set maximum speed",
+              "da": "Indstil maksimal hastighed"
+            },
+            "titleFormatted": {
+              "en": "Set maximum speed to [[speed]] %",
+              "da": "Indstil maksimal hastighed til [[speed]] %"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=duka_smart"
+              },
+              {
+                "type": "range",
+                "name": "speed",
+                "title": {
+                  "en": "Speed",
+                  "da": "Hastighed"
+                },
+                "min": 0,
+                "max": 100,
+                "step": 1,
+                "label": "%"
               }
             ]
           }
         ]
       },
       "widgets": {
-        "garden": {
+        "duka_schedule": {
           "name": {
-            "en": "Garden",
-            "fr": "Jardin",
-            "de": "Garten",
-            "nl": "Tuin"
+            "en": "DUKA schedule",
+            "da": "DUKA ugeprogram"
           },
-          "height": "80%",
-          "transparent": false,
-          "settings": [
-            {
-              "id": "controls",
-              "type": "checkbox",
-              "title": {
-                "en": "Show the buttons",
-                "fr": "Afficher les boutons",
-                "de": "Tasten anzeigen",
-                "nl": "Knoppen tonen"
-              },
-              "value": true
+          "devices": {
+            "type": "app",
+            "singular": true,
+            "filter": {
+              "capabilities": "duka_schedule_text"
             }
-          ],
+          },
+          "height": 540,
           "api": {
-            "getStatus": {
+            "getSchedule": {
               "method": "GET",
-              "path": "/status"
+              "path": "/"
             },
-            "postAction": {
-              "method": "POST",
-              "path": "/action"
+            "setEntry": {
+              "method": "PUT",
+              "path": "/entry"
+            },
+            "setSchedule": {
+              "method": "PUT",
+              "path": "/schedule"
             }
           },
-          "id": "garden",
-          "previewDark": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/widgets/garden/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/widgets/garden/preview-light.png"
-        },
-        "house": {
-          "name": {
-            "en": "Wise home",
-            "fr": "Maison Wise",
-            "de": "Wise-Zuhause",
-            "nl": "Wise-huis"
-          },
-          "height": "100%",
-          "transparent": false,
+          "id": "duka_schedule",
           "settings": [],
-          "api": {
-            "getStatus": {
-              "method": "GET",
-              "path": "/status"
-            }
-          },
-          "id": "house",
-          "previewDark": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/widgets/house/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/widgets/house/preview-light.png"
-        },
-        "water": {
-          "name": {
-            "en": "Garden water",
-            "fr": "Eau du jardin",
-            "de": "Gartenwasser",
-            "nl": "Tuinwater"
-          },
-          "height": "100%",
-          "transparent": false,
-          "settings": [],
-          "api": {
-            "getStatus": {
-              "method": "GET",
-              "path": "/status"
-            }
-          },
-          "id": "water",
-          "previewDark": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/widgets/water/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/widgets/water/preview-light.png"
-        },
-        "week": {
-          "name": {
-            "en": "Garden week",
-            "fr": "Semaine au jardin",
-            "de": "Gartenwoche",
-            "nl": "Tuinweek"
-          },
-          "height": "100%",
-          "transparent": false,
-          "settings": [
-            {
-              "id": "style",
-              "type": "dropdown",
-              "title": {
-                "en": "Display",
-                "fr": "Affichage",
-                "de": "Anzeige",
-                "nl": "Weergave"
-              },
-              "value": "grid",
-              "values": [
-                {
-                  "id": "grid",
-                  "title": {
-                    "en": "Zones × days grid",
-                    "fr": "Grille zones × jours",
-                    "de": "Raster Zonen × Tage",
-                    "nl": "Raster zones × dagen"
-                  }
-                },
-                {
-                  "id": "next",
-                  "title": {
-                    "en": "Next watering in large",
-                    "fr": "Prochain arrosage en grand",
-                    "de": "Nächste Bewässerung groß",
-                    "nl": "Volgende beregening groot"
-                  }
-                }
-              ]
-            }
-          ],
-          "api": {
-            "getStatus": {
-              "method": "GET",
-              "path": "/status"
-            }
-          },
-          "id": "week",
-          "previewDark": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/widgets/week/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/widgets/week/preview-light.png"
+          "previewDark": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/widgets/duka_schedule/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/widgets/duka_schedule/preview-light.png"
         }
       },
       "screensavers": [],
-      "homeyCommunityTopicId": 162439,
+      "homeyCommunityTopicId": null,
       "state": "live",
-      "stateChangedAt": "2026-12-09T12:59:56.247Z",
-      "bugs": null,
-      "homepage": null,
-      "support": "mailto:roypedrinis@me.com",
-      "source": null,
-      "contributors": null,
+      "stateChangedAt": "2026-12-10T10:11:10.482Z",
+      "bugs": "https://github.com/SorenHJohansen/homey-duka/issues",
+      "homepage": "https://github.com/SorenHJohansen/homey-duka",
+      "support": "https://github.com/SorenHJohansen/homey-duka/issues",
+      "source": "https://github.com/SorenHJohansen/homey-duka",
+      "contributors": {
+        "developers": [
+          {
+            "name": "dingusdk"
+          }
+        ],
+        "translators": []
+      },
       "contributing": null,
-      "permissions": [
-        "homey:manager:api",
-        "homey:manager:geolocation",
-        "homey:app:com.roypedrinis.sunshade",
-        "homey:app:com.roypedrinis.poolwise",
-        "homey:app:com.roypedrinis.climawise",
-        "homey:app:com.roypedrinis.airwise",
-        "homey:app:com.roypedrinis.lightwise",
-        "homey:app:com.roypedrinis.powerwise"
-      ],
+      "permissions": [],
       "apiScopes": null,
       "changelog": {
-        "en": "Lower memory use: only the local Homey API client is loaded, the device list for the settings page is shared and kept briefly, and calls refused by Homey are not retried.",
-        "fr": "Mémoire réduite : seul le client local de l'API Homey est chargé, la liste des appareils de la page des réglages est partagée et gardée peu de temps, et les appels refusés par Homey ne sont plus relancés.",
-        "de": "Weniger Speicherbedarf: nur der lokale Homey-API-Client wird geladen, die Geräteliste der Einstellungsseite wird geteilt und kurz behalten, von Homey abgelehnte Aufrufe werden nicht wiederholt.",
-        "nl": "Minder geheugen: alleen de lokale Homey API-client wordt geladen, de apparatenlijst van de instellingen wordt gedeeld en kort bewaard, en door Homey geweigerde aanroepen worden niet herhaald."
+        "en": "Updated the app and driver images with real DUKA photos, gave the app and drivers new icons, and added new light and dark widget previews. Completed the Danish translations for the S6W settings and Flow cards.",
+        "da": "Opdaterede app- og driverbillederne med rigtige DUKA-fotos, gav appen og driverne nye ikoner og tilføjede nye widget-forevisninger til lys og mørk tilstand. Færdiggjorde de danske oversættelser af S6W-indstillingerne og Flow-kortene."
       },
-      "compatibility": ">=12.3.0",
+      "compatibility": ">=12.9.0",
       "tags": {
         "en": [
-          "irrigation",
-          "watering",
-          "sprinkler",
-          "garden",
-          "lawn",
-          "valve",
-          "rain",
-          "evapotranspiration",
-          "drought",
-          "rainwater tank"
+          "duka",
+          "ventilation",
+          "fan",
+          "heat recovery",
+          "humidity"
         ],
-        "fr": [
-          "arrosage",
-          "irrigation",
-          "arroseur",
-          "jardin",
-          "gazon",
-          "vanne",
-          "pluie",
-          "évapotranspiration",
-          "sécheresse",
-          "cuve de récupération"
-        ],
-        "de": [
-          "Bewässerung",
-          "Beregnung",
-          "Regner",
-          "Garten",
-          "Rasen",
-          "Ventil",
-          "Regen",
-          "Verdunstung",
-          "Trockenheit",
-          "Regenwassertank"
-        ],
-        "nl": [
-          "beregening",
-          "besproeiing",
-          "sproeier",
-          "tuin",
-          "gazon",
-          "klep",
-          "regen",
-          "verdamping",
-          "droogte",
-          "regenwatertank"
+        "da": [
+          "duka",
+          "ventilation",
+          "blæser",
+          "varmegenvinding",
+          "luftfugtighed"
         ]
       },
       "platforms": [
@@ -3153,18 +1857,18 @@
       "platformLocalOptionalFeatures": [],
       "runtime": "nodejs"
     },
-    "liveVersion": "1.0.6",
+    "liveVersion": "2.0.2",
     "testBuild": null,
     "testVersion": null,
     "private": false,
     "sponsoredUrl": {},
     "author": {
-      "id": "6adbcbe447d7399db6cc41b2",
+      "id": "6b02d66f7a55d7d55993f039",
       "type": "user",
-      "userId": "5e88c050efcb2f0c762f36c8",
-      "name": "Roy PEDRINIS",
+      "userId": "64aec1492aae21e7894126eb",
+      "name": "Søren Johansen",
       "verified": false
     },
-    "communityTopicId": 162439
+    "communityTopicId": null
   }
 ]
