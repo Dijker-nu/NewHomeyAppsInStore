@@ -5878,10 +5878,10 @@
     "name": "myenergi",
     "developerName": "André Biseth",
     "developerId": "61b8eed1e818c488264f5b52",
-    "version": "2.4.18",
+    "version": "2.4.19",
     "sourceRepository": "https://github.com/bisand/net.biseth.myenergi",
     "publishedAt": "2021-12-14T19:28:24.138Z",
-    "updatedAt": "2026-10-30T10:12:31.888Z",
+    "updatedAt": "2026-12-11T19:49:21.992Z",
     "communityTopicId": null
   },
   {
@@ -10963,8 +10963,8 @@
     "version": "1.1.4",
     "sourceRepository": "",
     "publishedAt": "2025-04-26T07:43:43.436Z",
-    "updatedAt": "2026-12-04T04:31:22.806Z",
-    "communityTopicId": null
+    "updatedAt": "2026-12-11T19:49:21.993Z",
+    "communityTopicId": 163350
   },
   {
     "appId": "nl.smartstuff",
@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.57.3",
+    "version": "3.57.6",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-10T18:32:13.541Z",
+    "updatedAt": "2026-12-11T19:49:21.993Z",
     "communityTopicId": 147496
   },
   {
@@ -12742,10 +12742,10 @@
     "name": "Hobeian",
     "developerName": "Are Årseth",
     "developerId": "695145c62f0b99832c05c3ef",
-    "version": "1.0.9",
+    "version": "1.0.14",
     "sourceRepository": "https://github.com/AreAArseth/com.hobeian",
     "publishedAt": "2025-12-28T14:59:18.423Z",
-    "updatedAt": "2026-10-23T08:40:17.687Z",
+    "updatedAt": "2026-12-11T19:49:21.993Z",
     "communityTopicId": null
   },
   {
@@ -17978,10 +17978,10 @@
     "name": "ATAG Zone",
     "developerName": "Michel Helsdingen",
     "developerId": "691dbb7766abe4254748a809",
-    "version": "1.5.0",
+    "version": "1.5.1",
     "sourceRepository": "https://github.com/michelhelsdingen/com.michelhelsdingen.atag-zone",
     "publishedAt": "2026-09-04T10:23:08.662Z",
-    "updatedAt": "2026-12-08T14:39:09.481Z",
+    "updatedAt": "2026-12-11T19:49:21.993Z",
     "communityTopicId": null
   },
   {
@@ -18385,10 +18385,10 @@
     "name": "TRMNL",
     "developerName": "TRMNL",
     "developerId": "6a8eb3b23bdd81c33fa5674e",
-    "version": "0.4.8",
+    "version": "0.4.9",
     "sourceRepository": "https://github.com/usetrmnl/trmnl-homey-app",
     "publishedAt": "2026-09-21T17:18:35.168Z",
-    "updatedAt": "2026-11-12T11:28:40.931Z",
+    "updatedAt": "2026-12-11T19:49:21.994Z",
     "communityTopicId": null
   },
   {
@@ -19375,10 +19375,10 @@
     "name": "Solar-Log",
     "developerName": "secanis",
     "developerId": "6ac6cf1f46da7c020893c0b6",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "sourceRepository": "https://github.com/secanis/homey-solarlog",
     "publishedAt": "2026-10-16T15:41:38.181Z",
-    "updatedAt": "2026-10-16T15:41:38.181Z",
+    "updatedAt": "2026-12-11T19:49:21.994Z",
     "communityTopicId": null
   },
   {
@@ -20677,6 +20677,17 @@
     "sourceRepository": "",
     "publishedAt": "2026-12-10T18:31:20.343Z",
     "updatedAt": "2026-12-10T18:31:20.343Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "io.github.timpan8.blebodyscale",
+    "name": "BLE Body Scale",
+    "developerName": "Tim Lindberg",
+    "developerId": "6b0b863f7a55d7d559964cb2",
+    "version": "1.12.3",
+    "sourceRepository": "https://github.com/timpan8/homey-ble-body-scale",
+    "publishedAt": "2026-12-11T19:48:35.596Z",
+    "updatedAt": "2026-12-11T19:48:35.596Z",
     "communityTopicId": null
   }
 ]

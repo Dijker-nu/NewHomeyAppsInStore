@@ -3914,8 +3914,8 @@
   {
     "developerId": "67ec16496340bdde8a2ad186",
     "developerName": "Øystein Østre",
-    "forumUserID": null,
-    "forumUsername": null
+    "forumUserID": 16198,
+    "forumUsername": "Oys"
   },
   {
     "developerId": "67ae152960b8d5d3baccbb30",
@@ -5414,6 +5414,12 @@
   {
     "developerId": "5dcabb5d1c90c866f93658e6",
     "developerName": "Tim Kouters",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
+    "developerId": "6b0b863f7a55d7d559964cb2",
+    "developerName": "Tim Lindberg",
     "forumUserID": null,
     "forumUsername": null
   },

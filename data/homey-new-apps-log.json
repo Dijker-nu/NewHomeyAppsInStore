@@ -1,29 +1,5 @@
 [
   {
-    "appId": "app.tiledash",
-    "name": "Tiledash",
-    "developerName": "Wim Haanstra",
-    "developerId": "65948967e707314c73d9c155",
-    "version": "1.0.3",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-11T18:57:11.815Z",
-    "updatedAt": "2026-11-11T18:57:11.815Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-11T18:57:11.815Z"
-  },
-  {
-    "appId": "com.uteamup",
-    "name": "UteamUP",
-    "developerName": "Gísli Guðmundsson",
-    "developerId": "6adb5a5e47d7399db6cc2965",
-    "version": "0.1.1",
-    "sourceRepository": "https://github.com/UteamUP/homey-uteamup",
-    "publishedAt": "2026-11-11T18:57:12.715Z",
-    "updatedAt": "2026-11-11T18:57:12.715Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-11T18:57:11.815Z"
-  },
-  {
     "appId": "com.simon.dashboardalarmkeypad",
     "name": "Dashboard Alarm Keypad",
     "developerName": "Simon Salvin",
@@ -646,5 +622,17 @@
     "updatedAt": "2026-12-10T18:31:20.343Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-10T18:31:20.342Z"
+  },
+  {
+    "appId": "io.github.timpan8.blebodyscale",
+    "name": "BLE Body Scale",
+    "developerName": "Tim Lindberg",
+    "developerId": "6b0b863f7a55d7d559964cb2",
+    "version": "1.12.3",
+    "sourceRepository": "https://github.com/timpan8/homey-ble-body-scale",
+    "publishedAt": "2026-12-11T19:48:35.596Z",
+    "updatedAt": "2026-12-11T19:48:35.596Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-11T19:48:35.595Z"
   }
 ]

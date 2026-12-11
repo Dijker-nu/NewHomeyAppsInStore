@@ -1,206 +1,1513 @@
 [
   {
-    "id": "com.risco.lightsys",
+    "id": "io.github.timpan8.blebodyscale",
     "rating": null,
     "liveBuild": {
-      "id": 5,
+      "id": 4,
       "name": {
-        "en": "RISCO LightSYS",
-        "pl": "RISCO LightSYS"
+        "en": "BLE Body Scale",
+        "sv": "BLE Body Scale"
       },
-      "version": "1.0.10",
+      "version": "1.12.3",
       "readme": {
-        "en": "Connect your RISCO LightSYS 2 or LightSYS+ security system directly to Homey Pro over your local network with no cloud dependency. Control alarm partitions with arming, disarming, and partial (stay) arming, receive instant burglary alarm alerts, monitor wired and wireless motion or door/window sensors in real time, and trigger programmable outputs such as garage doors, gates, or lighting relays in your Homey Flows.\n\nRequires a direct TCP connection to the alarm panel on the same local network (Ethernet on LightSYS 2, Ethernet or Wi-Fi on LightSYS+). Configure the panel IP address, TCP port, Remote Access Code, and Panel ID in the app settings, then pair your partitions, zones, and programmable outputs. Because RISCO panels allow a single active local TCP session at a time, make sure no other local configuration client is connected simultaneously.\n",
-        "ar": "قم بتوصيل نظام الإنذار RISCO LightSYS 2 أو LightSYS+ مباشرةً بجهاز Homey Pro عبر شبكتك المحلية دون الاعتماد على السحابة. تحكّم في مناطق الإنذار من خلال التفعيل وإلغاء التفعيل والتفعيل الجزئي، وتلقَّ تنبيهات اقتحام فورية، وراقب مستشعرات الحركة والأبواب والنوافذ السلكية واللاسلكية في الوقت الفعلي، وشغّل المخارج القابلة للبرمجة مثل أبواب المرآب أو البوابات ضمن سيناريوهات Homey Flow.\n\nيتطلب اتصال TCP مباشراً بلوحة الإنذار على نفس الشبكة المحلية (Ethernet في LightSYS 2، وEthernet أو Wi-Fi في LightSYS+). أدخل عنوان IP للوحة التحكم ومنفذ TCP ورمز الوصول عن بُعد ومعرّف اللوحة في إعدادات التطبيق، ثم قم بإقران المناطق والكواشف والمخارج القابلة للبرمجة. نظراً لأن لوحات RISCO تسمح بجلسة TCP محلية نشطة واحدة فقط في كل مرة، تأكد من عدم اتصال أي برنامج إعداد محلي آخر في الوقت نفسه.\n",
-        "da": "Forbind dit RISCO LightSYS 2- eller LightSYS+-alarmsystem direkte til Homey Pro via dit lokale netværk uden afhængighed af skyen. Styr alarmområder med tilkobling, frakobling og delvis tilkobling, modtag øjeblikkelige indbrudsalarmer, overvåg kablede og trådløse bevægelses- og dør-/vinduessensorer i realtid, og aktivér programmerbare udgange som garageporte eller låger i dine Homey Flows.\n\nKræver en direkte TCP-forbindelse til alarmcentralen på samme lokale netværk (Ethernet på LightSYS 2, Ethernet eller Wi-Fi på LightSYS+). Indtast centralens IP-adresse, TCP-port, fjernadgangskode og central-ID i appindstillingerne, og par derefter dine alarmområder, zoner og programmerbare udgange. Da RISCO-centraler kun tillader én aktiv lokal TCP-session ad gangen, må ingen anden lokal konfigurationsklient være forbundet samtidigt.\n",
-        "de": "Verbinden Sie Ihr RISCO LightSYS 2- oder LightSYS+-Alarmsystem direkt über Ihr lokales Netzwerk mit Homey Pro – ganz ohne Cloud. Steuern Sie Alarmbereiche (Scharfschalten, Unscharfschalten, Teilscharfschalten), erhalten Sie sofortige Einbruchmeldungen, überwachen Sie kabelgebundene und kabellose Bewegungs- sowie Tür-/Fenstersensoren in Echtzeit und steuern Sie programmierbare Ausgänge wie Garagentore oder Relais in Ihren Homey Flows.\n\nErfordert eine direkte TCP-Verbindung zur Alarmzentrale im selben lokalen Netzwerk (Ethernet bei LightSYS 2, Ethernet oder WLAN bei LightSYS+). Konfigurieren Sie IP-Adresse der Zentrale, TCP-Port, Fernzugriffscode und Zentralen-ID in den App-Einstellungen und koppeln Sie anschließend Bereiche, Zonen und programmierbare Ausgänge. Da RISCO-Zentralen nur eine aktive lokale TCP-Sitzung gleichzeitig erlauben, stellen Sie sicher, dass kein anderer lokaler Konfigurations-Client gleichzeitig verbunden ist.\n",
-        "es": "Conecta tu sistema de alarma RISCO LightSYS 2 o LightSYS+ directamente a Homey Pro a través de tu red local, sin depender de la nube. Controla particiones de alarma (armado, desarmado y armado parcial), recibe alertas instantáneas de intrusión, supervisa sensores cableados e inalámbricos de movimiento o puertas/ventanas en tiempo real y activa salidas programables como puertas de garaje o portones en tus Homey Flows.\n\nRequiere una conexión TCP directa con la central en la misma red local (Ethernet en LightSYS 2, Ethernet o Wi-Fi en LightSYS+). Configura la dirección IP de la central, el puerto TCP, el código de acceso remoto y el ID de la central en los ajustes de la app y luego vincula tus particiones, zonas y salidas programables. Dado que las centrales RISCO solo permiten una sesión TCP local activa a la vez, asegúrate de que ningún otro cliente de configuración local esté conectado simultáneamente.\n",
-        "fr": "Connectez votre système d'alarme RISCO LightSYS 2 ou LightSYS+ directement à Homey Pro via votre réseau local, sans dépendre du cloud. Contrôlez vos partitions d'alarme (armement, désarmement, armement partiel), recevez des alertes d'intrusion instantanées, surveillez en temps réel vos détecteurs filaires et sans fil de mouvement ou d'ouverture et déclenchez des sorties programmables telles que portes de garage ou portails dans vos Homey Flows.\n\nNécessite une connexion TCP directe avec la centrale sur le même réseau local (Ethernet sur LightSYS 2, Ethernet ou Wi-Fi sur LightSYS+). Renseignez l'adresse IP de la centrale, le port TCP, le code d'accès à distance et l'ID de la centrale dans les paramètres de l'application, puis appairez vos partitions, zones et sorties programmables. Les centrales RISCO n'autorisant qu'une seule session TCP locale à la fois, assurez-vous qu'aucun autre logiciel de configuration local n'est connecté simultanément.\n",
-        "it": "Collega il tuo sistema di allarme RISCO LightSYS 2 o LightSYS+ direttamente a Homey Pro tramite la tua rete locale, senza dipendere dal cloud. Controlla le partizioni di allarme (inserimento, disinserimento, inserimento parziale), ricevi avvisi di intrusione istantanei, monitora in tempo reale sensori cablati e wireless di movimento o porte/finestre e attiva uscite programmabili come porte da garage o cancelli nei tuoi Homey Flow.\n\nRichiede una connessione TCP diretta alla centrale sulla stessa rete locale (Ethernet su LightSYS 2, Ethernet o Wi-Fi su LightSYS+). Configura indirizzo IP della centrale, porta TCP, codice di accesso remoto e ID centrale nelle impostazioni dell'app, quindi associa partizioni, zone e uscite programmabili. Poiché le centrali RISCO consentono una sola sessione TCP locale attiva alla volta, assicurati che nessun altro software di configurazione locale sia connesso contemporaneamente.\n",
-        "ko": "클라우드에 의존하지 않고 로컬 네트워크를 통해 RISCO LightSYS 2 또는 LightSYS+ 보안 시스템을 Homey Pro에 직접 연결하세요. 경보 구역의 경계, 해제 및 부분 경계를 제어하고, 즉시 침입 경보 알림을 받으며, 유선 및 무선 동작 감지기와 문/창문 열림 센서를 실시간으로 모니터링하고, Homey Flow에서 차고 문이나 출입문 같은 프로그래밍 가능한 출력을 제어할 수 있습니다.\n\n동일한 로컬 네트워크 내 경보 제어 패널과의 직접 TCP 연결이 필요합니다(LightSYS 2는 Ethernet, LightSYS+는 Ethernet 또는 Wi-Fi). 앱 설정에서 패널 IP 주소, TCP 포트, 원격 액세스 코드 및 패널 ID를 구성한 다음 경보 구역, 존 및 프로그래밍 가능한 출력을 페어링하세요. RISCO 패널은 한 번에 하나의 로컬 TCP 세션만 허용하므로 다른 로컬 설정 프로그램이 동시에 연결되어 있지 않도록 확인하세요.\n",
-        "nl": "Verbind je RISCO LightSYS 2- of LightSYS+-alarmsysteem rechtstreeks met Homey Pro via je lokale netwerk, zonder cloudafhankelijkheid. Bedien alarmpartities met inschakelen, uitschakelen en gedeeltelijk inschakelen, ontvang directe inbraakmeldingen, monitor bedrade en draadloze bewegings- en deur-/raamsensoren in realtime en schakel programmeerbare uitgangen zoals garagedeuren of poorten in je Homey Flows.\n\nVereist een directe TCP-verbinding met de alarmcentrale binnen hetzelfde lokale netwerk (Ethernet op LightSYS 2, Ethernet of Wi-Fi op LightSYS+). Stel het IP-adres van de centrale, de TCP-poort, de toegangscode op afstand en de centrale-ID in bij de app-instellingen en koppel daarna je partities, zones en programmeerbare uitgangen. Omdat RISCO-centrales slechts één actieve lokale TCP-sessie tegelijk toestaan, mag er geen andere lokale configuratiesoftware gelijktijdig verbonden zijn.\n",
-        "no": "Koble RISCO LightSYS 2- eller LightSYS+-alarmsystemet ditt direkte til Homey Pro over det lokale nettverket uten skyavhengighet. Styr alarmområder med tilkobling, frakobling og delvis tilkobling, motta umiddelbare innbruddsvarsler, overvåk kablede og trådløse bevegelses- og dør-/vindussensorer i sanntid og styr programmerbare utganger som garasjeporter eller porter i dine Homey Flows.\n\nKrever en direkte TCP-tilkobling til alarmsentralen på samme lokale nettverk (Ethernet på LightSYS 2, Ethernet eller Wi-Fi på LightSYS+). Konfigurer sentralens IP-adresse, TCP-port, fjerntilgangskode og sentral-ID i appinnstillingene, og par deretter alarmområder, soner og programmerbare utganger. Fordi RISCO-sentraler kun tillater én aktiv lokal TCP-økt om gangen, må ingen annen lokal konfigurasjonsklient være tilkoblet samtidig.\n",
-        "pl": "Połącz swój system alarmowy RISCO LightSYS 2 lub LightSYS+ bezpośrednio z Homey Pro w sieci lokalnej, bez udziału chmury. Steruj strefami alarmowymi (uzbrajanie, rozbrajanie, uzbrajanie częściowe), odbieraj natychmiastowe powiadomienia o alarmie włamaniowym, monitoruj przewodowe i bezprzewodowe czujki ruchu oraz kontaktrony drzwi/okien w czasie rzeczywistym i uruchamiaj wyjścia programowalne (np. bramy garażowe, wjazdowe lub przekaźniki) w swoich Flow.\n\nWymagane jest bezpośrednie połączenie TCP z centralą alarmową w tej samej sieci lokalnej (Ethernet w LightSYS 2, Ethernet lub Wi-Fi w LightSYS+). W ustawieniach aplikacji wpisz adres IP centrali, port TCP, kod zdalnego dostępu oraz ID centrali, a następnie sparuj partycje, linie oraz wyjścia programowalne. Centrala RISCO akceptuje jedno lokalne połączenie TCP naraz, więc upewnij się, że żaden inny klient konfiguracyjny nie jest w tym czasie połączony.\n",
-        "ru": "Подключите охранную систему RISCO LightSYS 2 или LightSYS+ напрямую к Homey Pro по локальной сети без зависимости от облака. Управляйте разделами сигнализации (постановка, снятие, частичная постановка), получайте мгновенные уведомления о тревоге, отслеживайте проводные и беспроводные датчики движения и открытия дверей/окон в реальном времени и управляйте программируемыми выходами, такими как гаражные ворота или реле, в сценариях Homey Flow.\n\nТребуется прямое TCP-подключение к охранной панели в той же локальной сети (Ethernet для LightSYS 2, Ethernet или Wi-Fi для LightSYS+). Укажите IP-адрес панели, TCP-порт, код удалённого доступа и ID панели в настройках приложения, а затем добавьте разделы, зоны и программируемые выходы. Поскольку панели RISCO поддерживают только одну активную локальную TCP-сессию одновременно, убедитесь, что другое ПО для настройки в этот момент не подключено.\n",
-        "sv": "Anslut ditt RISCO LightSYS 2- eller LightSYS+-larmsystem direkt till Homey Pro över ditt lokala nätverk utan molnberoende. Styr larmområden med larmning, avlarmning och delvis larmning, få omedelbara inbrottslarm, övervaka trådbundna och trådlösa rörelse- samt dörr-/fönstersensorer i realtid och aktivera programmerbara utgångar som garageportar eller grindar i dina Homey Flows.\n\nKräver en direkt TCP-anslutning till larmcentralen i samma lokala nätverk (Ethernet på LightSYS 2, Ethernet eller Wi-Fi på LightSYS+). Ange centralens IP-adress, TCP-port, fjärråtkomstkod och central-ID i appinställningarna och parkoppla sedan dina larmområden, sektioner och programmerbara utgångar. Eftersom RISCO-centraler endast tillåter en aktiv lokal TCP-session åt gången bör ingen annan lokal konfigurationsklient vara ansluten samtidigt.\n"
+        "en": "Turn your Bluetooth bathroom scale into a part of your smart home. Homey listens to the scale on its own, without any phone app or cloud account, and recognises who stepped on it by comparing with each person's previous weight. Every weighing gives weight, BMI, body fat, muscle mass, daily energy need and trends over time, all available in Insights, on a dashboard widget and as tokens in your Flows. Set a target weight and get notified when you reach it, remind someone who has not weighed in for a while, or switch the scale's scanning on only when the bathroom is in use.\n\nThe Xiaomi Mi Body Composition Scale and Mi Smart Scale are recognised automatically. Most other scales that broadcast their weight over Bluetooth can be added as a generic scale: weigh yourself twice and the app learns where the scale sends its weight. Body values are estimates and not medical measurements.\n",
+        "sv": "Gör din Bluetooth-personvåg till en del av ditt smarta hem. Homey lyssnar på vågen helt själv, utan mobilapp eller molnkonto, och känner igen vem som ställde sig på den genom att jämföra med varje persons tidigare vikt. Varje vägning ger vikt, BMI, kroppsfett, muskelmassa, dagligt energibehov och trender över tid, som finns i Insights, i en dashboard-widget och som tokens i dina flows. Ange en målvikt och få besked när du når den, påminn den som inte vägt sig på ett tag, eller låt vågen bara skanna när badrummet används.\n\nXiaomi Mi Body Composition Scale och Mi Smart Scale känns igen automatiskt. De flesta andra vågar som sänder vikten via Bluetooth kan läggas till som generisk våg: väg dig två gånger så lär sig appen var vågen skickar vikten. Kroppsvärdena är uppskattningar och inte medicinska mätningar.\n"
       },
       "description": {
-        "en": "Your RISCO alarm, part of your smart home.",
-        "pl": "Twój alarm RISCO częścią inteligentnego domu.",
-        "nl": "Jouw RISCO-alarm, onderdeel van je slimme huis.",
-        "de": "Ihre RISCO-Alarmanlage als Teil Ihres Smart Homes.",
-        "fr": "Votre alarme RISCO, intégrée à votre maison connectée.",
-        "it": "Il tuo allarme RISCO, parte della tua casa intelligente.",
-        "es": "Tu alarma RISCO, parte de tu hogar inteligente.",
-        "sv": "Ditt RISCO-larm, en del av ditt smarta hem.",
-        "no": "Din RISCO-alarm, en del av ditt smarthus.",
-        "da": "Din RISCO-alarm, en del af dit smarte hjem.",
-        "ru": "Ваша сигнализация RISCO — часть вашего умного дома.",
-        "ko": "스마트 홈의 일부가 되는 RISCO 보안 시스템.",
-        "ar": "نظام إنذار RISCO، جزء من منزلك الذكي."
+        "en": "Weight, body fat and trends from your Bluetooth bathroom scale",
+        "sv": "Vikt, kroppsfett och trender från din Bluetooth-personvåg"
       },
-      "category": "security",
-      "brandColor": "#000000",
-      "icon": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/assets/icon.svg",
-      "imageSmall": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/assets/images/small.png",
-      "imageLarge": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/assets/images/large.png",
+      "category": "tools",
+      "brandColor": "#FF6700",
+      "icon": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/assets/images/small.jpg",
+      "imageLarge": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/assets/images/large.jpg",
       "drivers": [
         {
-          "id": "output",
+          "id": "scale",
           "name": {
-            "en": "Programmable Output",
-            "pl": "Wyjście programowalne",
-            "nl": "Programmeerbare uitgang",
-            "de": "Programmierbarer Ausgang",
-            "fr": "Sortie programmable",
-            "it": "Uscita programmabile",
-            "es": "Salida programable",
-            "sv": "Programmerbar utgång",
-            "no": "Programmerbar utgang",
-            "da": "Programmerbar udgang",
-            "ru": "Программируемый выход",
-            "ko": "프로그래밍 가능한 출력",
-            "ar": "مخرج قابل للبرمجة"
-          },
-          "class": "other",
-          "capabilities": [
-            "onoff"
-          ],
-          "imageSmall": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/drivers/output/assets/images/small.png",
-          "imageLarge": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/drivers/output/assets/images/large.png",
-          "platforms": [
-            "local"
-          ],
-          "connectivity": [
-            "lan"
-          ],
-          "icon": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/drivers/output/assets/icon.svg"
-        },
-        {
-          "id": "partition",
-          "name": {
-            "en": "Alarm Partition",
-            "pl": "Partycja alarmowa",
-            "nl": "Alarmpartitie",
-            "de": "Alarmbereich",
-            "fr": "Partition d'alarme",
-            "it": "Partizione di allarme",
-            "es": "Partición de alarma",
-            "sv": "Larmområde",
-            "no": "Alarmområde",
-            "da": "Alarmområde",
-            "ru": "Раздел сигнализации",
-            "ko": "경보 구역",
-            "ar": "منطقة الإنذار"
-          },
-          "class": "homealarm",
-          "capabilities": [
-            "homealarm_state",
-            "alarm_generic"
-          ],
-          "capabilitiesOptions": {
-            "alarm_generic": {
-              "title": {
-                "en": "Alarm",
-                "pl": "Alarm",
-                "nl": "Alarm",
-                "de": "Alarm",
-                "fr": "Alarme",
-                "it": "Allarme",
-                "es": "Alarma",
-                "sv": "Larm",
-                "no": "Alarm",
-                "da": "Alarm",
-                "ru": "Тревога",
-                "ko": "경보",
-                "ar": "إنذار"
-              }
-            }
-          },
-          "imageSmall": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/drivers/partition/assets/images/small.png",
-          "imageLarge": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/drivers/partition/assets/images/large.png",
-          "platforms": [
-            "local"
-          ],
-          "connectivity": [
-            "lan"
-          ],
-          "icon": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/drivers/partition/assets/icon.svg"
-        },
-        {
-          "id": "zone",
-          "name": {
-            "en": "Zone / Detector",
-            "pl": "Linia / Czujka",
-            "nl": "Zone / Melder",
-            "de": "Zone / Melder",
-            "fr": "Zone / Détecteur",
-            "it": "Zona / Rilevatore",
-            "es": "Zona / Detector",
-            "sv": "Sektion / Detektor",
-            "no": "Sone / Detektor",
-            "da": "Zone / Detektor",
-            "ru": "Зона / Датчик",
-            "ko": "존 / 감지기",
-            "ar": "منطقة / كاشف"
+            "en": "Xiaomi Mi Scale",
+            "sv": "Xiaomi Mi Scale"
           },
           "class": "sensor",
           "capabilities": [
-            "alarm_motion"
+            "measure_weight",
+            "last_person",
+            "last_weighing",
+            "measure_unassigned",
+            "unassigned_latest",
+            "scale_last_seen",
+            "onoff"
           ],
-          "imageSmall": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/drivers/zone/assets/images/small.png",
-          "imageLarge": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/drivers/zone/assets/images/large.png",
+          "capabilitiesOptions": {
+            "measure_weight": {
+              "units": {
+                "en": "kg",
+                "sv": "kg"
+              },
+              "decimals": 1
+            },
+            "onoff": {
+              "title": {
+                "en": "Bluetooth scanning",
+                "sv": "Bluetooth-skanning"
+              },
+              "insightsTitleTrue": {
+                "en": "Scanning started",
+                "sv": "Skanning startad"
+              },
+              "insightsTitleFalse": {
+                "en": "Scanning stopped",
+                "sv": "Skanning stoppad"
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/drivers/scale/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/drivers/scale/assets/images/large.png",
           "platforms": [
             "local"
           ],
           "connectivity": [
-            "lan"
+            "ble"
           ],
-          "icon": "https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/drivers/zone/assets/icon.svg"
+          "icon": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/drivers/scale/assets/icon.svg"
+        },
+        {
+          "id": "generic_scale",
+          "name": {
+            "en": "Generic Bluetooth scale (beta)",
+            "sv": "Generisk Bluetooth-våg (beta)"
+          },
+          "class": "sensor",
+          "capabilities": [
+            "measure_weight",
+            "last_person",
+            "last_weighing",
+            "measure_unassigned",
+            "unassigned_latest",
+            "scale_last_seen",
+            "onoff"
+          ],
+          "capabilitiesOptions": {
+            "measure_weight": {
+              "units": {
+                "en": "kg",
+                "sv": "kg"
+              },
+              "decimals": 1
+            },
+            "onoff": {
+              "title": {
+                "en": "Bluetooth scanning",
+                "sv": "Bluetooth-skanning"
+              },
+              "insightsTitleTrue": {
+                "en": "Scanning started",
+                "sv": "Skanning startad"
+              },
+              "insightsTitleFalse": {
+                "en": "Scanning stopped",
+                "sv": "Skanning stoppad"
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/drivers/generic_scale/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/drivers/generic_scale/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "ble"
+          ],
+          "icon": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/drivers/generic_scale/assets/icon.svg"
+        },
+        {
+          "id": "person",
+          "name": {
+            "en": "Person",
+            "sv": "Person"
+          },
+          "class": "sensor",
+          "capabilities": [
+            "measure_weight",
+            "measure_weight_change",
+            "measure_weight_avg",
+            "measure_weight_trend",
+            "measure_days_since_weighing",
+            "measure_bmi",
+            "measure_ffmi",
+            "measure_body_fat",
+            "measure_muscle_mass",
+            "measure_energy_need",
+            "last_weighing"
+          ],
+          "capabilitiesOptions": {
+            "button.claim": {
+              "maintenanceAction": false,
+              "title": {
+                "en": "This was me",
+                "sv": "Det var jag"
+              },
+              "desc": {
+                "en": "Takes the latest weighing that was not recognised.",
+                "sv": "Tar den senaste vägningen som inte kändes igen."
+              }
+            },
+            "measure_weight": {
+              "units": {
+                "en": "kg",
+                "sv": "kg"
+              },
+              "decimals": 1
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/drivers/person/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/drivers/person/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "icon": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/drivers/person/assets/icon.svg",
+          "connectivity": null
         }
       ],
       "flow": {
-        "triggers": null,
-        "conditions": null,
-        "actions": null
+        "triggers": [
+          {
+            "id": "weighing_received",
+            "title": {
+              "en": "New weighing",
+              "sv": "Ny vägning"
+            },
+            "hint": {
+              "en": "Body values are 0 if the scale could not measure impedance (e.g. when wearing socks).",
+              "sv": "Kroppsvärdena blir 0 om vågen inte kunde mäta impedansen (t.ex. om du hade strumpor på dig)."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "weight",
+                "type": "number",
+                "title": {
+                  "en": "Weight (kg)",
+                  "sv": "Vikt (kg)"
+                },
+                "example": 75.2
+              },
+              {
+                "name": "weight_change",
+                "type": "number",
+                "title": {
+                  "en": "Change since last (kg)",
+                  "sv": "Ändring sedan förra (kg)"
+                },
+                "example": -0.4
+              },
+              {
+                "name": "weight_avg_7d",
+                "type": "number",
+                "title": {
+                  "en": "Average 7 days (kg)",
+                  "sv": "Snitt 7 dagar (kg)"
+                },
+                "example": 75.5
+              },
+              {
+                "name": "weight_trend",
+                "type": "number",
+                "title": {
+                  "en": "Trend (kg/week)",
+                  "sv": "Trend (kg/vecka)"
+                },
+                "example": -0.3
+              },
+              {
+                "name": "weight_to_goal",
+                "type": "number",
+                "title": {
+                  "en": "Left to target (kg)",
+                  "sv": "Kvar till mål (kg)"
+                },
+                "example": 3.2
+              },
+              {
+                "name": "bmi",
+                "type": "number",
+                "title": {
+                  "en": "BMI",
+                  "sv": "BMI"
+                },
+                "example": 23.1
+              },
+              {
+                "name": "ffmi",
+                "type": "number",
+                "title": {
+                  "en": "FFMI",
+                  "sv": "FFMI"
+                },
+                "example": 20.4
+              },
+              {
+                "name": "body_fat",
+                "type": "number",
+                "title": {
+                  "en": "Body fat (%)",
+                  "sv": "Kroppsfett (%)"
+                },
+                "example": 18.5
+              },
+              {
+                "name": "body_water",
+                "type": "number",
+                "title": {
+                  "en": "Body water (%)",
+                  "sv": "Kroppsvätska (%)"
+                },
+                "example": 57.1
+              },
+              {
+                "name": "muscle_mass",
+                "type": "number",
+                "title": {
+                  "en": "Muscle mass (kg)",
+                  "sv": "Muskelmassa (kg)"
+                },
+                "example": 58.3
+              },
+              {
+                "name": "bone_mass",
+                "type": "number",
+                "title": {
+                  "en": "Bone mass (kg)",
+                  "sv": "Benmassa (kg)"
+                },
+                "example": 3.1
+              },
+              {
+                "name": "protein",
+                "type": "number",
+                "title": {
+                  "en": "Protein (%)",
+                  "sv": "Protein (%)"
+                },
+                "example": 18.2
+              },
+              {
+                "name": "visceral_fat",
+                "type": "number",
+                "title": {
+                  "en": "Visceral fat",
+                  "sv": "Visceralt fett"
+                },
+                "example": 8
+              },
+              {
+                "name": "bmr",
+                "type": "number",
+                "title": {
+                  "en": "Basal metabolism (kcal)",
+                  "sv": "Basalomsättning (kcal)"
+                },
+                "example": 1700
+              },
+              {
+                "name": "energy_need",
+                "type": "number",
+                "title": {
+                  "en": "Daily energy need (kcal)",
+                  "sv": "Dagligt energibehov (kcal)"
+                },
+                "example": 2630
+              },
+              {
+                "name": "metabolic_age",
+                "type": "number",
+                "title": {
+                  "en": "Metabolic age",
+                  "sv": "Metabolisk ålder"
+                },
+                "example": 35
+              },
+              {
+                "name": "impedance",
+                "type": "number",
+                "title": {
+                  "en": "Impedance (Ω)",
+                  "sv": "Impedans (Ω)"
+                },
+                "example": 480
+              },
+              {
+                "name": "has_impedance",
+                "type": "boolean",
+                "title": {
+                  "en": "Impedance measured",
+                  "sv": "Impedans uppmätt"
+                },
+                "example": true
+              },
+              {
+                "name": "person",
+                "type": "string",
+                "title": {
+                  "en": "Person",
+                  "sv": "Person"
+                },
+                "example": "Tim"
+              },
+              {
+                "name": "bmi_category",
+                "type": "string",
+                "title": {
+                  "en": "BMI category",
+                  "sv": "BMI-kategori"
+                },
+                "example": "normal weight"
+              }
+            ]
+          },
+          {
+            "id": "unassigned_weighing",
+            "title": {
+              "en": "Weighing not matched to a person",
+              "sv": "Vägning som inte matchade någon person"
+            },
+            "tokens": [
+              {
+                "name": "weight",
+                "type": "number",
+                "title": {
+                  "en": "Weight (kg)",
+                  "sv": "Vikt (kg)"
+                },
+                "example": 75.2
+              },
+              {
+                "name": "impedance",
+                "type": "number",
+                "title": {
+                  "en": "Impedance (Ω)",
+                  "sv": "Impedans (Ω)"
+                },
+                "example": 480
+              }
+            ]
+          },
+          {
+            "id": "weight_changed",
+            "title": {
+              "en": "Weight changed since last weighing",
+              "sv": "Vikten ändrades sedan förra vägningen"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "weight",
+                "type": "number",
+                "title": {
+                  "en": "Weight (kg)",
+                  "sv": "Vikt (kg)"
+                },
+                "example": 75.2
+              },
+              {
+                "name": "previous_weight",
+                "type": "number",
+                "title": {
+                  "en": "Previous weight (kg)",
+                  "sv": "Föregående vikt (kg)"
+                },
+                "example": 75.6
+              },
+              {
+                "name": "change_kg",
+                "type": "number",
+                "title": {
+                  "en": "Change (kg)",
+                  "sv": "Ändring (kg)"
+                },
+                "example": -0.4
+              },
+              {
+                "name": "change_pct",
+                "type": "number",
+                "title": {
+                  "en": "Change (%)",
+                  "sv": "Ändring (%)"
+                },
+                "example": -0.53
+              },
+              {
+                "name": "days_since_previous",
+                "type": "number",
+                "title": {
+                  "en": "Days since previous",
+                  "sv": "Dagar sedan föregående"
+                },
+                "example": 1
+              }
+            ]
+          },
+          {
+            "id": "weight_crossed",
+            "title": {
+              "en": "Weight passed a value",
+              "sv": "Vikten passerade ett värde"
+            },
+            "titleFormatted": {
+              "en": "Weight passed [[weight]] kg [[direction]]",
+              "sv": "Vikten passerade [[weight]] kg [[direction]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "number",
+                "name": "weight",
+                "title": {
+                  "en": "Weight",
+                  "sv": "Vikt"
+                },
+                "placeholder": {
+                  "en": "80",
+                  "sv": "80"
+                },
+                "min": 5,
+                "max": 250,
+                "step": 0.1
+              },
+              {
+                "type": "dropdown",
+                "name": "direction",
+                "title": {
+                  "en": "Direction",
+                  "sv": "Riktning"
+                },
+                "values": [
+                  {
+                    "id": "down",
+                    "label": {
+                      "en": "downwards",
+                      "sv": "nedåt"
+                    }
+                  },
+                  {
+                    "id": "up",
+                    "label": {
+                      "en": "upwards",
+                      "sv": "uppåt"
+                    }
+                  }
+                ]
+              }
+            ],
+            "tokens": [
+              {
+                "name": "weight",
+                "type": "number",
+                "title": {
+                  "en": "Weight (kg)",
+                  "sv": "Vikt (kg)"
+                },
+                "example": 79.9
+              },
+              {
+                "name": "previous_weight",
+                "type": "number",
+                "title": {
+                  "en": "Previous weight (kg)",
+                  "sv": "Föregående vikt (kg)"
+                },
+                "example": 80.3
+              }
+            ]
+          },
+          {
+            "id": "target_reached",
+            "title": {
+              "en": "Target weight reached",
+              "sv": "Målvikten nåddes"
+            },
+            "hint": {
+              "en": "Fires when the weight passes the target weight in the direction of the goal.",
+              "sv": "Körs när vikten passerar målvikten i målets riktning."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "weight",
+                "type": "number",
+                "title": {
+                  "en": "Weight (kg)",
+                  "sv": "Vikt (kg)"
+                },
+                "example": 79.9
+              },
+              {
+                "name": "target",
+                "type": "number",
+                "title": {
+                  "en": "Target (kg)",
+                  "sv": "Mål (kg)"
+                },
+                "example": 80
+              }
+            ]
+          },
+          {
+            "id": "no_weighing",
+            "title": {
+              "en": "No weighing for a number of days",
+              "sv": "Ingen vägning på ett antal dagar"
+            },
+            "titleFormatted": {
+              "en": "No weighing for [[days]] days",
+              "sv": "Ingen vägning på [[days]] dagar"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "number",
+                "name": "days",
+                "title": {
+                  "en": "Days",
+                  "sv": "Dagar"
+                },
+                "min": 1,
+                "max": 365,
+                "step": 1,
+                "placeholder": {
+                  "en": "3",
+                  "sv": "3"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "days_since",
+                "type": "number",
+                "title": {
+                  "en": "Days since last weighing",
+                  "sv": "Dagar sedan senaste vägning"
+                },
+                "example": 3
+              }
+            ]
+          },
+          {
+            "id": "new_extreme",
+            "title": {
+              "en": "New lowest/highest weight",
+              "sv": "Ny lägsta/högsta vikt"
+            },
+            "titleFormatted": {
+              "en": "New [[type]] weight in the last [[period]]",
+              "sv": "Ny [[type]] vikt de senaste [[period]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "dropdown",
+                "name": "type",
+                "title": {
+                  "en": "Type",
+                  "sv": "Typ"
+                },
+                "values": [
+                  {
+                    "id": "low",
+                    "label": {
+                      "en": "lowest",
+                      "sv": "lägsta"
+                    }
+                  },
+                  {
+                    "id": "high",
+                    "label": {
+                      "en": "highest",
+                      "sv": "högsta"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "dropdown",
+                "name": "period",
+                "title": {
+                  "en": "Period",
+                  "sv": "Period"
+                },
+                "values": [
+                  {
+                    "id": "7",
+                    "label": {
+                      "en": "7 days",
+                      "sv": "7 dagarna"
+                    }
+                  },
+                  {
+                    "id": "30",
+                    "label": {
+                      "en": "30 days",
+                      "sv": "30 dagarna"
+                    }
+                  },
+                  {
+                    "id": "90",
+                    "label": {
+                      "en": "90 days",
+                      "sv": "90 dagarna"
+                    }
+                  },
+                  {
+                    "id": "365",
+                    "label": {
+                      "en": "365 days",
+                      "sv": "365 dagarna"
+                    }
+                  }
+                ]
+              }
+            ],
+            "tokens": [
+              {
+                "name": "weight",
+                "type": "number",
+                "title": {
+                  "en": "Weight (kg)",
+                  "sv": "Vikt (kg)"
+                },
+                "example": 74.8
+              }
+            ]
+          },
+          {
+            "id": "trend_changed",
+            "title": {
+              "en": "Weight trend changed direction",
+              "sv": "Vikttrenden bytte riktning"
+            },
+            "hint": {
+              "en": "Trend = kg/week over the last 14 days. Stable = less than ±0.1 kg/week.",
+              "sv": "Trend = kg/vecka de senaste 14 dagarna. Stabil = mindre än ±0,1 kg/vecka."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "trend",
+                "type": "number",
+                "title": {
+                  "en": "Trend (kg/week)",
+                  "sv": "Trend (kg/vecka)"
+                },
+                "example": -0.3
+              },
+              {
+                "name": "direction",
+                "type": "string",
+                "title": {
+                  "en": "Direction",
+                  "sv": "Riktning"
+                },
+                "example": "nedåt"
+              }
+            ]
+          },
+          {
+            "id": "fat_target_reached",
+            "title": {
+              "en": "Body fat target reached",
+              "sv": "Målet för kroppsfett nåddes"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "body_fat",
+                "type": "number",
+                "title": {
+                  "en": "Body fat (%)",
+                  "sv": "Kroppsfett (%)"
+                },
+                "example": 17.9
+              },
+              {
+                "name": "target",
+                "type": "number",
+                "title": {
+                  "en": "Target (%)",
+                  "sv": "Mål (%)"
+                },
+                "example": 18
+              }
+            ]
+          },
+          {
+            "id": "scale_silent",
+            "title": {
+              "en": "Scale not heard for a number of days",
+              "sv": "Vågen har inte hörts av på ett antal dagar"
+            },
+            "titleFormatted": {
+              "en": "Scale not heard for [[days]] days",
+              "sv": "Vågen har inte hörts av på [[days]] dagar"
+            },
+            "hint": {
+              "en": "The scale reports no battery level; long silence usually means empty batteries.",
+              "sv": "Vågen rapporterar ingen batterinivå; lång tystnad betyder oftast att batterierna är slut."
+            },
+            "args": [
+              {
+                "type": "number",
+                "name": "days",
+                "title": {
+                  "en": "Days",
+                  "sv": "Dagar"
+                },
+                "min": 1,
+                "max": 365,
+                "step": 1,
+                "placeholder": {
+                  "en": "7",
+                  "sv": "7"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "days_silent",
+                "type": "number",
+                "title": {
+                  "en": "Days silent",
+                  "sv": "Dagar utan kontakt"
+                },
+                "example": 7
+              }
+            ]
+          },
+          {
+            "id": "bmi_category_changed",
+            "title": {
+              "en": "BMI category changed",
+              "sv": "BMI-kategorin ändrades"
+            },
+            "hint": {
+              "en": "E.g. from normal weight to overweight. Works whether or not the weight alarm is on.",
+              "sv": "T.ex. från normalvikt till övervikt. Fungerar oavsett om viktlarmet är på."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "category",
+                "type": "string",
+                "title": {
+                  "en": "Category",
+                  "sv": "Kategori"
+                },
+                "example": "overweight"
+              },
+              {
+                "name": "previous",
+                "type": "string",
+                "title": {
+                  "en": "Previous category",
+                  "sv": "Föregående kategori"
+                },
+                "example": "normal weight"
+              },
+              {
+                "name": "bmi",
+                "type": "number",
+                "title": {
+                  "en": "BMI",
+                  "sv": "BMI"
+                },
+                "example": 25.3
+              }
+            ]
+          },
+          {
+            "id": "weight_out_of_range",
+            "title": {
+              "en": "Weighing shows over-/underweight",
+              "sv": "Vägningen visar över-/undervikt"
+            },
+            "titleFormatted": {
+              "en": "Weighing shows [[range]]",
+              "sv": "Vägningen visar [[range]]"
+            },
+            "hint": {
+              "en": "Fires at every weighing outside the BMI limits in the person's settings (default 18.5–25), even when the weight alarm is off. Not for people under 18.",
+              "sv": "Körs vid varje vägning utanför BMI-gränserna i personens inställningar (standard 18,5–25), även när viktlarmet är av. Inte för personer under 18 år."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "dropdown",
+                "name": "range",
+                "title": {
+                  "en": "Type",
+                  "sv": "Typ"
+                },
+                "values": [
+                  {
+                    "id": "over",
+                    "label": {
+                      "en": "overweight",
+                      "sv": "övervikt"
+                    }
+                  },
+                  {
+                    "id": "under",
+                    "label": {
+                      "en": "underweight",
+                      "sv": "undervikt"
+                    }
+                  },
+                  {
+                    "id": "any",
+                    "label": {
+                      "en": "over- or underweight",
+                      "sv": "över- eller undervikt"
+                    }
+                  }
+                ]
+              }
+            ],
+            "tokens": [
+              {
+                "name": "weight",
+                "type": "number",
+                "title": {
+                  "en": "Weight (kg)",
+                  "sv": "Vikt (kg)"
+                },
+                "example": 82
+              },
+              {
+                "name": "bmi",
+                "type": "number",
+                "title": {
+                  "en": "BMI",
+                  "sv": "BMI"
+                },
+                "example": 25.3
+              },
+              {
+                "name": "category",
+                "type": "string",
+                "title": {
+                  "en": "Category",
+                  "sv": "Kategori"
+                },
+                "example": "Overweight"
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "weighed_today",
+            "title": {
+              "en": "Has !{{|not}} weighed today",
+              "sv": "Har !{{|inte}} vägt sig idag"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              }
+            ]
+          },
+          {
+            "id": "weighed_within",
+            "title": {
+              "en": "Has !{{|not}} weighed recently",
+              "sv": "Har !{{|inte}} vägt sig nyligen"
+            },
+            "titleFormatted": {
+              "en": "Has !{{|not}} weighed within the last [[hours]] hours",
+              "sv": "Har !{{|inte}} vägt sig de senaste [[hours]] timmarna"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "number",
+                "name": "hours",
+                "title": {
+                  "en": "Hours",
+                  "sv": "Timmar"
+                },
+                "min": 1,
+                "max": 8760,
+                "step": 1,
+                "placeholder": {
+                  "en": "24",
+                  "sv": "24"
+                }
+              }
+            ]
+          },
+          {
+            "id": "trend_is",
+            "title": {
+              "en": "Weight trend is !{{|not}}…",
+              "sv": "Vikttrenden är !{{|inte}}…"
+            },
+            "titleFormatted": {
+              "en": "Weight trend is !{{|not}} [[direction]]",
+              "sv": "Vikttrenden är !{{|inte}} [[direction]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "dropdown",
+                "name": "direction",
+                "title": {
+                  "en": "Direction",
+                  "sv": "Riktning"
+                },
+                "values": [
+                  {
+                    "id": "down",
+                    "label": {
+                      "en": "downwards",
+                      "sv": "nedåtgående"
+                    }
+                  },
+                  {
+                    "id": "stable",
+                    "label": {
+                      "en": "stable",
+                      "sv": "stabil"
+                    }
+                  },
+                  {
+                    "id": "up",
+                    "label": {
+                      "en": "upwards",
+                      "sv": "uppåtgående"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bmi_category_is",
+            "title": {
+              "en": "BMI category is !{{|not}}…",
+              "sv": "BMI-kategorin är !{{|inte}}…"
+            },
+            "titleFormatted": {
+              "en": "BMI category is !{{|not}} [[category]]",
+              "sv": "BMI-kategorin är !{{|inte}} [[category]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "dropdown",
+                "name": "category",
+                "title": {
+                  "en": "Category",
+                  "sv": "Kategori"
+                },
+                "values": [
+                  {
+                    "id": "under",
+                    "label": {
+                      "en": "underweight",
+                      "sv": "undervikt"
+                    }
+                  },
+                  {
+                    "id": "normal",
+                    "label": {
+                      "en": "normal weight",
+                      "sv": "normalvikt"
+                    }
+                  },
+                  {
+                    "id": "over",
+                    "label": {
+                      "en": "overweight",
+                      "sv": "övervikt"
+                    }
+                  },
+                  {
+                    "id": "obese",
+                    "label": {
+                      "en": "obesity",
+                      "sv": "fetma"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "claim_weighing",
+            "title": {
+              "en": "Take the latest unknown weighing",
+              "sv": "Ta den senaste okända vägningen"
+            },
+            "hint": {
+              "en": "Assigns the latest weighing that did not match anyone to this person.",
+              "sv": "Tilldelar den här personen den senaste vägningen som inte matchade någon."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              }
+            ]
+          },
+          {
+            "id": "set_target_weight",
+            "title": {
+              "en": "Set target weight",
+              "sv": "Ställ in målvikt"
+            },
+            "titleFormatted": {
+              "en": "Set target weight to [[weight]] kg",
+              "sv": "Ställ in målvikt till [[weight]] kg"
+            },
+            "hint": {
+              "en": "0 removes the target.",
+              "sv": "0 tar bort målet."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "number",
+                "name": "weight",
+                "title": {
+                  "en": "Weight",
+                  "sv": "Vikt"
+                },
+                "min": 0,
+                "max": 250,
+                "step": 0.1,
+                "placeholder": {
+                  "en": "80",
+                  "sv": "80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "set_target_fat",
+            "title": {
+              "en": "Set body fat target",
+              "sv": "Ställ in mål för kroppsfett"
+            },
+            "titleFormatted": {
+              "en": "Set body fat target to [[fat]] %",
+              "sv": "Ställ in mål för kroppsfett till [[fat]] %"
+            },
+            "hint": {
+              "en": "0 removes the target.",
+              "sv": "0 tar bort målet."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "number",
+                "name": "fat",
+                "title": {
+                  "en": "Body fat",
+                  "sv": "Kroppsfett"
+                },
+                "min": 0,
+                "max": 60,
+                "step": 0.1,
+                "placeholder": {
+                  "en": "18",
+                  "sv": "18"
+                }
+              }
+            ]
+          },
+          {
+            "id": "get_stats",
+            "title": {
+              "en": "Get weight statistics",
+              "sv": "Hämta viktstatistik"
+            },
+            "titleFormatted": {
+              "en": "Get weight statistics for [[period]]",
+              "sv": "Hämta viktstatistik för [[period]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "dropdown",
+                "name": "period",
+                "title": {
+                  "en": "Period",
+                  "sv": "Period"
+                },
+                "values": [
+                  {
+                    "id": "7",
+                    "label": {
+                      "en": "last 7 days",
+                      "sv": "senaste 7 dagarna"
+                    }
+                  },
+                  {
+                    "id": "30",
+                    "label": {
+                      "en": "last 30 days",
+                      "sv": "senaste 30 dagarna"
+                    }
+                  },
+                  {
+                    "id": "90",
+                    "label": {
+                      "en": "last 90 days",
+                      "sv": "senaste 90 dagarna"
+                    }
+                  },
+                  {
+                    "id": "365",
+                    "label": {
+                      "en": "last 365 days",
+                      "sv": "senaste 365 dagarna"
+                    }
+                  }
+                ]
+              }
+            ],
+            "tokens": [
+              {
+                "name": "count",
+                "type": "number",
+                "title": {
+                  "en": "Number of weighings",
+                  "sv": "Antal vägningar"
+                },
+                "example": 6
+              },
+              {
+                "name": "average",
+                "type": "number",
+                "title": {
+                  "en": "Average (kg)",
+                  "sv": "Medelvärde (kg)"
+                },
+                "example": 80.1
+              },
+              {
+                "name": "min",
+                "type": "number",
+                "title": {
+                  "en": "Lowest (kg)",
+                  "sv": "Lägsta (kg)"
+                },
+                "example": 79.4
+              },
+              {
+                "name": "max",
+                "type": "number",
+                "title": {
+                  "en": "Highest (kg)",
+                  "sv": "Högsta (kg)"
+                },
+                "example": 80.9
+              },
+              {
+                "name": "change",
+                "type": "number",
+                "title": {
+                  "en": "Change in period (kg)",
+                  "sv": "Ändring under perioden (kg)"
+                },
+                "example": -1.2
+              },
+              {
+                "name": "latest",
+                "type": "number",
+                "title": {
+                  "en": "Latest (kg)",
+                  "sv": "Senaste (kg)"
+                },
+                "example": 79.6
+              }
+            ]
+          },
+          {
+            "id": "delete_last_weighing",
+            "title": {
+              "en": "Delete last weighing",
+              "sv": "Ta bort senaste vägningen"
+            },
+            "hint": {
+              "en": "Removes it from the history and restores the previous values.",
+              "sv": "Tar bort den ur historiken och återställer föregående värden."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              }
+            ]
+          },
+          {
+            "id": "export_history",
+            "title": {
+              "en": "Export weighing history",
+              "sv": "Exportera vägningshistorik"
+            },
+            "titleFormatted": {
+              "en": "Export weighing history as [[format]]",
+              "sv": "Exportera vägningshistorik som [[format]]"
+            },
+            "hint": {
+              "en": "Gives the whole history as a text token, e.g. to send by e-mail or to a webhook as a backup.",
+              "sv": "Ger hela historiken som en texttoken, t.ex. för att mejla den eller skicka den till en webhook som säkerhetskopia."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=person"
+              },
+              {
+                "type": "dropdown",
+                "name": "format",
+                "title": {
+                  "en": "Format",
+                  "sv": "Format"
+                },
+                "values": [
+                  {
+                    "id": "json",
+                    "label": {
+                      "en": "JSON (full backup)",
+                      "sv": "JSON (fullständig säkerhetskopia)"
+                    }
+                  },
+                  {
+                    "id": "csv",
+                    "label": {
+                      "en": "CSV (spreadsheet)",
+                      "sv": "CSV (kalkylark)"
+                    }
+                  }
+                ]
+              }
+            ],
+            "tokens": [
+              {
+                "name": "data",
+                "type": "string",
+                "title": {
+                  "en": "History",
+                  "sv": "Historik"
+                },
+                "example": "time,weight_kg,impedance,body_fat_pct"
+              },
+              {
+                "name": "count",
+                "type": "number",
+                "title": {
+                  "en": "Number of weighings",
+                  "sv": "Antal vägningar"
+                },
+                "example": 120
+              }
+            ]
+          }
+        ]
       },
-      "widgets": null,
+      "widgets": {
+        "weight_chart": {
+          "id": "weight_chart",
+          "name": {
+            "en": "Weight chart",
+            "sv": "Viktkurva"
+          },
+          "height": 210,
+          "settings": [
+            {
+              "id": "person",
+              "type": "autocomplete",
+              "title": {
+                "en": "Person",
+                "sv": "Person"
+              }
+            },
+            {
+              "id": "days",
+              "type": "dropdown",
+              "title": {
+                "en": "Period",
+                "sv": "Period"
+              },
+              "value": "30",
+              "values": [
+                {
+                  "id": "30",
+                  "title": {
+                    "en": "30 days",
+                    "sv": "30 dagar"
+                  }
+                },
+                {
+                  "id": "90",
+                  "title": {
+                    "en": "90 days",
+                    "sv": "90 dagar"
+                  }
+                },
+                {
+                  "id": "365",
+                  "title": {
+                    "en": "1 year",
+                    "sv": "1 år"
+                  }
+                }
+              ]
+            }
+          ],
+          "api": {
+            "getData": {
+              "method": "GET",
+              "path": "/"
+            }
+          },
+          "previewDark": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/widgets/weight_chart/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/widgets/weight_chart/preview-light.png"
+        }
+      },
       "screensavers": [],
       "homeyCommunityTopicId": null,
       "state": "live",
-      "stateChangedAt": "2026-12-10T13:29:51.437Z",
-      "bugs": null,
-      "homepage": null,
-      "support": "mailto:info@ceedee.pl",
-      "source": null,
-      "contributors": {
-        "developers": [
-          {
-            "name": "Johann Vanackere"
-          }
-        ],
-        "translators": []
-      },
+      "stateChangedAt": "2026-12-11T09:22:13.783Z",
+      "bugs": "https://github.com/timpan8/homey-ble-body-scale/issues",
+      "homepage": "https://github.com/timpan8/homey-ble-body-scale",
+      "support": "https://github.com/timpan8/homey-ble-body-scale/issues",
+      "source": "https://github.com/timpan8/homey-ble-body-scale",
+      "contributors": null,
       "contributing": null,
-      "permissions": [],
+      "permissions": [
+        "homey:wireless:ble"
+      ],
       "apiScopes": null,
       "changelog": {
-        "en": "Partitions now also report fire, panic and medical alarms. Improved connection reliability.",
-        "pl": "Partycje zgłaszają teraz także alarm pożarowy, napadowy i medyczny. Poprawiono niezawodność połączenia.",
-        "nl": "Partities melden nu ook brand-, paniek- en medische alarmen. De verbinding is betrouwbaarder.",
-        "de": "Bereiche melden jetzt auch Feuer-, Panik- und medizinische Alarme. Die Verbindung ist zuverlässiger.",
-        "fr": "Les partitions signalent désormais aussi les alarmes incendie, panique et médicales. Connexion plus fiable.",
-        "it": "Le partizioni segnalano ora anche allarmi incendio, panico e medici. Connessione più affidabile.",
-        "es": "Las particiones ahora también notifican alarmas de incendio, pánico y médicas. Conexión más fiable.",
-        "sv": "Larmområden rapporterar nu även brand-, panik- och medicinska larm. Anslutningen är mer tillförlitlig.",
-        "no": "Alarmområder melder nå også brann-, panikk- og medisinske alarmer. Tilkoblingen er mer pålitelig.",
-        "da": "Alarmområder melder nu også brand-, panik- og medicinske alarmer. Forbindelsen er mere pålidelig.",
-        "ru": "Разделы теперь также сообщают о пожарной, тревожной и медицинской сигнализации. Соединение стало надёжнее.",
-        "ko": "이제 경보 구역에서 화재, 비상 및 의료 경보도 알립니다. 연결 안정성이 향상되었습니다.",
-        "ar": "تُبلغ مناطق الإنذار الآن أيضًا عن إنذارات الحريق والذعر والطوارئ الطبية. تم تحسين موثوقية الاتصال."
+        "en": "New, clearer device icons.",
+        "sv": "Nya, tydligare enhetsikoner."
       },
-      "compatibility": ">=12.0.0",
-      "tags": null,
+      "compatibility": ">=12.2.0",
+      "tags": {
+        "en": [
+          "scale",
+          "bathroom scale",
+          "body scale",
+          "weight",
+          "body fat",
+          "body composition",
+          "bmi",
+          "xiaomi",
+          "mi scale",
+          "mi body composition scale",
+          "bluetooth",
+          "health"
+        ],
+        "sv": [
+          "våg",
+          "personvåg",
+          "badrumsvåg",
+          "vikt",
+          "kroppsfett",
+          "kroppssammansättning",
+          "bmi",
+          "xiaomi",
+          "mi scale",
+          "bluetooth",
+          "hälsa"
+        ]
+      },
       "platforms": [
         "local"
       ],
@@ -209,16 +1516,16 @@
       "platformLocalOptionalFeatures": [],
       "runtime": "nodejs"
     },
-    "liveVersion": "1.0.10",
+    "liveVersion": "1.12.3",
     "testBuild": null,
     "testVersion": null,
     "private": false,
     "sponsoredUrl": {},
     "author": {
-      "id": "6b0209427a55d7d559939cf9",
+      "id": "6b0b863f7a55d7d559964cb2",
       "type": "user",
-      "userId": "693b2e2691ac655fd5f7d67f",
-      "name": "Dawid Stryjewski",
+      "userId": "5a2869b6f3d4ba2002e3c7a6",
+      "name": "Tim Lindberg",
       "verified": false
     },
     "communityTopicId": null
