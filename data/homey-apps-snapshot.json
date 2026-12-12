@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.57.6",
+    "version": "3.57.9",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-11T19:49:21.993Z",
+    "updatedAt": "2026-12-12T18:31:23.526Z",
     "communityTopicId": 147496
   },
   {
@@ -16218,10 +16218,10 @@
     "name": "VW Group Vehicles",
     "developerName": "Andi W.",
     "developerId": "69bf44e3699c29709c9e7cd5",
-    "version": "0.2.4",
+    "version": "0.2.5",
     "sourceRepository": "https://github.com/andiwirz/com.vwgroup.vehiclevata",
     "publishedAt": "2026-06-19T18:12:51.015Z",
-    "updatedAt": "2026-12-10T18:32:13.541Z",
+    "updatedAt": "2026-12-12T18:31:23.527Z",
     "communityTopicId": 156345
   },
   {
@@ -18385,10 +18385,10 @@
     "name": "TRMNL",
     "developerName": "TRMNL",
     "developerId": "6a8eb3b23bdd81c33fa5674e",
-    "version": "0.4.9",
+    "version": "0.4.10",
     "sourceRepository": "https://github.com/usetrmnl/trmnl-homey-app",
     "publishedAt": "2026-09-21T17:18:35.168Z",
-    "updatedAt": "2026-12-11T19:49:21.994Z",
+    "updatedAt": "2026-12-12T18:31:23.527Z",
     "communityTopicId": null
   },
   {
