@@ -2083,10 +2083,10 @@
     "name": "Smart Presence",
     "developerName": "Bretislav Kubesa",
     "developerId": "65aea98ae366acd9f08cc0f1",
-    "version": "0.9.17",
+    "version": "0.9.18",
     "sourceRepository": "",
     "publishedAt": "2019-11-12T14:02:01.318Z",
-    "updatedAt": "2026-11-12T11:28:40.929Z",
+    "updatedAt": "2026-12-13T17:59:44.032Z",
     "communityTopicId": 33794
   },
   {
@@ -4514,10 +4514,10 @@
     "name": "JavaScript Logic",
     "developerName": "Rune Moskvil Lyngås",
     "developerId": "5ed7b0396d2bd86d07c27b5f",
-    "version": "3.0.1",
+    "version": "3.0.2",
     "sourceRepository": "https://github.com/runely/jslogic-homey",
     "publishedAt": "2020-08-24T17:46:11.816Z",
-    "updatedAt": "2026-09-27T10:11:55.607Z",
+    "updatedAt": "2026-12-13T17:59:44.032Z",
     "communityTopicId": null
   },
   {
@@ -5636,10 +5636,10 @@
     "name": "Remootio",
     "developerName": "Rune Moskvil Lyngås",
     "developerId": "5ed7b0396d2bd86d07c27b5f",
-    "version": "2.0.6",
+    "version": "2.0.7",
     "sourceRepository": "https://github.com/runely/remootio-homey",
     "publishedAt": "2021-09-02T17:32:26.639Z",
-    "updatedAt": "2026-10-19T09:03:51.104Z",
+    "updatedAt": "2026-12-13T17:59:44.032Z",
     "communityTopicId": null
   },
   {
@@ -10355,10 +10355,10 @@
     "name": "SolarEdge",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "2.3.2",
+    "version": "2.3.3",
     "sourceRepository": "https://github.com/gruijter/com.solaredge",
     "publishedAt": "2025-01-11T18:27:36.623Z",
-    "updatedAt": "2026-12-09T16:58:49.080Z",
+    "updatedAt": "2026-12-13T17:59:44.033Z",
     "communityTopicId": 134605
   },
   {
@@ -10740,10 +10740,10 @@
     "name": "Spacey Plan",
     "developerName": "Ludvig Aldrin",
     "developerId": "5dcabbfa1c90c866f936613a",
-    "version": "0.5.0",
+    "version": "0.6.0",
     "sourceRepository": "https://github.com/ludvigaldrin/com.svipler.app.spaceyplan ",
     "publishedAt": "2025-03-24T13:25:43.026Z",
-    "updatedAt": "2026-12-08T14:39:09.480Z",
+    "updatedAt": "2026-12-13T17:59:44.033Z",
     "communityTopicId": 132628
   },
   {
@@ -10839,10 +10839,10 @@
     "name": "Growatt",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "3.2.4",
+    "version": "3.2.5",
     "sourceRepository": "",
     "publishedAt": "2025-04-08T09:44:30.050Z",
-    "updatedAt": "2026-12-08T14:39:09.480Z",
+    "updatedAt": "2026-12-13T17:59:44.033Z",
     "communityTopicId": 134233
   },
   {
@@ -10919,8 +10919,8 @@
     "version": "1.2.11",
     "sourceRepository": "",
     "publishedAt": "2025-04-23T20:02:23.346Z",
-    "updatedAt": "2026-10-23T08:40:17.686Z",
-    "communityTopicId": null
+    "updatedAt": "2026-12-13T17:59:44.033Z",
+    "communityTopicId": 163443
   },
   {
     "appId": "com.melcloud.optimize",
@@ -11180,10 +11180,10 @@
     "name": "Kia",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "2.8.1",
+    "version": "2.8.2",
     "sourceRepository": "",
     "publishedAt": "2025-07-02T13:15:20.020Z",
-    "updatedAt": "2026-12-08T14:39:09.480Z",
+    "updatedAt": "2026-12-13T17:59:44.033Z",
     "communityTopicId": 32487
   },
   {
@@ -11191,10 +11191,10 @@
     "name": "Hyundai",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "2.8.1",
+    "version": "2.8.2",
     "sourceRepository": "",
     "publishedAt": "2025-07-02T13:57:34.039Z",
-    "updatedAt": "2026-12-08T14:39:09.480Z",
+    "updatedAt": "2026-12-13T17:59:44.033Z",
     "communityTopicId": 32487
   },
   {
@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.57.9",
+    "version": "3.57.11",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-12T18:31:23.526Z",
+    "updatedAt": "2026-12-13T17:59:44.033Z",
     "communityTopicId": 147496
   },
   {
@@ -15943,10 +15943,10 @@
     "name": "MCP AI Bridge",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "6.3.44",
+    "version": "6.3.45",
     "sourceRepository": "",
     "publishedAt": "2026-05-26T17:17:27.891Z",
-    "updatedAt": "2026-12-10T18:32:13.541Z",
+    "updatedAt": "2026-12-13T17:59:44.033Z",
     "communityTopicId": null
   },
   {
@@ -16218,10 +16218,10 @@
     "name": "VW Group Vehicles",
     "developerName": "Andi W.",
     "developerId": "69bf44e3699c29709c9e7cd5",
-    "version": "0.2.5",
+    "version": "0.2.6",
     "sourceRepository": "https://github.com/andiwirz/com.vwgroup.vehiclevata",
     "publishedAt": "2026-06-19T18:12:51.015Z",
-    "updatedAt": "2026-12-12T18:31:23.527Z",
+    "updatedAt": "2026-12-13T17:59:44.033Z",
     "communityTopicId": 156345
   },
   {
@@ -17626,10 +17626,10 @@
     "name": "Adaptive Thermostat",
     "developerName": "vincent fresnel",
     "developerId": "6a86d386c6a80eeabce73263",
-    "version": "1.5.4",
+    "version": "1.5.5",
     "sourceRepository": "https://github.com/byackee/homey-vtherm",
     "publishedAt": "2026-08-22T11:24:49.247Z",
-    "updatedAt": "2026-11-29T12:10:29.677Z",
+    "updatedAt": "2026-12-13T17:59:44.033Z",
     "communityTopicId": 158634
   },
   {
@@ -18828,8 +18828,8 @@
     "version": "1.0.7",
     "sourceRepository": "",
     "publishedAt": "2026-10-01T10:16:16.471Z",
-    "updatedAt": "2026-11-02T22:14:56.895Z",
-    "communityTopicId": null
+    "updatedAt": "2026-12-13T17:59:44.034Z",
+    "communityTopicId": 163441
   },
   {
     "appId": "com.rapinology.starlink",
