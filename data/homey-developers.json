@@ -756,6 +756,12 @@
     "forumUsername": null
   },
   {
+    "developerId": "67365a93065f03b3ce3809f5",
+    "developerName": "Christian Lemer",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "5dcabb621c90c866f9365927",
     "developerName": "Christian Versloot",
     "forumUserID": null,
@@ -1094,6 +1100,12 @@
   {
     "developerId": "69d5b2b1fb6dd7068a7678a1",
     "developerName": "DnetLabs BV",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
+    "developerId": "6b003a6c919131cb656a7ba5",
+    "developerName": "DobleSurLabs LLC",
     "forumUserID": null,
     "forumUsername": null
   },
@@ -3504,6 +3516,12 @@
     "forumUsername": "drenso"
   },
   {
+    "developerId": "6b1fc645f64932e37e9fb58c",
+    "developerName": "Miele & Cie. KG",
+    "forumUserID": 17660,
+    "forumUsername": "drenso"
+  },
+  {
     "developerId": "6a553ddbce38f245588e738b",
     "developerName": "Miguel Castro",
     "forumUserID": null,
@@ -4318,6 +4336,12 @@
     "developerName": "René Hanebuth",
     "forumUserID": null,
     "forumUsername": null
+  },
+  {
+    "developerId": "6b0c10687a55d7d559967b7d",
+    "developerName": "Rene M.",
+    "forumUserID": 753,
+    "forumUsername": "Rrrr"
   },
   {
     "developerId": "6aa2d6504b2b66c115905e09",
@@ -5194,6 +5218,12 @@
     "developerName": "Tapio Heiskanen",
     "forumUserID": 9292,
     "forumUsername": "OH2TH"
+  },
+  {
+    "developerId": "6ae8f9045776bdf41f8ad36e",
+    "developerName": "Ted Dÿring",
+    "forumUserID": 2237,
+    "forumUsername": "Teddy"
   },
   {
     "developerId": "5dcab96c1c90c866f936411c",

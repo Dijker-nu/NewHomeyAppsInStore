@@ -1,89 +1,5 @@
 [
   {
-    "appId": "com.simon.dashboardalarmkeypad",
-    "name": "Dashboard Alarm Keypad",
-    "developerName": "Simon Salvin",
-    "developerId": "6acd2e5bbdc8421d78c61bff",
-    "version": "1.1.2",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-12T19:25:21.109Z",
-    "updatedAt": "2026-11-12T19:25:21.109Z",
-    "communityTopicId": 161154,
-    "discoveredAt": "2026-11-12T19:25:21.109Z"
-  },
-  {
-    "appId": "com.zenisun",
-    "name": "Zenisun",
-    "developerName": "Roy PEDRINIS",
-    "developerId": "6adbcbe447d7399db6cc41b2",
-    "version": "1.0.0",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-12T19:25:21.109Z",
-    "updatedAt": "2026-11-12T19:25:21.109Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-12T19:25:21.109Z"
-  },
-  {
-    "appId": "nl.jacobsen.maintenancemonitor",
-    "name": "Maintenance Monitor",
-    "developerName": "Sander Jacobsen",
-    "developerId": "69c437cb699c29709c9fda9e",
-    "version": "1.1.2",
-    "sourceRepository": "https://github.com/sanderjacobsen/nl.jacobsen.maintenancemonitor",
-    "publishedAt": "2026-11-12T19:25:21.874Z",
-    "updatedAt": "2026-11-12T19:25:21.874Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-12T19:25:21.109Z"
-  },
-  {
-    "appId": "com.aroma-link",
-    "name": "Aroma-Link Diffuser",
-    "developerName": "Robert Cristofoli",
-    "developerId": "69c1b52d699c29709c9f1a8c",
-    "version": "1.0.7",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-13T11:12:02.013Z",
-    "updatedAt": "2026-11-13T11:12:02.013Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-13T11:12:02.013Z"
-  },
-  {
-    "appId": "com.simplepc.christmascountdown",
-    "name": "Christmas Countdown",
-    "developerName": "Simon Salvin",
-    "developerId": "6acd2e5bbdc8421d78c61bff",
-    "version": "1.0.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-13T18:52:34.721Z",
-    "updatedAt": "2026-11-13T18:52:34.721Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-13T18:52:34.720Z"
-  },
-  {
-    "appId": "com.bskhvac",
-    "name": "BSK Zephyr",
-    "developerName": "Branislav Jenči",
-    "developerId": "6af2e5470f89e422d5f229b6",
-    "version": "1.0.0",
-    "sourceRepository": "https://github.com/BranislavJenci1/com.bskhvac",
-    "publishedAt": "2026-11-13T18:52:35.393Z",
-    "updatedAt": "2026-11-13T18:52:35.393Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-13T18:52:34.720Z"
-  },
-  {
-    "appId": "nl.unscripted.lamarzocco",
-    "name": "La Marzocco",
-    "developerName": "Unscripted",
-    "developerId": "6af20bfbf2a6dec528cc5925",
-    "version": "0.5.28",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-13T18:52:35.763Z",
-    "updatedAt": "2026-11-13T18:52:35.763Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-13T18:52:34.720Z"
-  },
-  {
     "appId": "com.simplepc.rointe",
     "name": "Rointe",
     "developerName": "Simon Salvin",
@@ -634,5 +550,65 @@
     "updatedAt": "2026-12-11T19:48:35.596Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-11T19:48:35.595Z"
+  },
+  {
+    "appId": "mobile.growplan",
+    "name": "GrowPlan",
+    "developerName": "DobleSurLabs LLC",
+    "developerId": "6b003a6c919131cb656a7ba5",
+    "version": "1.0.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-14T19:36:15.938Z",
+    "updatedAt": "2026-12-14T19:36:15.938Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-14T19:36:15.938Z"
+  },
+  {
+    "appId": "be.lemer.timeular",
+    "name": "Timeular",
+    "developerName": "Christian Lemer",
+    "developerId": "67365a93065f03b3ce3809f5",
+    "version": "1.0.1",
+    "sourceRepository": "https://github.com/ChristianLemer/be.lemer.timeular",
+    "publishedAt": "2026-12-14T19:36:16.472Z",
+    "updatedAt": "2026-12-14T19:36:16.472Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-14T19:36:15.938Z"
+  },
+  {
+    "appId": "io.github.marlark.tibbergridrewards",
+    "name": "Tibber Grid Rewards",
+    "developerName": "Ted Dÿring",
+    "developerId": "6ae8f9045776bdf41f8ad36e",
+    "version": "0.4.0",
+    "sourceRepository": "https://github.com/Marlark/tibbergridrewards",
+    "publishedAt": "2026-12-14T19:36:16.741Z",
+    "updatedAt": "2026-12-14T19:36:16.741Z",
+    "communityTopicId": 162451,
+    "discoveredAt": "2026-12-14T19:36:15.938Z"
+  },
+  {
+    "appId": "com.toyota",
+    "name": "Toyota",
+    "developerName": "Rene M.",
+    "developerId": "6b0c10687a55d7d559967b7d",
+    "version": "1.0.1",
+    "sourceRepository": "https://github.com/Rrrr4321/com.toyota",
+    "publishedAt": "2026-12-14T19:36:16.741Z",
+    "updatedAt": "2026-12-14T19:36:16.741Z",
+    "communityTopicId": 162841,
+    "discoveredAt": "2026-12-14T19:36:15.938Z"
+  },
+  {
+    "appId": "com.android.adb",
+    "name": "Android Control",
+    "developerName": "Martijn Poppen",
+    "developerId": "5ff80f9160b08808d0bf4a68",
+    "version": "1.1.7",
+    "sourceRepository": "https://github.com/martijnpoppen/com.android.adb",
+    "publishedAt": "2026-12-14T19:36:16.741Z",
+    "updatedAt": "2026-12-14T19:36:16.741Z",
+    "communityTopicId": 162642,
+    "discoveredAt": "2026-12-14T19:36:15.938Z"
   }
 ]

@@ -2182,10 +2182,10 @@
     "name": "Heatit Controls",
     "developerName": "Heatit Controls AS",
     "developerId": "6a917dfda524daf89cb5fe38",
-    "version": "4.5.6",
+    "version": "4.5.7",
     "sourceRepository": "https://github.com/Heatit-Controls/no.ThermoFloor",
     "publishedAt": "2019-11-12T14:02:16.991Z",
-    "updatedAt": "2026-10-29T10:09:55.956Z",
+    "updatedAt": "2026-12-14T19:36:42.626Z",
     "communityTopicId": 49914
   },
   {
@@ -4085,10 +4085,10 @@
     "name": "Ring",
     "developerName": "Danee de Kruyff",
     "developerId": "5dcaba6f1c90c866f9364c85",
-    "version": "2.14.32",
+    "version": "2.14.33",
     "sourceRepository": "https://github.com/daneedk/com.amazon.ring",
     "publishedAt": "2020-03-04T20:24:16.525Z",
-    "updatedAt": "2026-11-22T11:39:10.565Z",
+    "updatedAt": "2026-12-14T19:36:42.627Z",
     "communityTopicId": 76364
   },
   {
@@ -4558,10 +4558,10 @@
     "name": "LK Systems",
     "developerName": "Christian Ek",
     "developerId": "5f50c646eae76b0597eaa0a5",
-    "version": "2.1.1",
+    "version": "2.1.2",
     "sourceRepository": "https://github.com/christian-ek/se.lksystems.mylk",
     "publishedAt": "2020-09-03T10:47:41.217Z",
-    "updatedAt": "2026-12-09T16:58:49.079Z",
+    "updatedAt": "2026-12-14T19:36:42.627Z",
     "communityTopicId": null
   },
   {
@@ -4688,12 +4688,12 @@
   {
     "appId": "tech.sonoff",
     "name": "SONOFF Zigbee",
-    "developerName": "Johan Bendz",
-    "developerId": "5dcabbf91c90c866f936612d",
+    "developerName": "CoolKit Technology Co., Ltd",
+    "developerId": "6ac7ae2538f886a1b448cbd7",
     "version": "0.0.43",
     "sourceRepository": "https://github.com/JohanBendz/tech.sonoff",
     "publishedAt": "2020-10-23T21:28:12.504Z",
-    "updatedAt": "2026-12-10T18:32:13.539Z",
+    "updatedAt": "2026-12-14T19:36:42.627Z",
     "communityTopicId": 36418
   },
   {
@@ -6658,11 +6658,11 @@
     "appId": "com.miele",
     "name": "Miele",
     "developerName": "Miele & Cie. KG",
-    "developerId": "63a18edc2c8e04f69d6b7fd5",
+    "developerId": "6b1fc645f64932e37e9fb58c",
     "version": "1.9.0",
     "sourceRepository": "",
     "publishedAt": "2022-10-03T13:25:03.814Z",
-    "updatedAt": "2026-05-05T12:07:40.181Z",
+    "updatedAt": "2026-12-14T19:36:42.627Z",
     "communityTopicId": 74689
   },
   {
@@ -6890,10 +6890,10 @@
     "name": "Easy Logger",
     "developerName": "Bjørn-Willy Arntzen",
     "developerId": "639cef402c8e04f69d08de8e",
-    "version": "1.9.6",
+    "version": "1.9.9",
     "sourceRepository": "",
     "publishedAt": "2022-12-16T22:20:48.406Z",
-    "updatedAt": "2023-08-23T20:17:06.224Z",
+    "updatedAt": "2026-12-14T19:36:42.627Z",
     "communityTopicId": 76021
   },
   {
@@ -7561,10 +7561,10 @@
     "name": "WhatsApp",
     "developerName": "Martijn Poppen",
     "developerId": "5ff80f9160b08808d0bf4a68",
-    "version": "3.0.34",
+    "version": "3.0.35",
     "sourceRepository": "https://github.com/martijnpoppen/com.whatsapp",
     "publishedAt": "2023-06-26T07:44:55.880Z",
-    "updatedAt": "2026-12-07T13:48:25.437Z",
+    "updatedAt": "2026-12-14T19:36:42.627Z",
     "communityTopicId": 90749
   },
   {
@@ -11499,10 +11499,10 @@
     "name": "Renovasjon",
     "developerName": "Kjetil Volden",
     "developerId": "68b3e9902fee65054eaf86a5",
-    "version": "1.4.1",
+    "version": "1.4.2",
     "sourceRepository": "https://github.com/kvolden/no.renovasjon",
     "publishedAt": "2025-08-31T06:20:00.735Z",
-    "updatedAt": "2026-12-08T14:39:09.480Z",
+    "updatedAt": "2026-12-14T19:36:42.628Z",
     "communityTopicId": 142446
   },
   {
@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.57.11",
+    "version": "3.57.12",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-13T17:59:44.033Z",
+    "updatedAt": "2026-12-14T19:36:42.628Z",
     "communityTopicId": 147496
   },
   {
@@ -14392,10 +14392,10 @@
     "name": "Linked Switches",
     "developerName": "Gabriel Pedrosa Machado",
     "developerId": "69782a0e6b884a38a96c58e6",
-    "version": "1.1.7",
+    "version": "1.1.8",
     "sourceRepository": "https://github.com/gpmachado/gpm.linked.switches",
     "publishedAt": "2026-03-22T03:23:56.149Z",
-    "updatedAt": "2026-11-24T13:55:55.248Z",
+    "updatedAt": "2026-12-14T19:36:42.628Z",
     "communityTopicId": 158431
   },
   {
@@ -14920,10 +14920,10 @@
     "name": "energieleser.",
     "developerName": "nineti GmbH",
     "developerId": "69b428d3816882ede9241405",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "sourceRepository": "",
     "publishedAt": "2026-04-14T15:07:11.920Z",
-    "updatedAt": "2026-06-22T12:26:38.806Z",
+    "updatedAt": "2026-12-14T19:36:42.628Z",
     "communityTopicId": null
   },
   {
@@ -15943,10 +15943,10 @@
     "name": "MCP AI Bridge",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "6.3.45",
+    "version": "6.3.46",
     "sourceRepository": "",
     "publishedAt": "2026-05-26T17:17:27.891Z",
-    "updatedAt": "2026-12-13T17:59:44.033Z",
+    "updatedAt": "2026-12-14T19:36:42.628Z",
     "communityTopicId": null
   },
   {
@@ -18748,10 +18748,10 @@
     "name": "Hikvision NVR & DVR",
     "developerName": "Wisse Koelman",
     "developerId": "6a9e8ad4336db3df05ad62f1",
-    "version": "6.0.1",
+    "version": "6.0.3",
     "sourceRepository": "",
     "publishedAt": "2026-09-30T17:07:58.613Z",
-    "updatedAt": "2026-12-04T04:31:22.808Z",
+    "updatedAt": "2026-12-14T19:36:42.628Z",
     "communityTopicId": null
   },
   {
@@ -18792,10 +18792,10 @@
     "name": "Sonnounce",
     "developerName": "Tobias Vinzents",
     "developerId": "6aa1b37b4b2b66c1158fc9a4",
-    "version": "2.3.1",
+    "version": "2.3.2",
     "sourceRepository": "",
     "publishedAt": "2026-09-30T23:17:34.955Z",
-    "updatedAt": "2026-11-29T12:10:29.677Z",
+    "updatedAt": "2026-12-14T19:36:42.628Z",
     "communityTopicId": 159398
   },
   {
@@ -19188,10 +19188,10 @@
     "name": "Fox ESS",
     "developerName": "RM de Gruijter",
     "developerId": "67f4effe00dfe95f8d67b335",
-    "version": "2.0.1",
+    "version": "2.1.0",
     "sourceRepository": "https://github.com/gruijter/com.foxess",
     "publishedAt": "2026-10-13T10:45:39.282Z",
-    "updatedAt": "2026-12-09T16:58:49.082Z",
+    "updatedAt": "2026-12-14T19:36:42.628Z",
     "communityTopicId": 159666
   },
   {
@@ -19452,10 +19452,10 @@
     "name": "Cortex AI",
     "developerName": "Jo Goossens",
     "developerId": "69e73665fb6dd7068a7cbff1",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "sourceRepository": "",
     "publishedAt": "2026-10-19T17:52:49.188Z",
-    "updatedAt": "2026-10-23T08:40:17.688Z",
+    "updatedAt": "2026-12-14T19:36:42.629Z",
     "communityTopicId": 161087
   },
   {
@@ -20689,5 +20689,60 @@
     "publishedAt": "2026-12-11T19:48:35.596Z",
     "updatedAt": "2026-12-11T19:48:35.596Z",
     "communityTopicId": null
+  },
+  {
+    "appId": "mobile.growplan",
+    "name": "GrowPlan",
+    "developerName": "DobleSurLabs LLC",
+    "developerId": "6b003a6c919131cb656a7ba5",
+    "version": "1.0.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-14T19:36:15.938Z",
+    "updatedAt": "2026-12-14T19:36:15.938Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "be.lemer.timeular",
+    "name": "Timeular",
+    "developerName": "Christian Lemer",
+    "developerId": "67365a93065f03b3ce3809f5",
+    "version": "1.0.1",
+    "sourceRepository": "https://github.com/ChristianLemer/be.lemer.timeular",
+    "publishedAt": "2026-12-14T19:36:16.472Z",
+    "updatedAt": "2026-12-14T19:36:16.472Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "io.github.marlark.tibbergridrewards",
+    "name": "Tibber Grid Rewards",
+    "developerName": "Ted Dÿring",
+    "developerId": "6ae8f9045776bdf41f8ad36e",
+    "version": "0.4.0",
+    "sourceRepository": "https://github.com/Marlark/tibbergridrewards",
+    "publishedAt": "2026-12-14T19:36:16.741Z",
+    "updatedAt": "2026-12-14T19:36:16.741Z",
+    "communityTopicId": 162451
+  },
+  {
+    "appId": "com.toyota",
+    "name": "Toyota",
+    "developerName": "Rene M.",
+    "developerId": "6b0c10687a55d7d559967b7d",
+    "version": "1.0.1",
+    "sourceRepository": "https://github.com/Rrrr4321/com.toyota",
+    "publishedAt": "2026-12-14T19:36:16.741Z",
+    "updatedAt": "2026-12-14T19:36:16.741Z",
+    "communityTopicId": 162841
+  },
+  {
+    "appId": "com.android.adb",
+    "name": "Android Control",
+    "developerName": "Martijn Poppen",
+    "developerId": "5ff80f9160b08808d0bf4a68",
+    "version": "1.1.7",
+    "sourceRepository": "https://github.com/martijnpoppen/com.android.adb",
+    "publishedAt": "2026-12-14T19:36:16.741Z",
+    "updatedAt": "2026-12-14T19:36:16.741Z",
+    "communityTopicId": 162642
   }
 ]
