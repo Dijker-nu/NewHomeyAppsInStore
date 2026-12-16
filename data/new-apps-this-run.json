@@ -1,1 +1,3028 @@
-[]
+[
+  {
+    "id": "com.andresensoft.dailyrhythm",
+    "rating": null,
+    "liveBuild": {
+      "id": 2,
+      "name": {
+        "en": "Daily Rhythm",
+        "de": "Tagesrhythmus",
+        "nl": "Dagritme",
+        "fr": "Rythme quotidien",
+        "it": "Ritmo quotidiano",
+        "es": "Ritmo diario",
+        "sv": "Dygnsrytm",
+        "no": "Døgnrytme",
+        "da": "Døgnrytme"
+      },
+      "version": "2.0.1",
+      "readme": {
+        "en": "Many things happen at about the same time every day: you come home, get up, go to bed. Daily Rhythm learns when such events usually happen on each day of the week and tells your Flows in time. The heating can warm up before you arrive, the hot water can be ready before you get up, and if an event does not happen, your Flows learn that too.\n\nYou decide which events the app learns and report them with a simple Flow action, for example from a door lock, a motion sensor or a light switch. Short interruptions, holidays and public holidays are taken into account, the app says how sure it is, and everything it learns stays on your Homey.\n",
+        "da": "Meget sker omtrent på samme tid hver dag: du kommer hjem, står op, går i seng. Døgnrytme lærer, hvornår sådanne hændelser plejer at ske på hver ugedag, og giver dine Flows besked i tide. Varmen kan gå i gang, før du kommer, det varme vand kan være klar, før du står op, og hvis en hændelse udebliver, får dine Flows også det at vide.\n\nDu bestemmer, hvilke hændelser appen lærer, og melder dem med en enkel Flow-handling, for eksempel fra en dørlås, en bevægelsessensor eller en kontakt. Korte afbrydelser, ferier og helligdage tages med i beregningen, appen viser, hvor sikker den er, og alt, hvad den lærer, bliver på din Homey.\n",
+        "de": "Vieles passiert jeden Tag ungefähr zur selben Zeit: Du kommst heim, stehst auf, gehst ins Bett. Tagesrhythmus lernt, wann solche Ereignisse an jedem Wochentag üblicherweise passieren, und sagt es deinen Flows rechtzeitig vorher. So kann die Heizung vorheizen, bevor du ankommst, das Warmwasser bereit sein, bevor du aufstehst, und bleibt ein Ereignis aus, erfahren deine Flows auch das.\n\nWelche Ereignisse die App lernt, legst du selbst fest und meldest sie mit einer einfachen Flow-Aktion, etwa von einem Türschloss, einem Bewegungsmelder oder einem Lichtschalter. Kurze Unterbrechungen, Urlaub und Feiertage berücksichtigt sie, sie sagt, wie sicher sie ist, und alles Gelernte bleibt auf deinem Homey.\n",
+        "es": "Muchas cosas pasan cada día más o menos a la misma hora: llegas a casa, te levantas, te acuestas. Ritmo diario aprende cuándo suelen ocurrir estos eventos cada día de la semana y avisa a tiempo a tus Flows. La calefacción puede calentar antes de que llegues, el agua caliente puede estar lista antes de que te levantes y, si un evento no ocurre, tus Flows también lo saben.\n\nTú decides qué eventos aprende la app y los avisas con una simple acción de Flow, por ejemplo desde una cerradura, un sensor de movimiento o un interruptor. Se tienen en cuenta las interrupciones cortas, las vacaciones y los festivos, la app indica lo segura que está, y todo lo que aprende se queda en tu Homey.\n",
+        "fr": "Beaucoup de choses se passent chaque jour à peu près à la même heure : vous rentrez, vous vous levez, vous allez vous coucher. Rythme quotidien apprend quand ces événements ont habituellement lieu chaque jour de la semaine et prévient vos Flows à temps. Le chauffage peut monter en température avant votre arrivée, l'eau chaude peut être prête avant votre lever, et si un événement ne se produit pas, vos Flows le savent aussi.\n\nVous choisissez les événements que l'app apprend et vous les signalez avec une simple action Flow, par exemple depuis une serrure de porte, un détecteur de mouvement ou un interrupteur. Les courtes interruptions, les vacances et les jours fériés sont pris en compte, l'app indique son degré de certitude, et tout ce qu'elle apprend reste sur votre Homey.\n",
+        "it": "Molte cose succedono ogni giorno più o meno alla stessa ora: torni a casa, ti alzi, vai a letto. Ritmo quotidiano impara quando questi eventi avvengono di solito in ogni giorno della settimana e avvisa per tempo i tuoi Flow. Il riscaldamento può scaldare prima che tu arrivi, l'acqua calda può essere pronta prima che ti alzi, e se un evento non avviene, anche i tuoi Flow lo sanno.\n\nScegli tu quali eventi l'app impara e li segnali con una semplice azione Flow, per esempio da una serratura, un sensore di movimento o un interruttore. Brevi interruzioni, vacanze e giorni festivi vengono considerati, l'app indica quanto è sicura, e tutto ciò che impara resta sul tuo Homey.\n",
+        "nl": "Veel dingen gebeuren elke dag rond dezelfde tijd: je komt thuis, staat op, gaat naar bed. Dagritme leert wanneer zulke gebeurtenissen op elke dag van de week meestal plaatsvinden en laat je Flows het op tijd weten. Zo kan de verwarming voorverwarmen voordat je aankomt, staat het warme water klaar voordat je opstaat, en blijft een gebeurtenis uit, dan weten je Flows dat ook.\n\nWelke gebeurtenissen de app leert, bepaal je zelf en meld je met een eenvoudige Flow-actie, bijvoorbeeld vanuit een deurslot, een bewegingsmelder of een lichtschakelaar. Korte onderbrekingen, vakanties en feestdagen worden meegenomen, de app zegt hoe zeker hij is en alles wat hij leert blijft op je Homey.\n",
+        "no": "Mye skjer omtrent til samme tid hver dag: du kommer hjem, står opp, legger deg. Døgnrytme lærer når slike hendelser vanligvis skjer på hver ukedag og varsler Flows i tide. Varmen kan komme i gang før du kommer, varmtvannet kan være klart før du står opp, og hvis en hendelse uteblir, får Flows vite det også.\n\nDu bestemmer hvilke hendelser appen lærer, og melder dem med en enkel Flow-handling, for eksempel fra en dørlås, en bevegelsessensor eller en bryter. Korte avbrudd, ferier og helligdager tas med i beregningen, appen viser hvor sikker den er, og alt den lærer blir på din Homey.\n",
+        "sv": "Mycket händer ungefär vid samma tid varje dag: du kommer hem, går upp, lägger dig. Dygnsrytm lär sig när sådana händelser brukar inträffa varje veckodag och meddelar dina Flows i tid. Värmen kan komma igång innan du kommer hem, varmvattnet kan vara klart innan du går upp, och om en händelse uteblir får dina Flows veta det också.\n\nDu bestämmer vilka händelser appen lär sig och rapporterar dem med en enkel Flow-åtgärd, till exempel från ett dörrlås, en rörelsesensor eller en strömbrytare. Korta avbrott, semester och helgdagar tas med i beräkningen, appen visar hur säker den är, och allt den lär sig stannar på din Homey.\n"
+      },
+      "description": {
+        "en": "Learns your routines and tells your Flows in advance",
+        "de": "Lernt deine Routinen und sagt sie deinen Flows vorher",
+        "nl": "Leert je routines en meldt ze vooraf aan je Flows",
+        "fr": "Apprend vos routines et prévient vos Flows à l'avance",
+        "it": "Impara le tue routine e avvisa i tuoi Flow in anticipo",
+        "es": "Aprende tus rutinas y avisa a tus Flows con antelación",
+        "sv": "Lär sig dina rutiner och meddelar dina Flows i förväg",
+        "no": "Lærer rutinene dine og varsler Flows på forhånd",
+        "da": "Lærer dine rutiner og giver dine Flows besked i forvejen"
+      },
+      "category": "tools",
+      "brandColor": "#D9682B",
+      "icon": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/assets/images/large.png",
+      "drivers": null,
+      "flow": {
+        "triggers": [
+          {
+            "id": "event_detected",
+            "title": {
+              "en": "… detected",
+              "de": "… erkannt",
+              "nl": "… herkend",
+              "fr": "… détecté",
+              "it": "… rilevato",
+              "es": "… detectado",
+              "sv": "… upptäckt",
+              "no": "… oppdaget",
+              "da": "… registreret"
+            },
+            "titleFormatted": {
+              "en": "[[event]] detected",
+              "de": "[[event]] erkannt",
+              "nl": "[[event]] herkend",
+              "fr": "[[event]] détecté",
+              "it": "[[event]] rilevato",
+              "es": "[[event]] detectado",
+              "sv": "[[event]] upptäckt",
+              "no": "[[event]] oppdaget",
+              "da": "[[event]] registreret"
+            },
+            "hint": {
+              "en": "Fires when the app counts the event: for on/off events when \"on\" is confirmed after the minimum off time, for moments at the first report in the time window (setting \"first\") or at every report in it (setting \"last\").",
+              "de": "Löst aus, wenn die App das Ereignis zählt: bei Ereignissen mit Zustand, sobald „an“ nach der Mindestpause bestätigt ist, bei Zeitpunkten bei der ersten Meldung im Zeitfenster (Einstellung „erste“) bzw. bei jeder Meldung darin (Einstellung „letzte“).",
+              "nl": "Gaat af als de app de gebeurtenis telt: bij gebeurtenissen met een toestand zodra \"aan\" na de minimale pauze is bevestigd, bij momenten bij de eerste melding in het tijdvenster (instelling \"eerste\") of bij elke melding erin (instelling \"laatste\").",
+              "fr": "Se déclenche quand l'app compte l'événement : pour les événements marche/arrêt, quand « marche » est confirmé après la durée d'arrêt minimale ; pour les moments, au premier signalement dans la plage horaire (réglage « premier ») ou à chaque signalement dans celle-ci (réglage « dernier »).",
+              "it": "Scatta quando l'app conta l'evento: per gli eventi acceso/spento quando «acceso» è confermato dopo il tempo minimo di spegnimento, per i momenti alla prima segnalazione nella fascia oraria (impostazione «prima») o a ogni segnalazione al suo interno (impostazione «ultima»).",
+              "es": "Se activa cuando la app cuenta el evento: para eventos encendido/apagado cuando «encendido» se confirma tras el tiempo mínimo apagado, para momentos con el primer aviso de la franja horaria (ajuste «primero») o con cada aviso dentro de ella (ajuste «último»).",
+              "sv": "Utlöses när appen räknar händelsen: för på/av-händelser när ”på” bekräftas efter minsta av-tiden, för tidpunkter vid första rapporten i tidsfönstret (inställning ”första”) eller vid varje rapport i det (inställning ”sista”).",
+              "no": "Utløses når appen teller hendelsen: for på/av-hendelser når «på» er bekreftet etter minste av-tid, for tidspunkter ved første melding i tidsvinduet (innstilling «første») eller ved hver melding i det (innstilling «siste»).",
+              "da": "Udløses, når appen tæller hændelsen: for til/fra-hændelser, når »til« er bekræftet efter mindste fra-tid, for tidspunkter ved første melding i tidsvinduet (indstilling »første«) eller ved hver melding i det (indstilling »sidste«)."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "time",
+                "type": "string",
+                "title": {
+                  "en": "Time",
+                  "de": "Uhrzeit",
+                  "nl": "Tijd",
+                  "fr": "Heure",
+                  "it": "Ora",
+                  "es": "Hora",
+                  "sv": "Tid",
+                  "no": "Tid",
+                  "da": "Tid"
+                },
+                "example": "17:08"
+              },
+              {
+                "name": "deviation",
+                "type": "number",
+                "title": {
+                  "en": "Deviation from forecast in minutes",
+                  "de": "Abweichung von der Vorhersage in Minuten",
+                  "nl": "Afwijking van de voorspelling in minuten",
+                  "fr": "Écart par rapport à la prévision en minutes",
+                  "it": "Scostamento dalla previsione in minuti",
+                  "es": "Desviación de la previsión en minutos",
+                  "sv": "Avvikelse från prognosen i minuter",
+                  "no": "Avvik fra prognosen i minutter",
+                  "da": "Afvigelse fra prognosen i minutter"
+                },
+                "example": -2
+              }
+            ]
+          },
+          {
+            "id": "event_offset",
+            "title": {
+              "en": "… minutes before or after the expected time",
+              "de": "… Minuten vor oder nach der erwarteten Uhrzeit",
+              "nl": "… minuten voor of na de verwachte tijd",
+              "fr": "… minutes avant ou après l'heure prévue",
+              "it": "… minuti prima o dopo l'ora prevista",
+              "es": "… minutos antes o después de la hora prevista",
+              "sv": "… minuter före eller efter förväntad tid",
+              "no": "… minutter før eller etter forventet tid",
+              "da": "… minutter før eller efter forventet tid"
+            },
+            "titleFormatted": {
+              "en": "[[event]]: [[minutes]] minutes [[direction]] the expected time, [[mode]]",
+              "de": "[[event]]: [[minutes]] Minuten [[direction]] der erwarteten Uhrzeit, [[mode]]",
+              "nl": "[[event]]: [[minutes]] minuten [[direction]] de verwachte tijd, [[mode]]",
+              "fr": "[[event]] : [[minutes]] minutes [[direction]] l'heure prévue, [[mode]]",
+              "it": "[[event]]: [[minutes]] minuti [[direction]], [[mode]]",
+              "es": "[[event]]: [[minutes]] minutos [[direction]], [[mode]]",
+              "sv": "[[event]]: [[minutes]] minuter [[direction]], [[mode]]",
+              "no": "[[event]]: [[minutes]] minutter [[direction]], [[mode]]",
+              "da": "[[event]]: [[minutes]] minutter [[direction]], [[mode]]"
+            },
+            "hint": {
+              "en": "Fires once per occurrence at this distance from the expected time of the next occurrence, also across midnight and 4:00. \"Only if not happened yet\": like a lead time, or with \"after\" as \"did not happen\". For on/off events only while the state is off. Below the minimum confidence of the event it does not fire. Missed moments are caught up: \"before\" until the end of the tolerance, \"after\" at most 60 minutes late.",
+              "de": "Löst einmal je Vorkommen in diesem Abstand zur erwarteten Uhrzeit des nächsten Vorkommens aus, auch über Mitternacht und 4:00 hinweg. „Nur wenn noch nicht passiert“: als Vorlauf, mit „nach“ als „ausgeblieben“. Bei Ereignissen mit Zustand nur, solange der Zustand „aus“ ist. Unter der Mindestsicherheit des Ereignisses löst sie nicht aus. Verpasste Zeitpunkte werden nachgeholt: „vor“ bis zum Ende der Toleranz, „nach“ höchstens 60 Minuten zu spät.",
+              "nl": "Gaat één keer per gebeurtenis af op deze afstand van de verwachte tijd van de volgende gebeurtenis, ook over middernacht en 4:00 heen. \"Alleen als nog niet gebeurd\": als aanloop, of met \"na\" als \"uitgebleven\". Bij gebeurtenissen met een toestand alleen zolang die \"uit\" is. Onder de minimale zekerheid van de gebeurtenis gaat hij niet af. Gemiste momenten worden ingehaald: \"voor\" tot het einde van de marge, \"na\" hoogstens 60 minuten te laat.",
+              "fr": "Se déclenche une fois par occurrence à cet écart de l'heure prévue de la prochaine occurrence, y compris au-delà de minuit et de 4:00. « Seulement si pas encore produit » : comme un délai d'anticipation, ou avec « après » comme « ne s'est pas produit ». Pour les événements marche/arrêt, seulement tant que l'état est à l'arrêt. En dessous de la fiabilité minimale de l'événement, il ne se déclenche pas. Les moments manqués sont rattrapés : « avant » jusqu'à la fin de la tolérance, « après » avec au plus 60 minutes de retard.",
+              "it": "Scatta una volta per occorrenza a questa distanza dall'ora prevista della prossima occorrenza, anche oltre la mezzanotte e le 4:00. «Solo se non ancora avvenuto»: come un anticipo, oppure con «dopo» come «non è avvenuto». Per gli eventi acceso/spento solo mentre lo stato è spento. Sotto l'affidabilità minima dell'evento non scatta. I momenti persi vengono recuperati: «prima» fino alla fine della tolleranza, «dopo» con al massimo 60 minuti di ritardo.",
+              "es": "Se activa una vez por ocurrencia a esta distancia de la hora prevista de la próxima ocurrencia, también pasada la medianoche y las 4:00. «Solo si aún no ha ocurrido»: como una antelación, o con «después de» como «no ha ocurrido». Para eventos encendido/apagado solo mientras el estado está apagado. Por debajo de la fiabilidad mínima del evento no se activa. Los momentos perdidos se recuperan: «antes de» hasta el fin de la tolerancia, «después de» con un retraso máximo de 60 minutos.",
+              "sv": "Utlöses en gång per tillfälle på detta avstånd från nästa tillfälles förväntade tid, även över midnatt och 4:00. ”Bara om det inte har inträffat än”: som en framförhållning, eller med ”efter” som ”inträffade inte”. För på/av-händelser bara medan läget är av. Under händelsens minsta säkerhet utlöses den inte. Missade tidpunkter tas igen: ”före” till toleransens slut, ”efter” högst 60 minuter sent.",
+              "no": "Utløses én gang per forekomst med denne avstanden fra forventet tid for neste forekomst, også over midnatt og 4:00. «Bare hvis det ikke har skjedd ennå»: som et forvarsel, eller med «etter» som «skjedde ikke». For på/av-hendelser bare mens tilstanden er av. Under hendelsens minste sikkerhet utløses den ikke. Tapte tidspunkter tas igjen: «før» til slutten av toleransen, «etter» høyst 60 minutter for sent.",
+              "da": "Udløses én gang pr. forekomst med denne afstand fra forventet tid for næste forekomst, også over midnat og 4:00. »Kun hvis det ikke er sket endnu«: som et forvarsel, eller med »efter« som »skete ikke«. For til/fra-hændelser kun mens tilstanden er fra. Under hændelsens mindste sikkerhed udløses den ikke. Missede tidspunkter indhentes: »før« indtil toleransens slut, »efter« højst 60 minutter for sent."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              },
+              {
+                "type": "number",
+                "name": "minutes",
+                "min": 0,
+                "max": 1440,
+                "step": 1,
+                "placeholder": {
+                  "en": "120",
+                  "de": "120",
+                  "nl": "120",
+                  "fr": "120",
+                  "it": "120",
+                  "es": "120",
+                  "sv": "120",
+                  "no": "120",
+                  "da": "120"
+                },
+                "title": {
+                  "en": "Minutes",
+                  "de": "Minuten",
+                  "nl": "Minuten",
+                  "fr": "Minutes",
+                  "it": "Minuti",
+                  "es": "Minutos",
+                  "sv": "Minuter",
+                  "no": "Minutter",
+                  "da": "Minutter"
+                }
+              },
+              {
+                "type": "dropdown",
+                "name": "direction",
+                "title": {
+                  "en": "Before or after",
+                  "de": "Vor oder nach",
+                  "nl": "Voor of na",
+                  "fr": "Avant ou après",
+                  "it": "Prima o dopo",
+                  "es": "Antes o después",
+                  "sv": "Före eller efter",
+                  "no": "Før eller etter",
+                  "da": "Før eller efter"
+                },
+                "values": [
+                  {
+                    "id": "before",
+                    "label": {
+                      "en": "before",
+                      "de": "vor",
+                      "nl": "voor",
+                      "fr": "avant",
+                      "it": "prima dell'ora prevista",
+                      "es": "antes de la hora prevista",
+                      "sv": "före förväntad tid",
+                      "no": "før forventet tid",
+                      "da": "før forventet tid"
+                    }
+                  },
+                  {
+                    "id": "after",
+                    "label": {
+                      "en": "after",
+                      "de": "nach",
+                      "nl": "na",
+                      "fr": "après",
+                      "it": "dopo l'ora prevista",
+                      "es": "después de la hora prevista",
+                      "sv": "efter förväntad tid",
+                      "no": "etter forventet tid",
+                      "da": "efter forventet tid"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "dropdown",
+                "name": "mode",
+                "title": {
+                  "en": "When",
+                  "de": "Wann",
+                  "nl": "Wanneer",
+                  "fr": "Quand",
+                  "it": "Quando",
+                  "es": "Cuándo",
+                  "sv": "När",
+                  "no": "Når",
+                  "da": "Hvornår"
+                },
+                "values": [
+                  {
+                    "id": "pending",
+                    "label": {
+                      "en": "only if not happened yet",
+                      "de": "nur wenn noch nicht passiert",
+                      "nl": "alleen als nog niet gebeurd",
+                      "fr": "seulement si pas encore produit",
+                      "it": "solo se non ancora avvenuto",
+                      "es": "solo si aún no ha ocurrido",
+                      "sv": "bara om det inte har inträffat än",
+                      "no": "bare hvis det ikke har skjedd ennå",
+                      "da": "kun hvis det ikke er sket endnu"
+                    }
+                  },
+                  {
+                    "id": "always",
+                    "label": {
+                      "en": "always",
+                      "de": "immer",
+                      "nl": "altijd",
+                      "fr": "toujours",
+                      "it": "sempre",
+                      "es": "siempre",
+                      "sv": "alltid",
+                      "no": "alltid",
+                      "da": "altid"
+                    }
+                  }
+                ]
+              }
+            ],
+            "tokens": [
+              {
+                "name": "expected_time",
+                "type": "string",
+                "title": {
+                  "en": "Expected time",
+                  "de": "Erwartete Uhrzeit",
+                  "nl": "Verwachte tijd",
+                  "fr": "Heure prévue",
+                  "it": "Ora prevista",
+                  "es": "Hora prevista",
+                  "sv": "Förväntad tid",
+                  "no": "Forventet tid",
+                  "da": "Forventet tid"
+                },
+                "example": "17:10"
+              },
+              {
+                "name": "confidence",
+                "type": "number",
+                "title": {
+                  "en": "Confidence in %",
+                  "de": "Sicherheit in %",
+                  "nl": "Zekerheid in %",
+                  "fr": "Fiabilité en %",
+                  "it": "Affidabilità in %",
+                  "es": "Fiabilidad en %",
+                  "sv": "Säkerhet i %",
+                  "no": "Sikkerhet i %",
+                  "da": "Sikkerhed i %"
+                },
+                "example": 75
+              },
+              {
+                "name": "spread",
+                "type": "number",
+                "title": {
+                  "en": "Typical deviation in minutes",
+                  "de": "Typische Abweichung in Minuten",
+                  "nl": "Typische afwijking in minuten",
+                  "fr": "Écart typique en minutes",
+                  "it": "Scostamento tipico in minuti",
+                  "es": "Desviación típica en minutos",
+                  "sv": "Typisk avvikelse i minuter",
+                  "no": "Typisk avvik i minutter",
+                  "da": "Typisk afvigelse i minutter"
+                },
+                "example": 10
+              },
+              {
+                "name": "happened",
+                "type": "boolean",
+                "title": {
+                  "en": "Already happened",
+                  "de": "Schon passiert",
+                  "nl": "Al gebeurd",
+                  "fr": "Déjà produit",
+                  "it": "Già avvenuto",
+                  "es": "Ya ha ocurrido",
+                  "sv": "Redan inträffat",
+                  "no": "Har allerede skjedd",
+                  "da": "Allerede sket"
+                },
+                "example": false
+              }
+            ]
+          },
+          {
+            "id": "forecast_updated",
+            "title": {
+              "en": "New forecast for …",
+              "de": "Neue Vorhersage für …",
+              "nl": "Nieuwe voorspelling voor …",
+              "fr": "Nouvelle prévision pour …",
+              "it": "Nuova previsione per …",
+              "es": "Nueva previsión para …",
+              "sv": "Ny prognos för …",
+              "no": "Ny prognose for …",
+              "da": "Ny prognose for …"
+            },
+            "titleFormatted": {
+              "en": "New forecast for [[event]]",
+              "de": "Neue Vorhersage für [[event]]",
+              "nl": "Nieuwe voorspelling voor [[event]]",
+              "fr": "Nouvelle prévision pour [[event]]",
+              "it": "Nuova previsione per [[event]]",
+              "es": "Nueva previsión para [[event]]",
+              "sv": "Ny prognos för [[event]]",
+              "no": "Ny prognose for [[event]]",
+              "da": "Ny prognose for [[event]]"
+            },
+            "hint": {
+              "en": "Fires when the forecast for the next occurrence changes, as long as there is an expected time: at the start of the day (4:00), on new data and as soon as today's occurrence is done or did not happen (then for tomorrow).",
+              "de": "Löst aus, wenn sich die Vorhersage für das nächste Vorkommen ändert, solange es eine erwartete Uhrzeit gibt: zu Tagesbeginn (4:00 Uhr), bei neuen Daten und sobald das Ereignis heute erledigt oder ausgeblieben ist (dann für morgen).",
+              "nl": "Gaat af als de voorspelling voor de volgende gebeurtenis verandert, zolang er een verwachte tijd is: bij het begin van de dag (4:00), bij nieuwe gegevens en zodra de gebeurtenis van vandaag gebeurd of uitgebleven is (dan voor morgen).",
+              "fr": "Se déclenche quand la prévision pour la prochaine occurrence change, tant qu'il existe une heure prévue : au début de la journée (4:00), lors de nouvelles données et dès que l'occurrence du jour est faite ou manquée (alors pour demain).",
+              "it": "Scatta quando cambia la previsione per la prossima occorrenza, finché c'è un'ora prevista: all'inizio della giornata (4:00), con nuovi dati e non appena l'occorrenza di oggi è avvenuta o mancata (allora per domani).",
+              "es": "Se activa cuando cambia la previsión de la próxima ocurrencia, mientras haya una hora prevista: al inicio del día (4:00), con datos nuevos y en cuanto la ocurrencia de hoy ha ocurrido o no ha ocurrido (entonces para mañana).",
+              "sv": "Utlöses när prognosen för nästa tillfälle ändras, så länge det finns en förväntad tid: vid dagens början (4:00), vid nya data och så snart dagens tillfälle är klart eller uteblivit (då för i morgon).",
+              "no": "Utløses når prognosen for neste forekomst endres, så lenge det finnes en forventet tid: ved dagens start (4:00), ved nye data og så snart dagens forekomst er ferdig eller uteblitt (da for i morgen).",
+              "da": "Udløses, når prognosen for næste forekomst ændres, så længe der er en forventet tid: ved dagens start (4:00), ved nye data og så snart dagens forekomst er sket eller udeblevet (så for i morgen)."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "expected_time",
+                "type": "string",
+                "title": {
+                  "en": "Expected time",
+                  "de": "Erwartete Uhrzeit",
+                  "nl": "Verwachte tijd",
+                  "fr": "Heure prévue",
+                  "it": "Ora prevista",
+                  "es": "Hora prevista",
+                  "sv": "Förväntad tid",
+                  "no": "Forventet tid",
+                  "da": "Forventet tid"
+                },
+                "example": "17:10"
+              },
+              {
+                "name": "minutes_until",
+                "type": "number",
+                "title": {
+                  "en": "Minutes until then",
+                  "de": "Minuten bis dahin",
+                  "nl": "Minuten tot dan",
+                  "fr": "Minutes restantes",
+                  "it": "Minuti mancanti",
+                  "es": "Minutos restantes",
+                  "sv": "Minuter kvar",
+                  "no": "Minutter til da",
+                  "da": "Minutter til da"
+                },
+                "example": 120
+              },
+              {
+                "name": "confidence",
+                "type": "number",
+                "title": {
+                  "en": "Confidence in %",
+                  "de": "Sicherheit in %",
+                  "nl": "Zekerheid in %",
+                  "fr": "Fiabilité en %",
+                  "it": "Affidabilità in %",
+                  "es": "Fiabilidad en %",
+                  "sv": "Säkerhet i %",
+                  "no": "Sikkerhet i %",
+                  "da": "Sikkerhed i %"
+                },
+                "example": 75
+              },
+              {
+                "name": "spread",
+                "type": "number",
+                "title": {
+                  "en": "Typical deviation in minutes",
+                  "de": "Typische Abweichung in Minuten",
+                  "nl": "Typische afwijking in minuten",
+                  "fr": "Écart typique en minutes",
+                  "it": "Scostamento tipico in minuti",
+                  "es": "Desviación típica en minutos",
+                  "sv": "Typisk avvikelse i minuter",
+                  "no": "Typisk avvik i minutter",
+                  "da": "Typisk afvigelse i minutter"
+                },
+                "example": 10
+              }
+            ]
+          },
+          {
+            "id": "state_reported",
+            "title": {
+              "en": "State of … reported",
+              "de": "Zustand für … gemeldet",
+              "nl": "Toestand van … gemeld",
+              "fr": "État de … signalé",
+              "it": "Stato di … segnalato",
+              "es": "Estado de … avisado",
+              "sv": "Läge för … rapporterat",
+              "no": "Tilstand for … meldt",
+              "da": "Tilstand for … meldt"
+            },
+            "titleFormatted": {
+              "en": "State of [[event]] reported",
+              "de": "Zustand für [[event]] gemeldet",
+              "nl": "Toestand van [[event]] gemeld",
+              "fr": "État de [[event]] signalé",
+              "it": "Stato di [[event]] segnalato",
+              "es": "Estado de [[event]] avisado",
+              "sv": "Läge för [[event]] rapporterat",
+              "no": "Tilstand for [[event]] meldt",
+              "da": "Tilstand for [[event]] meldt"
+            },
+            "hint": {
+              "en": "Fires at every report \"Report state of …: on/off\", also when the state has not changed. Unlike \"… detected\" it also fires for \"off\" and right away, without minimum off time or confirmation.",
+              "de": "Löst bei jeder Meldung „Zustand für … melden: an/aus“ aus, auch wenn sich der Zustand nicht geändert hat. Anders als „… erkannt“ auch bei „aus“ und sofort, ohne Mindestpause und Bestätigungszeit.",
+              "nl": "Gaat af bij elke melding \"Toestand van … melden: aan/uit\", ook als de toestand niet veranderd is. Anders dan \"… herkend\" ook bij \"uit\" en meteen, zonder minimale pauze en bevestigingstijd.",
+              "fr": "Se déclenche à chaque signalement « Signaler l'état de … : marche/arrêt », même si l'état n'a pas changé. Contrairement à « … détecté », aussi pour « arrêt » et immédiatement, sans durée d'arrêt minimale ni confirmation.",
+              "it": "Scatta a ogni segnalazione «Segnala stato di …: acceso/spento», anche se lo stato non è cambiato. A differenza di «… rilevato» anche per «spento» e subito, senza tempo minimo di spegnimento né conferma.",
+              "es": "Se activa con cada aviso «Avisar estado de …: encendido/apagado», también si el estado no ha cambiado. A diferencia de «… detectado», también con «apagado» y al instante, sin tiempo mínimo apagado ni confirmación.",
+              "sv": "Utlöses vid varje rapport ”Rapportera läge för …: på/av”, även om läget inte har ändrats. Till skillnad från ”… upptäckt” även för ”av” och direkt, utan minsta av-tid och bekräftelse.",
+              "no": "Utløses ved hver melding «Meld tilstand for …: på/av», også når tilstanden ikke har endret seg. I motsetning til «… oppdaget» også ved «av» og med en gang, uten minste av-tid og bekreftelse.",
+              "da": "Udløses ved hver melding »Meld tilstand for …: til/fra«, også når tilstanden ikke er ændret. I modsætning til »… registreret« også ved »fra« og med det samme, uden mindste fra-tid og bekræftelse."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "state",
+                "type": "string",
+                "title": {
+                  "en": "State",
+                  "de": "Zustand",
+                  "nl": "Toestand",
+                  "fr": "État",
+                  "it": "Stato",
+                  "es": "Estado",
+                  "sv": "Läge",
+                  "no": "Tilstand",
+                  "da": "Tilstand"
+                },
+                "example": {
+                  "en": "on",
+                  "de": "an",
+                  "nl": "aan",
+                  "fr": "marche",
+                  "it": "acceso",
+                  "es": "encendido",
+                  "sv": "på",
+                  "no": "på",
+                  "da": "til"
+                }
+              },
+              {
+                "name": "on",
+                "type": "boolean",
+                "title": {
+                  "en": "State is on",
+                  "de": "Zustand ist an",
+                  "nl": "Toestand is aan",
+                  "fr": "État est marche",
+                  "it": "Stato è acceso",
+                  "es": "Estado es encendido",
+                  "sv": "Läget är på",
+                  "no": "Tilstanden er på",
+                  "da": "Tilstanden er til"
+                },
+                "example": true
+              },
+              {
+                "name": "time",
+                "type": "string",
+                "title": {
+                  "en": "Time",
+                  "de": "Uhrzeit",
+                  "nl": "Tijd",
+                  "fr": "Heure",
+                  "it": "Ora",
+                  "es": "Hora",
+                  "sv": "Tid",
+                  "no": "Tid",
+                  "da": "Tid"
+                },
+                "example": "17:08"
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "confidence_at_least",
+            "title": {
+              "en": "Confidence for … !{{is at least|is below}} … %",
+              "de": "Sicherheit für … ist !{{mindestens|unter}} … %",
+              "nl": "Zekerheid voor … is !{{minstens|lager dan}} … %",
+              "fr": "La fiabilité pour … !{{est d'au moins|est inférieure à}} … %",
+              "it": "L'affidabilità per … !{{è almeno|è inferiore a}} … %",
+              "es": "La fiabilidad de … !{{es al menos|es inferior a}} … %",
+              "sv": "Säkerheten för … !{{är minst|är under}} … %",
+              "no": "Sikkerheten for … !{{er minst|er under}} … %",
+              "da": "Sikkerheden for … !{{er mindst|er under}} … %"
+            },
+            "titleFormatted": {
+              "en": "Confidence for [[event]] !{{is at least|is below}} [[percent]] %",
+              "de": "Sicherheit für [[event]] ist !{{mindestens|unter}} [[percent]] %",
+              "nl": "Zekerheid voor [[event]] is !{{minstens|lager dan}} [[percent]] %",
+              "fr": "La fiabilité pour [[event]] !{{est d'au moins|est inférieure à}} [[percent]] %",
+              "it": "L'affidabilità per [[event]] !{{è almeno|è inferiore a}} [[percent]] %",
+              "es": "La fiabilidad de [[event]] !{{es al menos|es inferior a}} [[percent]] %",
+              "sv": "Säkerheten för [[event]] !{{är minst|är under}} [[percent]] %",
+              "no": "Sikkerheten for [[event]] !{{er minst|er under}} [[percent]] %",
+              "da": "Sikkerheden for [[event]] !{{er mindst|er under}} [[percent]] %"
+            },
+            "hint": {
+              "en": "Confidence of the forecast for the next occurrence, the same value as the tag \"Confidence\".",
+              "de": "Sicherheit der Vorhersage für das nächste Vorkommen, derselbe Wert wie im Tag „Sicherheit“.",
+              "nl": "Zekerheid van de voorspelling voor de volgende gebeurtenis, dezelfde waarde als de tag \"Zekerheid\".",
+              "fr": "Fiabilité de la prévision pour la prochaine occurrence, la même valeur que le tag « Fiabilité ».",
+              "it": "Affidabilità della previsione per la prossima occorrenza, lo stesso valore del tag «Affidabilità».",
+              "es": "Fiabilidad de la previsión para la próxima ocurrencia, el mismo valor que el tag «Fiabilidad».",
+              "sv": "Prognosens säkerhet för nästa tillfälle, samma värde som taggen ”Säkerhet”.",
+              "no": "Prognosens sikkerhet for neste forekomst, samme verdi som taggen «Sikkerhet».",
+              "da": "Prognosens sikkerhed for næste forekomst, samme værdi som tagget »Sikkerhed«."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              },
+              {
+                "type": "number",
+                "name": "percent",
+                "min": 0,
+                "max": 100,
+                "step": 1,
+                "placeholder": {
+                  "en": "50",
+                  "de": "50",
+                  "nl": "50",
+                  "fr": "50",
+                  "it": "50",
+                  "es": "50",
+                  "sv": "50",
+                  "no": "50",
+                  "da": "50"
+                },
+                "title": {
+                  "en": "Percent",
+                  "de": "Prozent",
+                  "nl": "Procent",
+                  "fr": "Pourcentage",
+                  "it": "Percentuale",
+                  "es": "Porcentaje",
+                  "sv": "Procent",
+                  "no": "Prosent",
+                  "da": "Procent"
+                }
+              }
+            ]
+          },
+          {
+            "id": "event_expected_within",
+            "title": {
+              "en": "… !{{is|is not}} expected within … minutes",
+              "de": "… !{{wird|wird nicht}} in den nächsten … Minuten erwartet",
+              "nl": "… !{{wordt|wordt niet}} binnen … minuten verwacht",
+              "fr": "… !{{est|n'est pas}} prévu dans les … minutes",
+              "it": "… !{{è|non è}} previsto entro … minuti",
+              "es": "… !{{está|no está}} previsto en los próximos … minutos",
+              "sv": "… !{{förväntas|förväntas inte}} inom … minuter",
+              "no": "… !{{er|er ikke}} forventet innen … minutter",
+              "da": "… !{{er|er ikke}} forventet inden for … minutter"
+            },
+            "titleFormatted": {
+              "en": "[[event]] !{{is|is not}} expected within [[minutes]] minutes",
+              "de": "[[event]] !{{wird|wird nicht}} in den nächsten [[minutes]] Minuten erwartet",
+              "nl": "[[event]] !{{wordt|wordt niet}} binnen [[minutes]] minuten verwacht",
+              "fr": "[[event]] !{{est|n'est pas}} prévu dans les [[minutes]] minutes",
+              "it": "[[event]] !{{è|non è}} previsto entro [[minutes]] minuti",
+              "es": "[[event]] !{{está|no está}} previsto en los próximos [[minutes]] minutos",
+              "sv": "[[event]] !{{förväntas|förväntas inte}} inom [[minutes]] minuter",
+              "no": "[[event]] !{{er|er ikke}} forventet innen [[minutes]] minutter",
+              "da": "[[event]] !{{er|er ikke}} forventet inden for [[minutes]] minutter"
+            },
+            "hint": {
+              "en": "True while the next occurrence has not happened yet and is expected within this many minutes, also across 4:00, until it happens or did not happen.",
+              "de": "Erfüllt, solange das nächste Vorkommen noch nicht passiert ist und in höchstens so vielen Minuten erwartet wird, auch über 4:00 Uhr hinweg, bis es passiert oder ausgeblieben ist.",
+              "nl": "Waar zolang de volgende gebeurtenis nog niet is gebeurd en binnen zoveel minuten wordt verwacht, ook over 4:00 heen, tot hij gebeurt of uitblijft.",
+              "fr": "Vrai tant que la prochaine occurrence ne s'est pas encore produite et est prévue dans ce nombre de minutes, y compris au-delà de 4:00, jusqu'à ce qu'elle se produise ou soit manquée.",
+              "it": "Vero finché la prossima occorrenza non è ancora avvenuta ed è prevista entro questo numero di minuti, anche oltre le 4:00, finché avviene o non avviene.",
+              "es": "Verdadero mientras la próxima ocurrencia aún no ha ocurrido y está prevista en este número de minutos, también pasadas las 4:00, hasta que ocurra o no ocurra.",
+              "sv": "Sant så länge nästa tillfälle inte har inträffat än och förväntas inom så här många minuter, även över 4:00, tills det inträffar eller uteblir.",
+              "no": "Sant så lenge neste forekomst ikke har skjedd ennå og er forventet innen så mange minutter, også over 4:00, til den skjer eller uteblir.",
+              "da": "Sandt, så længe næste forekomst ikke er sket endnu og er forventet inden for så mange minutter, også over 4:00, indtil den sker eller udebliver."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              },
+              {
+                "type": "number",
+                "name": "minutes",
+                "min": 0,
+                "max": 1440,
+                "step": 1,
+                "placeholder": {
+                  "en": "120",
+                  "de": "120",
+                  "nl": "120",
+                  "fr": "120",
+                  "it": "120",
+                  "es": "120",
+                  "sv": "120",
+                  "no": "120",
+                  "da": "120"
+                },
+                "title": {
+                  "en": "Minutes",
+                  "de": "Minuten",
+                  "nl": "Minuten",
+                  "fr": "Minutes",
+                  "it": "Minuti",
+                  "es": "Minutos",
+                  "sv": "Minuter",
+                  "no": "Minutter",
+                  "da": "Minutter"
+                }
+              }
+            ]
+          },
+          {
+            "id": "event_happened_today",
+            "title": {
+              "en": "… !{{has|has not}} happened today",
+              "de": "… ist heute !{{schon|noch nicht}} passiert",
+              "nl": "… is vandaag !{{al|nog niet}} gebeurd",
+              "fr": "… !{{s'est|ne s'est pas}} produit aujourd'hui",
+              "it": "… !{{è|non è}} avvenuto oggi",
+              "es": "… !{{ha|no ha}} ocurrido hoy",
+              "sv": "… !{{har|har inte}} inträffat i dag",
+              "no": "… !{{har|har ikke}} skjedd i dag",
+              "da": "… !{{er|er ikke}} sket i dag"
+            },
+            "titleFormatted": {
+              "en": "[[event]] !{{has|has not}} happened today",
+              "de": "[[event]] ist heute !{{schon|noch nicht}} passiert",
+              "nl": "[[event]] is vandaag !{{al|nog niet}} gebeurd",
+              "fr": "[[event]] !{{s'est|ne s'est pas}} produit aujourd'hui",
+              "it": "[[event]] !{{è|non è}} avvenuto oggi",
+              "es": "[[event]] !{{ha|no ha}} ocurrido hoy",
+              "sv": "[[event]] !{{har|har inte}} inträffat i dag",
+              "no": "[[event]] !{{har|har ikke}} skjedd i dag",
+              "da": "[[event]] !{{er|er ikke}} sket i dag"
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              }
+            ]
+          },
+          {
+            "id": "is_exception_day",
+            "title": {
+              "en": "Today !{{is|is not}} an exception day",
+              "de": "Heute !{{ist|ist kein}} Ausnahmetag",
+              "nl": "Vandaag !{{is|is geen}} uitzonderingsdag",
+              "fr": "Aujourd'hui !{{est|n'est pas}} un jour exceptionnel",
+              "it": "Oggi !{{è|non è}} un giorno eccezionale",
+              "es": "Hoy !{{es|no es}} un día excepcional",
+              "sv": "I dag !{{är|är inte}} en undantagsdag",
+              "no": "I dag !{{er|er ikke}} en unntaksdag",
+              "da": "I dag !{{er|er ikke}} en undtagelsesdag"
+            },
+            "hint": {
+              "en": "Marked with “Mark today as …”, in the app settings or the exception day widget.",
+              "de": "Markiert mit „Heute markieren als …“, in den App-Einstellungen oder im Widget Ausnahmetag.",
+              "nl": "Gemarkeerd met „Vandaag markeren als …”, in de app-instellingen of de widget Uitzonderingsdag.",
+              "fr": "Marqué avec « Marquer aujourd'hui comme … », dans les réglages de l'app ou le widget Jour exceptionnel.",
+              "it": "Segnato con «Segna oggi come …», nelle impostazioni dell'app o nel widget Giorno eccezionale.",
+              "es": "Marcado con «Marcar hoy como …», en los ajustes de la app o en el widget Día excepcional.",
+              "sv": "Markerad med ”Markera i dag som …”, i appens inställningar eller widgeten Undantagsdag.",
+              "no": "Merket med «Merk i dag som …», i appinnstillingene eller widgeten Unntaksdag.",
+              "da": "Markeret med »Markér i dag som …«, i appens indstillinger eller widgetten Undtagelsesdag."
+            }
+          },
+          {
+            "id": "is_paused",
+            "title": {
+              "en": "Forecasts !{{are|are not}} paused",
+              "de": "Vorhersagen sind !{{|nicht}} pausiert",
+              "nl": "Voorspellingen zijn !{{|niet}} gepauzeerd",
+              "fr": "Les prévisions !{{sont|ne sont pas}} en pause",
+              "it": "Le previsioni !{{sono|non sono}} in pausa",
+              "es": "Las previsiones !{{están|no están}} en pausa",
+              "sv": "Prognoserna !{{är|är inte}} pausade",
+              "no": "Prognoser !{{er|er ikke}} satt på pause",
+              "da": "Prognoser !{{er|er ikke}} sat på pause"
+            },
+            "hint": {
+              "en": "Paused by a Flow or automatically because of a holiday (long absence).",
+              "de": "Per Flow pausiert oder automatisch wegen Urlaub (lange Abwesenheit).",
+              "nl": "Gepauzeerd via een Flow of automatisch door vakantie (lange afwezigheid).",
+              "fr": "Mises en pause par un Flow ou automatiquement en raison de vacances (longue absence).",
+              "it": "Messe in pausa da un Flow o automaticamente per una vacanza (lunga assenza).",
+              "es": "Pausadas por un Flow o automáticamente por vacaciones (ausencia larga).",
+              "sv": "Pausade av ett Flow eller automatiskt på grund av semester (lång frånvaro).",
+              "no": "Satt på pause av en Flow eller automatisk på grunn av ferie (lang fravær).",
+              "da": "Sat på pause af et Flow eller automatisk på grund af ferie (langt fravær)."
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": "pause_days",
+            "title": {
+              "en": "Pause all forecasts for … days",
+              "de": "Alle Vorhersagen für … Tage pausieren",
+              "nl": "Alle voorspellingen … dagen pauzeren",
+              "fr": "Mettre toutes les prévisions en pause pendant … jours",
+              "it": "Metti in pausa tutte le previsioni per … giorni",
+              "es": "Pausar todas las previsiones durante … días",
+              "sv": "Pausa alla prognoser i … dagar",
+              "no": "Sett alle prognoser på pause i … dager",
+              "da": "Sæt alle prognoser på pause i … dage"
+            },
+            "titleFormatted": {
+              "en": "Pause all forecasts for [[days]] days",
+              "de": "Alle Vorhersagen für [[days]] Tage pausieren",
+              "nl": "Alle voorspellingen [[days]] dagen pauzeren",
+              "fr": "Mettre toutes les prévisions en pause pendant [[days]] jours",
+              "it": "Metti in pausa tutte le previsioni per [[days]] giorni",
+              "es": "Pausar todas las previsiones durante [[days]] días",
+              "sv": "Pausa alla prognoser i [[days]] dagar",
+              "no": "Sett alle prognoser på pause i [[days]] dager",
+              "da": "Sæt alle prognoser på pause i [[days]] dage"
+            },
+            "hint": {
+              "en": "Starting today. Paused days trigger nothing and are not learned. After a pause of more than 90 days, learning starts over.",
+              "de": "Ab heute. Pausierte Tage lösen nichts aus und werden nicht gelernt. Nach mehr als 90 Tagen Pause beginnt das Lernen von vorn.",
+              "nl": "Vanaf vandaag. Gepauzeerde dagen activeren niets en worden niet geleerd. Na een pauze van meer dan 90 dagen begint het leren opnieuw.",
+              "fr": "À partir d'aujourd'hui. Les jours en pause ne déclenchent rien et ne sont pas appris. Après une pause de plus de 90 jours, l'apprentissage recommence à zéro.",
+              "it": "A partire da oggi. I giorni in pausa non attivano nulla e non vengono appresi. Dopo una pausa di oltre 90 giorni l'apprendimento ricomincia da capo.",
+              "es": "A partir de hoy. Los días en pausa no activan nada y no se aprenden. Tras una pausa de más de 90 días, el aprendizaje empieza de nuevo.",
+              "sv": "Från och med i dag. Pausade dagar utlöser inget och lärs inte in. Efter en paus på mer än 90 dagar börjar inlärningen om.",
+              "no": "Fra og med i dag. Dager på pause utløser ingenting og læres ikke. Etter en pause på mer enn 90 dager begynner læringen på nytt.",
+              "da": "Fra og med i dag. Dage på pause udløser intet og læres ikke. Efter en pause på mere end 90 dage begynder indlæringen forfra."
+            },
+            "args": [
+              {
+                "type": "number",
+                "name": "days",
+                "min": 1,
+                "step": 1,
+                "placeholder": {
+                  "en": "7",
+                  "de": "7",
+                  "nl": "7",
+                  "fr": "7",
+                  "it": "7",
+                  "es": "7",
+                  "sv": "7",
+                  "no": "7",
+                  "da": "7"
+                },
+                "title": {
+                  "en": "Days",
+                  "de": "Tage",
+                  "nl": "Dagen",
+                  "fr": "Jours",
+                  "it": "Giorni",
+                  "es": "Días",
+                  "sv": "Dagar",
+                  "no": "Dager",
+                  "da": "Dage"
+                }
+              }
+            ]
+          },
+          {
+            "id": "report_event",
+            "title": {
+              "en": "Report …",
+              "de": "… melden",
+              "nl": "… melden",
+              "fr": "Signaler …",
+              "it": "Segnala …",
+              "es": "Avisar …",
+              "sv": "Rapportera …",
+              "no": "Meld …",
+              "da": "Meld …"
+            },
+            "titleFormatted": {
+              "en": "Report [[event]]",
+              "de": "[[event]] melden",
+              "nl": "[[event]] melden",
+              "fr": "Signaler [[event]]",
+              "it": "Segnala [[event]]",
+              "es": "Avisar [[event]]",
+              "sv": "Rapportera [[event]]",
+              "no": "Meld [[event]]",
+              "da": "Meld [[event]]"
+            },
+            "hint": {
+              "en": "For events reported as moments, for example when the bedroom light is switched on.",
+              "de": "Für Ereignisse, die als Zeitpunkt gemeldet werden, z. B. wenn das Schlafzimmerlicht eingeschaltet wird.",
+              "nl": "Voor gebeurtenissen die als moment worden gemeld, bijvoorbeeld als het slaapkamerlicht aangaat.",
+              "fr": "Pour les événements signalés comme moments, par exemple quand la lumière de la chambre s'allume.",
+              "it": "Per eventi segnalati come momenti, per esempio quando si accende la luce della camera da letto.",
+              "es": "Para eventos que se avisan como momentos, por ejemplo cuando se enciende la luz del dormitorio.",
+              "sv": "För händelser som rapporteras som tidpunkter, till exempel när lampan i sovrummet tänds.",
+              "no": "For hendelser som meldes som tidspunkter, for eksempel når lyset på soverommet slås på.",
+              "da": "Til hændelser, der meldes som tidspunkter, for eksempel når lyset i soveværelset tændes."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              }
+            ]
+          },
+          {
+            "id": "report_state",
+            "title": {
+              "en": "Report state of …: …",
+              "de": "Zustand für … melden: …",
+              "nl": "Toestand van … melden: …",
+              "fr": "Signaler l'état de … : …",
+              "it": "Segnala stato di …: …",
+              "es": "Avisar estado de …: …",
+              "sv": "Rapportera läge för …: …",
+              "no": "Meld tilstand for …: …",
+              "da": "Meld tilstand for …: …"
+            },
+            "titleFormatted": {
+              "en": "Report state of [[event]]: [[state]]",
+              "de": "Zustand für [[event]] melden: [[state]]",
+              "nl": "Toestand van [[event]] melden: [[state]]",
+              "fr": "Signaler l'état de [[event]] : [[state]]",
+              "it": "Segnala stato di [[event]]: [[state]]",
+              "es": "Avisar estado de [[event]]: [[state]]",
+              "sv": "Rapportera läge för [[event]]: [[state]]",
+              "no": "Meld tilstand for [[event]]: [[state]]",
+              "da": "Meld tilstand for [[event]]: [[state]]"
+            },
+            "hint": {
+              "en": "For events with on/off. The event happens when the state turns on after being off for the minimum time, for example arrival: on = door unlocked, off = door locked.",
+              "de": "Für Ereignisse mit an/aus. Das Ereignis passiert, wenn der Zustand nach der Mindestpause auf „an“ wechselt, z. B. Ankunft: an = Tür aufgesperrt, aus = abgeschlossen.",
+              "nl": "Voor gebeurtenissen met aan/uit. De gebeurtenis vindt plaats als de toestand na de minimale pauze naar \"aan\" gaat, bijvoorbeeld aankomst: aan = deur ontgrendeld, uit = vergrendeld.",
+              "fr": "Pour les événements marche/arrêt. L'événement se produit lorsque l'état passe à marche après avoir été à l'arrêt pendant la durée minimale, par exemple arrivée : marche = porte déverrouillée, arrêt = porte verrouillée.",
+              "it": "Per eventi acceso/spento. L'evento avviene quando lo stato passa ad acceso dopo essere stato spento per il tempo minimo, per esempio arrivo: acceso = porta sbloccata, spento = porta chiusa a chiave.",
+              "es": "Para eventos encendido/apagado. El evento ocurre cuando el estado pasa a encendido tras haber estado apagado el tiempo mínimo, por ejemplo llegada: encendido = puerta abierta, apagado = puerta cerrada con llave.",
+              "sv": "För händelser med på/av. Händelsen inträffar när läget blir på efter att ha varit av minsta tiden, till exempel ankomst: på = dörren upplåst, av = dörren låst.",
+              "no": "For hendelser med på/av. Hendelsen skjer når tilstanden blir på etter å ha vært av i minste tid, for eksempel ankomst: på = døren låst opp, av = døren låst.",
+              "da": "Til hændelser med til/fra. Hændelsen sker, når tilstanden skifter til efter at have været fra i mindste tid, for eksempel ankomst: til = døren låst op, fra = døren låst."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              },
+              {
+                "type": "dropdown",
+                "name": "state",
+                "title": {
+                  "en": "State",
+                  "de": "Zustand",
+                  "nl": "Toestand",
+                  "fr": "État",
+                  "it": "Stato",
+                  "es": "Estado",
+                  "sv": "Läge",
+                  "no": "Tilstand",
+                  "da": "Tilstand"
+                },
+                "values": [
+                  {
+                    "id": "on",
+                    "label": {
+                      "en": "on",
+                      "de": "an",
+                      "nl": "aan",
+                      "fr": "marche",
+                      "it": "acceso",
+                      "es": "encendido",
+                      "sv": "på",
+                      "no": "på",
+                      "da": "til"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "label": {
+                      "en": "off",
+                      "de": "aus",
+                      "nl": "uit",
+                      "fr": "arrêt",
+                      "it": "spento",
+                      "es": "apagado",
+                      "sv": "av",
+                      "no": "av",
+                      "da": "fra"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "resume",
+            "title": {
+              "en": "End pause",
+              "de": "Pause beenden",
+              "nl": "Pauze beëindigen",
+              "fr": "Terminer la pause",
+              "it": "Termina pausa",
+              "es": "Terminar pausa",
+              "sv": "Avsluta paus",
+              "no": "Avslutt pause",
+              "da": "Afslut pause"
+            },
+            "hint": {
+              "en": "Ends a pause and lifts \"suspend today\" for all events.",
+              "de": "Beendet eine Pause und hebt „heute aussetzen“ für alle Ereignisse auf.",
+              "nl": "Beëindigt een pauze en heft \"vandaag overslaan\" op voor alle gebeurtenissen.",
+              "fr": "Termine une pause et lève « suspendre aujourd'hui » pour tous les événements.",
+              "it": "Termina una pausa e annulla «sospendi oggi» per tutti gli eventi.",
+              "es": "Termina una pausa y anula «suspender hoy» para todos los eventos.",
+              "sv": "Avslutar en paus och häver ”stäng av i dag” för alla händelser.",
+              "no": "Avslutter en pause og opphever «sett ut i dag» for alle hendelser.",
+              "da": "Afslutter en pause og ophæver »sæt ud i dag« for alle hændelser."
+            }
+          },
+          {
+            "id": "set_exception",
+            "title": {
+              "en": "Mark today as …",
+              "de": "Heute markieren als …",
+              "nl": "Vandaag markeren als …",
+              "fr": "Marquer aujourd'hui comme …",
+              "it": "Segna oggi come …",
+              "es": "Marcar hoy como …",
+              "sv": "Markera i dag som …",
+              "no": "Merk i dag som …",
+              "da": "Markér i dag som …"
+            },
+            "titleFormatted": {
+              "en": "Mark today as [[mode]]",
+              "de": "Heute markieren als [[mode]]",
+              "nl": "Vandaag markeren als [[mode]]",
+              "fr": "Marquer aujourd'hui comme [[mode]]",
+              "it": "Segna oggi come [[mode]]",
+              "es": "Marcar hoy como [[mode]]",
+              "sv": "Markera i dag som [[mode]]",
+              "no": "Merk i dag som [[mode]]",
+              "da": "Markér i dag som [[mode]]"
+            },
+            "hint": {
+              "en": "For days that are not typical for anyone, e.g. when someone is ill: the day is not learned for any event. Choose whether triggers still run today. Between 0:00 and 4:00 it applies to the new calendar day.",
+              "de": "Für Tage, die für niemanden typisch sind, z. B. wenn jemand krank ist: Der Tag wird für kein Ereignis gelernt. Du wählst, ob heute noch Auslöser laufen. Zwischen 0:00 und 4:00 gilt es für den neuen Kalendertag.",
+              "nl": "Voor dagen die voor niemand typisch zijn, bijv. als iemand ziek is: de dag wordt voor geen enkele gebeurtenis geleerd. Je kiest of er vandaag nog triggers afgaan. Tussen 0:00 en 4:00 geldt het voor de nieuwe kalenderdag.",
+              "fr": "Pour les journées atypiques pour tout le monde, p. ex. quand quelqu'un est malade : la journée n'est apprise pour aucun événement. Vous choisissez si les déclencheurs fonctionnent encore aujourd'hui. Entre 0:00 et 4:00, cela s'applique au nouveau jour calendaire.",
+              "it": "Per giornate atipiche per tutti, p. es. quando qualcuno è malato: il giorno non viene appreso per nessun evento. Scegli se oggi i trigger scattano ancora. Tra le 0:00 e le 4:00 vale per il nuovo giorno di calendario.",
+              "es": "Para días que no son típicos para nadie, p. ej. cuando alguien está enfermo: el día no se aprende para ningún evento. Eliges si hoy siguen activándose los disparadores. Entre las 0:00 y las 4:00 se aplica al nuevo día del calendario.",
+              "sv": "För dagar som inte är typiska för någon, t.ex. när någon är sjuk: dagen lärs inte in för någon händelse. Du väljer om utlösare ska köras i dag. Mellan 0:00 och 4:00 gäller det den nya kalenderdagen.",
+              "no": "For dager som ikke er typiske for noen, f.eks. når noen er syk: dagen læres ikke for noen hendelse. Du velger om utløsere fortsatt skal gå i dag. Mellom 0:00 og 4:00 gjelder det den nye kalenderdagen.",
+              "da": "Til dage, der ikke er typiske for nogen, f.eks. når nogen er syg: dagen læres ikke for nogen hændelse. Du vælger, om udløsere stadig skal køre i dag. Mellem 0:00 og 4:00 gælder det den nye kalenderdag."
+            },
+            "args": [
+              {
+                "type": "dropdown",
+                "name": "mode",
+                "title": {
+                  "en": "Day",
+                  "de": "Tag",
+                  "nl": "Dag",
+                  "fr": "Jour",
+                  "it": "Giorno",
+                  "es": "Día",
+                  "sv": "Dag",
+                  "no": "Dag",
+                  "da": "Dag"
+                },
+                "values": [
+                  {
+                    "id": "continue",
+                    "label": {
+                      "en": "exception day, triggers continue",
+                      "de": "Ausnahmetag, Auslöser laufen weiter",
+                      "nl": "uitzonderingsdag, triggers gaan door",
+                      "fr": "jour exceptionnel, les déclencheurs continuent",
+                      "it": "giorno eccezionale, i trigger continuano",
+                      "es": "día excepcional, los disparadores siguen",
+                      "sv": "undantagsdag, utlösare fortsätter",
+                      "no": "unntaksdag, utløsere fortsetter",
+                      "da": "undtagelsesdag, udløsere fortsætter"
+                    }
+                  },
+                  {
+                    "id": "stop",
+                    "label": {
+                      "en": "exception day, no more triggers",
+                      "de": "Ausnahmetag, keine Auslöser mehr",
+                      "nl": "uitzonderingsdag, geen triggers meer",
+                      "fr": "jour exceptionnel, plus de déclencheurs",
+                      "it": "giorno eccezionale, nessun altro trigger",
+                      "es": "día excepcional, sin más disparadores",
+                      "sv": "undantagsdag, inga fler utlösare",
+                      "no": "unntaksdag, ingen flere utløsere",
+                      "da": "undtagelsesdag, ingen flere udløsere"
+                    }
+                  },
+                  {
+                    "id": "normal",
+                    "label": {
+                      "en": "normal day",
+                      "de": "normaler Tag",
+                      "nl": "normale dag",
+                      "fr": "jour normal",
+                      "it": "giorno normale",
+                      "es": "día normal",
+                      "sv": "vanlig dag",
+                      "no": "vanlig dag",
+                      "da": "normal dag"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "suspend_today",
+            "title": {
+              "en": "Suspend the forecast for … today",
+              "de": "Vorhersage für … heute aussetzen",
+              "nl": "Voorspelling voor … vandaag overslaan",
+              "fr": "Suspendre la prévision pour … aujourd'hui",
+              "it": "Sospendi la previsione per … oggi",
+              "es": "Suspender la previsión de … hoy",
+              "sv": "Stäng av prognosen för … i dag",
+              "no": "Sett ut prognosen for … i dag",
+              "da": "Sæt prognosen for … ud i dag"
+            },
+            "titleFormatted": {
+              "en": "Suspend the forecast for [[event]] today",
+              "de": "Vorhersage für [[event]] heute aussetzen",
+              "nl": "Voorspelling voor [[event]] vandaag overslaan",
+              "fr": "Suspendre la prévision pour [[event]] aujourd'hui",
+              "it": "Sospendi la previsione per [[event]] oggi",
+              "es": "Suspender la previsión de [[event]] hoy",
+              "sv": "Stäng av prognosen för [[event]] i dag",
+              "no": "Sett ut prognosen for [[event]] i dag",
+              "da": "Sæt prognosen for [[event]] ud i dag"
+            },
+            "hint": {
+              "en": "No triggers for the next occurrence of this event, and the day is not learned. If the event already happened today, this applies to tomorrow. \"End pause\" lifts it again.",
+              "de": "Keine Auslöser für das nächste Vorkommen dieses Ereignisses, und der Tag wird nicht gelernt. Ist das Ereignis heute schon passiert, gilt das für morgen. „Pause beenden“ hebt es wieder auf.",
+              "nl": "Geen triggers voor de volgende gebeurtenis, en de dag wordt niet geleerd. Is de gebeurtenis vandaag al gebeurd, dan geldt dit voor morgen. \"Pauze beëindigen\" heft het weer op.",
+              "fr": "Aucun déclencheur pour la prochaine occurrence de cet événement, et le jour n'est pas appris. Si l'événement s'est déjà produit aujourd'hui, cela s'applique à demain. « Terminer la pause » le lève à nouveau.",
+              "it": "Nessun trigger per la prossima occorrenza di questo evento, e il giorno non viene appreso. Se l'evento è già avvenuto oggi, vale per domani. «Termina pausa» lo annulla di nuovo.",
+              "es": "Sin disparadores para la próxima ocurrencia de este evento, y el día no se aprende. Si el evento ya ocurrió hoy, se aplica a mañana. «Terminar pausa» lo anula de nuevo.",
+              "sv": "Inga utlösare för nästa tillfälle av händelsen, och dagen lärs inte in. Om händelsen redan inträffat i dag gäller det i morgon. ”Avsluta paus” häver det igen.",
+              "no": "Ingen utløsere for neste forekomst av hendelsen, og dagen læres ikke. Har hendelsen allerede skjedd i dag, gjelder det i morgen. «Avslutt pause» opphever det igjen.",
+              "da": "Ingen udløsere for næste forekomst af denne hændelse, og dagen læres ikke. Er hændelsen allerede sket i dag, gælder det i morgen. »Afslut pause« ophæver det igen."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "event",
+                "title": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                },
+                "placeholder": {
+                  "en": "Event",
+                  "de": "Ereignis",
+                  "nl": "Gebeurtenis",
+                  "fr": "Événement",
+                  "it": "Evento",
+                  "es": "Evento",
+                  "sv": "Händelse",
+                  "no": "Hendelse",
+                  "da": "Hændelse"
+                }
+              }
+            ]
+          },
+          {
+            "id": "treat_today_as",
+            "title": {
+              "en": "Treat today like …",
+              "de": "Heute wie … behandeln",
+              "nl": "Vandaag behandelen als …",
+              "fr": "Traiter aujourd'hui comme …",
+              "it": "Tratta oggi come …",
+              "es": "Tratar hoy como …",
+              "sv": "Behandla i dag som …",
+              "no": "Behandle i dag som …",
+              "da": "Behandl i dag som …"
+            },
+            "titleFormatted": {
+              "en": "Treat today like [[weekday]]",
+              "de": "Heute wie [[weekday]] behandeln",
+              "nl": "Vandaag behandelen als [[weekday]]",
+              "fr": "Traiter aujourd'hui comme [[weekday]]",
+              "it": "Tratta oggi come [[weekday]]",
+              "es": "Tratar hoy como [[weekday]]",
+              "sv": "Behandla i dag som [[weekday]]",
+              "no": "Behandle i dag som [[weekday]]",
+              "da": "Behandl i dag som [[weekday]]"
+            },
+            "hint": {
+              "en": "For public holidays, applies to all events. Between 0:00 and 4:00 it applies to the new calendar day. Undo with the real weekday.",
+              "de": "Für Feiertage, gilt für alle Ereignisse. Zwischen 0:00 und 4:00 Uhr gilt es für den neuen Kalendertag. Mit dem echten Wochentag wieder aufheben.",
+              "nl": "Voor feestdagen, geldt voor alle gebeurtenissen. Tussen 0:00 en 4:00 geldt het voor de nieuwe kalenderdag. Ongedaan maken met de echte weekdag.",
+              "fr": "Pour les jours fériés, s'applique à tous les événements. Entre 0:00 et 4:00, cela s'applique au nouveau jour calendaire. Annuler avec le vrai jour de la semaine.",
+              "it": "Per i giorni festivi, vale per tutti gli eventi. Tra le 0:00 e le 4:00 vale per il nuovo giorno di calendario. Annulla con il vero giorno della settimana.",
+              "es": "Para festivos, se aplica a todos los eventos. Entre las 0:00 y las 4:00 se aplica al nuevo día del calendario. Se deshace con el día de la semana real.",
+              "sv": "För helgdagar, gäller alla händelser. Mellan 0:00 och 4:00 gäller det den nya kalenderdagen. Ångra med den verkliga veckodagen.",
+              "no": "For helligdager, gjelder alle hendelser. Mellom 0:00 og 4:00 gjelder det den nye kalenderdagen. Angre med den faktiske ukedagen.",
+              "da": "Til helligdage, gælder alle hændelser. Mellem 0:00 og 4:00 gælder det den nye kalenderdag. Fortryd med den rigtige ugedag."
+            },
+            "args": [
+              {
+                "type": "dropdown",
+                "name": "weekday",
+                "title": {
+                  "en": "Weekday",
+                  "de": "Wochentag",
+                  "nl": "Weekdag",
+                  "fr": "Jour de la semaine",
+                  "it": "Giorno della settimana",
+                  "es": "Día de la semana",
+                  "sv": "Veckodag",
+                  "no": "Ukedag",
+                  "da": "Ugedag"
+                },
+                "values": [
+                  {
+                    "id": "1",
+                    "label": {
+                      "en": "Monday",
+                      "de": "Montag",
+                      "nl": "maandag",
+                      "fr": "lundi",
+                      "it": "lunedì",
+                      "es": "lunes",
+                      "sv": "måndag",
+                      "no": "mandag",
+                      "da": "mandag"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "label": {
+                      "en": "Tuesday",
+                      "de": "Dienstag",
+                      "nl": "dinsdag",
+                      "fr": "mardi",
+                      "it": "martedì",
+                      "es": "martes",
+                      "sv": "tisdag",
+                      "no": "tirsdag",
+                      "da": "tirsdag"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "label": {
+                      "en": "Wednesday",
+                      "de": "Mittwoch",
+                      "nl": "woensdag",
+                      "fr": "mercredi",
+                      "it": "mercoledì",
+                      "es": "miércoles",
+                      "sv": "onsdag",
+                      "no": "onsdag",
+                      "da": "onsdag"
+                    }
+                  },
+                  {
+                    "id": "4",
+                    "label": {
+                      "en": "Thursday",
+                      "de": "Donnerstag",
+                      "nl": "donderdag",
+                      "fr": "jeudi",
+                      "it": "giovedì",
+                      "es": "jueves",
+                      "sv": "torsdag",
+                      "no": "torsdag",
+                      "da": "torsdag"
+                    }
+                  },
+                  {
+                    "id": "5",
+                    "label": {
+                      "en": "Friday",
+                      "de": "Freitag",
+                      "nl": "vrijdag",
+                      "fr": "vendredi",
+                      "it": "venerdì",
+                      "es": "viernes",
+                      "sv": "fredag",
+                      "no": "fredag",
+                      "da": "fredag"
+                    }
+                  },
+                  {
+                    "id": "6",
+                    "label": {
+                      "en": "Saturday",
+                      "de": "Samstag",
+                      "nl": "zaterdag",
+                      "fr": "samedi",
+                      "it": "sabato",
+                      "es": "sábado",
+                      "sv": "lördag",
+                      "no": "lørdag",
+                      "da": "lørdag"
+                    }
+                  },
+                  {
+                    "id": "0",
+                    "label": {
+                      "en": "Sunday",
+                      "de": "Sonntag",
+                      "nl": "zondag",
+                      "fr": "dimanche",
+                      "it": "domenica",
+                      "es": "domingo",
+                      "sv": "söndag",
+                      "no": "søndag",
+                      "da": "søndag"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": {
+        "event": {
+          "name": {
+            "en": "Event",
+            "de": "Ereignis",
+            "nl": "Gebeurtenis",
+            "fr": "Événement",
+            "it": "Evento",
+            "es": "Evento",
+            "sv": "Händelse",
+            "no": "Hendelse",
+            "da": "Hændelse"
+          },
+          "height": 260,
+          "transparent": false,
+          "settings": [
+            {
+              "id": "event",
+              "type": "autocomplete",
+              "title": {
+                "en": "Event",
+                "de": "Ereignis",
+                "nl": "Gebeurtenis",
+                "fr": "Événement",
+                "it": "Evento",
+                "es": "Evento",
+                "sv": "Händelse",
+                "no": "Hendelse",
+                "da": "Hændelse"
+              },
+              "hint": {
+                "en": "Empty: the first event of the app.",
+                "de": "Leer: das erste Ereignis der App.",
+                "nl": "Leeg: de eerste gebeurtenis van de app.",
+                "fr": "Vide : le premier événement de l'app.",
+                "it": "Vuoto: il primo evento dell'app.",
+                "es": "Vacío: el primer evento de la app.",
+                "sv": "Tomt: appens första händelse.",
+                "no": "Tomt: appens første hendelse.",
+                "da": "Tomt: appens første hændelse."
+              }
+            }
+          ],
+          "api": {
+            "getData": {
+              "method": "GET",
+              "path": "/"
+            }
+          },
+          "id": "event",
+          "previewDark": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/widgets/event/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/widgets/event/preview-light.png"
+        },
+        "exception": {
+          "name": {
+            "en": "Exception day",
+            "de": "Ausnahmetag",
+            "nl": "Uitzonderingsdag",
+            "fr": "Jour exceptionnel",
+            "it": "Giorno eccezionale",
+            "es": "Día excepcional",
+            "sv": "Undantagsdag",
+            "no": "Unntaksdag",
+            "da": "Undtagelsesdag"
+          },
+          "height": 160,
+          "transparent": false,
+          "settings": [
+            {
+              "id": "triggers",
+              "type": "dropdown",
+              "value": "continue",
+              "title": {
+                "en": "Triggers on an exception day",
+                "de": "Auslöser am Ausnahmetag",
+                "nl": "Triggers op een uitzonderingsdag",
+                "fr": "Déclencheurs un jour exceptionnel",
+                "it": "Trigger in un giorno eccezionale",
+                "es": "Disparadores en un día excepcional",
+                "sv": "Utlösare på en undantagsdag",
+                "no": "Utløsere på en unntaksdag",
+                "da": "Udløsere på en undtagelsesdag"
+              },
+              "values": [
+                {
+                  "id": "continue",
+                  "title": {
+                    "en": "continue",
+                    "de": "laufen weiter",
+                    "nl": "gaan door",
+                    "fr": "continuent",
+                    "it": "continuano",
+                    "es": "siguen",
+                    "sv": "fortsätter",
+                    "no": "fortsetter",
+                    "da": "fortsætter"
+                  }
+                },
+                {
+                  "id": "stop",
+                  "title": {
+                    "en": "stop for the rest of the day",
+                    "de": "stoppen für den Rest des Tages",
+                    "nl": "stoppen voor de rest van de dag",
+                    "fr": "s'arrêtent pour le reste de la journée",
+                    "it": "si fermano per il resto del giorno",
+                    "es": "se detienen el resto del día",
+                    "sv": "stoppas resten av dagen",
+                    "no": "stopper resten av dagen",
+                    "da": "stopper resten af dagen"
+                  }
+                }
+              ]
+            }
+          ],
+          "api": {
+            "getData": {
+              "method": "GET",
+              "path": "/"
+            },
+            "setException": {
+              "method": "POST",
+              "path": "/exception"
+            },
+            "dismiss": {
+              "method": "POST",
+              "path": "/dismiss"
+            }
+          },
+          "id": "exception",
+          "previewDark": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/widgets/exception/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/widgets/exception/preview-light.png"
+        },
+        "overview": {
+          "name": {
+            "en": "Routines today",
+            "de": "Routinen heute",
+            "nl": "Routines vandaag",
+            "fr": "Routines du jour",
+            "it": "Routine di oggi",
+            "es": "Rutinas de hoy",
+            "sv": "Rutiner i dag",
+            "no": "Rutiner i dag",
+            "da": "Rutiner i dag"
+          },
+          "height": 200,
+          "transparent": false,
+          "settings": [
+            {
+              "id": "order",
+              "type": "dropdown",
+              "title": {
+                "en": "Order",
+                "de": "Reihenfolge",
+                "nl": "Volgorde",
+                "fr": "Ordre",
+                "it": "Ordine",
+                "es": "Orden",
+                "sv": "Ordning",
+                "no": "Rekkefølge",
+                "da": "Rækkefølge"
+              },
+              "value": "time",
+              "values": [
+                {
+                  "id": "time",
+                  "title": {
+                    "en": "By expected time",
+                    "de": "Nach erwarteter Uhrzeit",
+                    "nl": "Op verwachte tijd",
+                    "fr": "Par heure prévue",
+                    "it": "Per ora prevista",
+                    "es": "Por hora prevista",
+                    "sv": "Efter förväntad tid",
+                    "no": "Etter forventet tid",
+                    "da": "Efter forventet tid"
+                  }
+                },
+                {
+                  "id": "list",
+                  "title": {
+                    "en": "As in the app settings",
+                    "de": "Wie in den App-Einstellungen",
+                    "nl": "Zoals in de app-instellingen",
+                    "fr": "Comme dans les réglages de l'app",
+                    "it": "Come nelle impostazioni dell'app",
+                    "es": "Como en los ajustes de la app",
+                    "sv": "Som i appens inställningar",
+                    "no": "Som i appinnstillingene",
+                    "da": "Som i appens indstillinger"
+                  }
+                }
+              ]
+            }
+          ],
+          "api": {
+            "getData": {
+              "method": "GET",
+              "path": "/"
+            }
+          },
+          "id": "overview",
+          "previewDark": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/widgets/overview/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/widgets/overview/preview-light.png"
+        },
+        "tile": {
+          "name": {
+            "en": "Event tile",
+            "de": "Ereignis-Kachel",
+            "nl": "Gebeurtenistegel",
+            "fr": "Tuile d'événement",
+            "it": "Riquadro evento",
+            "es": "Mosaico de evento",
+            "sv": "Händelseruta",
+            "no": "Hendelsesflis",
+            "da": "Hændelsesfelt"
+          },
+          "height": 120,
+          "transparent": false,
+          "settings": [
+            {
+              "id": "event",
+              "type": "autocomplete",
+              "title": {
+                "en": "Event",
+                "de": "Ereignis",
+                "nl": "Gebeurtenis",
+                "fr": "Événement",
+                "it": "Evento",
+                "es": "Evento",
+                "sv": "Händelse",
+                "no": "Hendelse",
+                "da": "Hændelse"
+              },
+              "hint": {
+                "en": "Empty: the first event of the app.",
+                "de": "Leer: das erste Ereignis der App.",
+                "nl": "Leeg: de eerste gebeurtenis van de app.",
+                "fr": "Vide : le premier événement de l'app.",
+                "it": "Vuoto: il primo evento dell'app.",
+                "es": "Vacío: el primer evento de la app.",
+                "sv": "Tomt: appens första händelse.",
+                "no": "Tomt: appens første hendelse.",
+                "da": "Tomt: appens første hændelse."
+              }
+            }
+          ],
+          "api": {
+            "getData": {
+              "method": "GET",
+              "path": "/"
+            }
+          },
+          "id": "tile",
+          "previewDark": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/widgets/tile/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/widgets/tile/preview-light.png"
+        }
+      },
+      "screensavers": [],
+      "homeyCommunityTopicId": 161782,
+      "state": "live",
+      "stateChangedAt": "2026-12-16T09:04:33.157Z",
+      "bugs": null,
+      "homepage": null,
+      "support": "https://community.homey.app/t/161782",
+      "source": null,
+      "contributors": null,
+      "contributing": {
+        "donate": {
+          "paypal": {
+            "username": "LarsA000"
+          }
+        }
+      },
+      "permissions": [
+        "homey:app:com.glumpf.dailyrhythm"
+      ],
+      "apiScopes": null,
+      "changelog": {
+        "en": "\"Pause all forecasts for … days\" now accepts more than 60 days. After a pause of more than 90 days, learning starts over.",
+        "de": "„Alle Vorhersagen für … Tage pausieren“ nimmt jetzt auch mehr als 60 Tage an. Nach mehr als 90 Tagen Pause beginnt das Lernen von vorn.",
+        "nl": "\"Alle voorspellingen … dagen pauzeren\" accepteert nu ook meer dan 60 dagen. Na een pauze van meer dan 90 dagen begint het leren opnieuw.",
+        "fr": "« Mettre toutes les prévisions en pause pendant … jours » accepte maintenant plus de 60 jours. Après une pause de plus de 90 jours, l'apprentissage recommence à zéro.",
+        "it": "«Metti in pausa tutte le previsioni per … giorni» ora accetta anche più di 60 giorni. Dopo una pausa di oltre 90 giorni l'apprendimento ricomincia da capo.",
+        "es": "«Pausar todas las previsiones durante … días» ahora acepta más de 60 días. Tras una pausa de más de 90 días, el aprendizaje empieza de nuevo.",
+        "sv": "”Pausa alla prognoser i … dagar” tar nu emot mer än 60 dagar. Efter en paus på mer än 90 dagar börjar inlärningen om.",
+        "no": "«Sett alle prognoser på pause i … dager» godtar nå mer enn 60 dager. Etter en pause på mer enn 90 dager begynner læringen på nytt.",
+        "da": "»Sæt alle prognoser på pause i … dage« accepterer nu mere end 60 dage. Efter en pause på mere end 90 dage begynder indlæringen forfra."
+      },
+      "compatibility": ">=12.4.5",
+      "tags": {
+        "en": [
+          "routine",
+          "forecast",
+          "prediction",
+          "presence",
+          "arrival",
+          "wake up",
+          "bedtime",
+          "preheat",
+          "schedule",
+          "daily rhythm"
+        ],
+        "de": [
+          "Routine",
+          "Prognose",
+          "Vorhersage",
+          "Anwesenheit",
+          "Ankunft",
+          "Aufstehen",
+          "Schlafengehen",
+          "Vorheizen",
+          "Zeitplan",
+          "Tagesrhythmus"
+        ],
+        "nl": [
+          "routine",
+          "voorspelling",
+          "aanwezigheid",
+          "aankomst",
+          "opstaan",
+          "bedtijd",
+          "voorverwarmen",
+          "schema",
+          "dagritme"
+        ],
+        "fr": [
+          "routine",
+          "prévision",
+          "présence",
+          "arrivée",
+          "lever",
+          "coucher",
+          "préchauffage",
+          "planning",
+          "rythme quotidien"
+        ],
+        "it": [
+          "routine",
+          "previsione",
+          "presenza",
+          "arrivo",
+          "sveglia",
+          "andare a letto",
+          "preriscaldamento",
+          "programma",
+          "ritmo quotidiano"
+        ],
+        "es": [
+          "rutina",
+          "previsión",
+          "presencia",
+          "llegada",
+          "levantarse",
+          "acostarse",
+          "precalentar",
+          "horario",
+          "ritmo diario"
+        ],
+        "sv": [
+          "rutin",
+          "prognos",
+          "närvaro",
+          "ankomst",
+          "uppstigning",
+          "läggdags",
+          "förvärmning",
+          "schema",
+          "dygnsrytm"
+        ],
+        "no": [
+          "rutine",
+          "prognose",
+          "tilstedeværelse",
+          "ankomst",
+          "stå opp",
+          "leggetid",
+          "forvarming",
+          "tidsplan",
+          "døgnrytme"
+        ],
+        "da": [
+          "rutine",
+          "prognose",
+          "tilstedeværelse",
+          "ankomst",
+          "stå op",
+          "sengetid",
+          "forvarmning",
+          "tidsplan",
+          "døgnrytme"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "2.0.1",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "6ac0acc5bdc7ced970ff7032",
+      "type": "user",
+      "userId": "694457e8ba4af8d498ac7459",
+      "name": "Lars Andresen",
+      "verified": false
+    },
+    "communityTopicId": 161782
+  },
+  {
+    "id": "com.vandecraats.airone",
+    "rating": null,
+    "liveBuild": {
+      "id": 2,
+      "name": {
+        "en": "Airone, Wave & EICO",
+        "nl": "Airone, Wave & EICO",
+        "de": "Airone, Wave & EICO",
+        "it": "Airone, Wave & EICO",
+        "da": "Airone, Wave & EICO"
+      },
+      "version": "1.1.2",
+      "readme": {
+        "en": "Control an Airone downdraft extractor hood with the 5-button remote, also sold by Wave, from Homey over its own 433 MHz radio. Homey learns the code of your remote by listening while you add the device, then follows the buttons you press and can raise and lower the downdraft, switch the extraction and set its speed.\n\nThe hood does not report back, so Homey infers its state from the commands it sends and hears, and says so when it does not know. Tested on a Wave 4650 downdraft: pairing, raising, lowering, the extraction and its four speeds work. Homey following the buttons of the remote, and other Airone downdrafts with the same remote, are not tested yet. Since 1.1.0 there is also an experimental driver for other hoods: Airone and EICO hoods with the remote with light, on/off, +, − and timer (Homey learns every button), and hoods with an Elica or BSH SF01 remote (Elica, Airforce, Neff, Bosch, Siemens, some Wave hoods). These are not tested on a hood yet. The app is independent and is not made or supported by Airone, Wave or EICO.\n",
+        "da": "Styr en Airone-downdraft med fjernbetjeningen med 5 knapper, også solgt af Wave, fra Homey via dens egen 433 MHz-radio. Homey lærer din fjernbetjenings kode ved at lytte, mens du tilføjer enheden, følger derefter de knapper, du trykker på, og kan køre downdraften op og ned, tænde for udsugningen og vælge dens hastighed.\n\nEmhætten melder intet tilbage, så Homey udleder tilstanden af de kommandoer, den sender og hører, og siger det, når den ikke kender den. Testet på en Wave 4650-downdraft: parring, op- og nedkørsel, udsugningen og dens fire trin virker. At Homey følger fjernbetjeningens knapper, og andre Airone-downdrafts med samme fjernbetjening, er endnu ikke testet. Fra version 1.1.0 er der også en eksperimentel driver til andre emhætter: Airone- og EICO-emhætter med fjernbetjeningen med lys, til/fra, +, − og timer (Homey lærer hver knap), og emhætter med en Elica- eller BSH SF01-fjernbetjening (Elica, Airforce, Neff, Bosch, Siemens, nogle Wave-emhætter). De er endnu ikke testet på en emhætte. Appen er uafhængig og er ikke lavet eller understøttet af Airone, Wave eller EICO.\n",
+        "de": "Steuern Sie einen Airone-Downdraft mit der Fernbedienung mit 5 Tasten, auch von Wave verkauft, von Homey aus über seinen eigenen 433-MHz-Funk. Homey lernt den Code Ihrer Fernbedienung durch Zuhören, während Sie das Gerät hinzufügen, folgt danach den gedrückten Tasten und kann den Downdraft hoch- und herunterfahren, die Absaugung schalten und ihre Stufe wählen.\n\nDie Haube meldet nichts zurück. Homey leitet den Zustand daher aus den gesendeten und gehörten Befehlen ab und sagt es, wenn er ihn nicht kennt. Getestet an einem Wave-4650-Downdraft: Anlernen, Hoch- und Herunterfahren, die Absaugung und ihre vier Stufen funktionieren. Dass Homey den Tasten der Fernbedienung folgt, und andere Airone-Downdrafts mit derselben Fernbedienung sind noch nicht getestet. Seit 1.1.0 gibt es auch einen experimentellen Treiber für andere Hauben: Airone- und EICO-Hauben mit der Fernbedienung mit Licht, Ein/Aus, +, − und Timer (Homey lernt jede Taste) und Hauben mit einer Elica- oder BSH-SF01-Fernbedienung (Elica, Airforce, Neff, Bosch, Siemens, einige Wave-Hauben). Diese sind noch an keiner Haube getestet. Die App ist unabhängig und wird nicht von Airone, Wave oder EICO hergestellt oder unterstützt.\n",
+        "it": "Comanda un downdraft Airone con il telecomando a 5 tasti, venduto anche da Wave, da Homey tramite la sua radio a 433 MHz. Homey impara il codice del tuo telecomando ascoltando mentre aggiungi il dispositivo, poi segue i tasti che premi e può alzare e abbassare il downdraft, accendere l'aspirazione e sceglierne la velocità.\n\nLa cappa non comunica nulla, quindi Homey ne deduce lo stato dai comandi che invia e sente, e lo dice quando non lo conosce. Provata su un downdraft Wave 4650: abbinamento, salita, discesa, aspirazione e le sue quattro velocità funzionano. Che Homey segua i tasti del telecomando, e altri downdraft Airone con lo stesso telecomando, non sono ancora stati provati. Dalla versione 1.1.0 c'è anche un driver sperimentale per altre cappe: cappe Airone ed EICO con il telecomando con luce, on/off, +, − e timer (Homey impara ogni tasto) e cappe con un telecomando Elica o BSH SF01 (Elica, Airforce, Neff, Bosch, Siemens, alcune cappe Wave). Non sono ancora state provate su una cappa. L'app è indipendente e non è realizzata né supportata da Airone, Wave o EICO.\n",
+        "nl": "Bedien een Airone-downdraft met de afstandsbediening met 5 knoppen, ook verkocht door Wave, vanuit Homey via zijn eigen 433 MHz-radio. Homey leert de code van je afstandsbediening door te luisteren terwijl je het apparaat toevoegt, volgt daarna de knoppen die je indrukt en kan de downdraft omhoog en omlaag laten gaan, de afzuiging schakelen en de snelheid kiezen.\n\nDe kap meldt niets terug, dus Homey leidt de toestand af uit de commando's die hij verzendt en hoort, en zegt het als hij het niet weet. Getest op een Wave 4650-downdraft: koppelen, omhoog, omlaag, de afzuiging en de vier standen werken. Dat Homey de knoppen van de afstandsbediening volgt, en andere Airone-downdrafts met dezelfde afstandsbediening, zijn nog niet getest. Sinds 1.1.0 is er ook een experimentele driver voor andere kappen: Airone- en EICO-kappen met de afstandsbediening met licht, aan/uit, +, − en timer (Homey leert elke knop), en kappen met een Elica- of BSH SF01-afstandsbediening (Elica, Airforce, Neff, Bosch, Siemens, sommige Wave-kappen). Die zijn nog niet op een kap getest. De app is onafhankelijk en niet gemaakt of ondersteund door Airone, Wave of EICO.\n"
+      },
+      "description": {
+        "en": "Control your RF downdraft hood with Homey",
+        "nl": "Bedien je downdraft-afzuigkap met Homey",
+        "de": "Steuern Sie Ihre Downdraft-Dunstabzugshaube mit Homey",
+        "it": "Controlla la tua cappa downdraft con Homey",
+        "da": "Styr din downdraft-emhætte med Homey"
+      },
+      "category": "appliances",
+      "brandColor": "#8A724C",
+      "icon": "https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/assets/images/small.jpg",
+      "imageLarge": "https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/assets/images/large.jpg",
+      "drivers": [
+        {
+          "id": "downdraft",
+          "name": {
+            "en": "Downdraft",
+            "nl": "Downdraft",
+            "de": "Downdraft",
+            "it": "Downdraft",
+            "da": "Downdraft"
+          },
+          "class": "hood",
+          "capabilities": [
+            "onoff",
+            "fan_speed",
+            "airone_position",
+            "airone_state_source",
+            "airone_raise",
+            "airone_lower",
+            "airone_fan"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "title": {
+                "en": "Extraction",
+                "nl": "Afzuiging",
+                "de": "Absaugung",
+                "it": "Aspirazione",
+                "da": "Udsugning"
+              }
+            },
+            "fan_speed": {
+              "title": {
+                "en": "Extraction speed",
+                "nl": "Afzuigsnelheid",
+                "de": "Absaugstufe",
+                "it": "Velocità di aspirazione",
+                "da": "Udsugningshastighed"
+              },
+              "step": 0.25
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/drivers/downdraft/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/drivers/downdraft/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "rf433"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/drivers/downdraft/assets/icon.svg"
+        },
+        {
+          "id": "hood",
+          "name": {
+            "en": "Hood",
+            "nl": "Afzuigkap",
+            "de": "Dunstabzugshaube",
+            "it": "Cappa",
+            "da": "Emhætte"
+          },
+          "class": "hood",
+          "capabilities": [
+            "onoff",
+            "fan_speed",
+            "airone_light",
+            "airone_fan_up",
+            "airone_fan_down",
+            "airone_fan_off",
+            "airone_run_on",
+            "airone_interval",
+            "airone_timer",
+            "airone_state_source"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "title": {
+                "en": "Extraction",
+                "nl": "Afzuiging",
+                "de": "Absaugung",
+                "it": "Aspirazione",
+                "da": "Udsugning"
+              }
+            },
+            "fan_speed": {
+              "title": {
+                "en": "Extraction speed",
+                "nl": "Afzuigsnelheid",
+                "de": "Absaugstufe",
+                "it": "Velocità di aspirazione",
+                "da": "Udsugningshastighed"
+              },
+              "step": 0.25
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/drivers/hood/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/drivers/hood/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "rf433"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/drivers/hood/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "remote_button",
+            "title": {
+              "en": "A button on the remote was pressed",
+              "nl": "Een knop op de afstandsbediening is ingedrukt",
+              "de": "Eine Taste der Fernbedienung wurde gedrückt",
+              "it": "È stato premuto un tasto del telecomando",
+              "da": "En knap på fjernbetjeningen blev trykket"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "button",
+                "type": "string",
+                "title": {
+                  "en": "Button",
+                  "nl": "Knop",
+                  "de": "Taste",
+                  "it": "Tasto",
+                  "da": "Knap"
+                },
+                "example": {
+                  "en": "Raise",
+                  "nl": "Omhoog",
+                  "de": "Hochfahren",
+                  "it": "Alza",
+                  "da": "Kør op"
+                }
+              }
+            ]
+          },
+          {
+            "id": "position_changed",
+            "title": {
+              "en": "The downdraft position changed",
+              "nl": "De stand van de downdraft is veranderd",
+              "de": "Die Stellung des Downdrafts hat sich geändert",
+              "it": "La posizione del downdraft è cambiata",
+              "da": "Downdraftens stilling har ændret sig"
+            },
+            "hint": {
+              "en": "Inferred from the commands; the hood itself reports nothing.",
+              "nl": "Afgeleid uit de commando's; de kap meldt zelf niets.",
+              "de": "Aus den Befehlen abgeleitet; die Haube selbst meldet nichts.",
+              "it": "Dedotta dai comandi; la cappa non comunica nulla.",
+              "da": "Udledt af kommandoerne; emhætten melder ikke selv noget."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "position",
+                "type": "string",
+                "title": {
+                  "en": "Position",
+                  "nl": "Stand",
+                  "de": "Stellung",
+                  "it": "Posizione",
+                  "da": "Stilling"
+                },
+                "example": {
+                  "en": "Up",
+                  "nl": "Omhoog",
+                  "de": "Oben",
+                  "it": "Alzato",
+                  "da": "Oppe"
+                }
+              }
+            ]
+          },
+          {
+            "id": "state_unknown",
+            "title": {
+              "en": "The state became unknown",
+              "nl": "De toestand werd onbekend",
+              "de": "Der Zustand wurde unbekannt",
+              "it": "Lo stato è diventato sconosciuto",
+              "da": "Tilstanden blev ukendt"
+            },
+            "hint": {
+              "en": "For example after a second raise or lower while it was moving, which stops the downdraft.",
+              "nl": "Bijvoorbeeld na een tweede omhoog of omlaag tijdens het bewegen, wat de downdraft stopt.",
+              "de": "Zum Beispiel nach einem zweiten Hoch- oder Herunterfahren während der Bewegung, das den Downdraft anhält.",
+              "it": "Per esempio dopo un secondo alza o abbassa durante il movimento, che ferma il downdraft.",
+              "da": "For eksempel efter endnu et op eller ned under bevægelsen, som stopper downdraften."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ]
+          },
+          {
+            "id": "send_failed",
+            "title": {
+              "en": "Sending failed",
+              "nl": "Verzenden is mislukt",
+              "de": "Senden fehlgeschlagen",
+              "it": "Invio non riuscito",
+              "da": "Afsendelse mislykkedes"
+            },
+            "hint": {
+              "en": "Homey's radio could not send a signal to the hood. Nothing is sent again by itself.",
+              "nl": "De radio van Homey kon een signaal naar de kap niet verzenden. Er wordt niets vanzelf opnieuw verzonden.",
+              "de": "Das Funkmodul von Homey konnte ein Signal an die Haube nicht senden. Nichts wird von selbst erneut gesendet.",
+              "it": "La radio di Homey non è riuscita a inviare un segnale alla cappa. Nulla viene reinviato da solo.",
+              "da": "Homeys radio kunne ikke sende et signal til emhætten. Intet sendes igen af sig selv."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "reason",
+                "type": "string",
+                "title": {
+                  "en": "Reason",
+                  "nl": "Reden",
+                  "de": "Grund",
+                  "it": "Motivo",
+                  "da": "Årsag"
+                },
+                "example": {
+                  "en": "Radio busy",
+                  "nl": "Radio bezet",
+                  "de": "Funk belegt",
+                  "it": "Radio occupata",
+                  "da": "Radio optaget"
+                }
+              }
+            ]
+          },
+          {
+            "id": "hood_remote_button",
+            "title": {
+              "en": "A button on the remote was pressed",
+              "nl": "Een knop op de afstandsbediening is ingedrukt",
+              "de": "Eine Taste der Fernbedienung wurde gedrückt",
+              "it": "È stato premuto un tasto del telecomando",
+              "da": "En knap på fjernbetjeningen blev trykket"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "button",
+                "type": "string",
+                "title": {
+                  "en": "Button",
+                  "nl": "Knop",
+                  "de": "Taste",
+                  "it": "Tasto",
+                  "da": "Knap"
+                },
+                "example": {
+                  "en": "Light",
+                  "nl": "Licht",
+                  "de": "Licht",
+                  "it": "Luce",
+                  "da": "Lys"
+                }
+              }
+            ]
+          },
+          {
+            "id": "hood_send_failed",
+            "title": {
+              "en": "Sending failed",
+              "nl": "Verzenden is mislukt",
+              "de": "Senden fehlgeschlagen",
+              "it": "Invio non riuscito",
+              "da": "Afsendelse mislykkedes"
+            },
+            "hint": {
+              "en": "Homey's radio could not send a signal to the hood. Nothing is sent again by itself.",
+              "nl": "De radio van Homey kon een signaal naar de kap niet verzenden. Er wordt niets vanzelf opnieuw verzonden.",
+              "de": "Das Funkmodul von Homey konnte ein Signal an die Haube nicht senden. Nichts wird von selbst erneut gesendet.",
+              "it": "La radio di Homey non è riuscita a inviare un segnale alla cappa. Nulla viene reinviato da solo.",
+              "da": "Homeys radio kunne ikke sende et signal til emhætten. Intet sendes igen af sig selv."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "reason",
+                "type": "string",
+                "title": {
+                  "en": "Reason",
+                  "nl": "Reden",
+                  "de": "Grund",
+                  "it": "Motivo",
+                  "da": "Årsag"
+                },
+                "example": {
+                  "en": "Radio busy",
+                  "nl": "Radio bezet",
+                  "de": "Funk belegt",
+                  "it": "Radio occupata",
+                  "da": "Radio optaget"
+                }
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "position_is",
+            "title": {
+              "en": "The downdraft !{{is|is not}} in a position",
+              "nl": "De downdraft !{{staat|staat niet}} in een stand",
+              "de": "Der Downdraft !{{ist|ist nicht}} in einer Stellung",
+              "it": "Il downdraft !{{è|non è}} in una posizione",
+              "da": "Downdraften !{{er|er ikke}} i en stilling"
+            },
+            "titleFormatted": {
+              "en": "The downdraft !{{is|is not}} [[position]]",
+              "nl": "De downdraft !{{is|is niet}} [[position]]",
+              "de": "Der Downdraft !{{ist|ist nicht}} [[position]]",
+              "it": "Il downdraft !{{è|non è}} [[position]]",
+              "da": "Downdraften !{{er|er ikke}} [[position]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              },
+              {
+                "type": "dropdown",
+                "name": "position",
+                "title": {
+                  "en": "Position",
+                  "nl": "Stand",
+                  "de": "Stellung",
+                  "it": "Posizione",
+                  "da": "Stilling"
+                },
+                "values": [
+                  {
+                    "id": "up",
+                    "title": {
+                      "en": "up",
+                      "nl": "omhoog",
+                      "de": "oben",
+                      "it": "alzato",
+                      "da": "oppe"
+                    }
+                  },
+                  {
+                    "id": "down",
+                    "title": {
+                      "en": "down",
+                      "nl": "omlaag",
+                      "de": "unten",
+                      "it": "abbassato",
+                      "da": "nede"
+                    }
+                  },
+                  {
+                    "id": "moving",
+                    "title": {
+                      "en": "moving",
+                      "nl": "in beweging",
+                      "de": "in Bewegung",
+                      "it": "in movimento",
+                      "da": "i bevægelse"
+                    }
+                  },
+                  {
+                    "id": "unknown",
+                    "title": {
+                      "en": "unknown",
+                      "nl": "onbekend",
+                      "de": "unbekannt",
+                      "it": "sconosciuto",
+                      "da": "ukendt"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "state_known",
+            "title": {
+              "en": "The state !{{is|is not}} known",
+              "nl": "De toestand !{{is|is niet}} bekend",
+              "de": "Der Zustand !{{ist|ist nicht}} bekannt",
+              "it": "Lo stato !{{è|non è}} noto",
+              "da": "Tilstanden !{{er|er ikke}} kendt"
+            },
+            "hint": {
+              "en": "Known means inferred from commands since Homey started; the hood itself reports nothing.",
+              "nl": "Bekend betekent afgeleid uit commando's sinds Homey startte; de kap meldt zelf niets.",
+              "de": "Bekannt heißt aus Befehlen seit dem Start von Homey abgeleitet; die Haube selbst meldet nichts.",
+              "it": "Noto significa dedotto dai comandi dall'avvio di Homey; la cappa non comunica nulla.",
+              "da": "Kendt betyder udledt af kommandoer siden Homey startede; emhætten melder ikke selv noget."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ]
+          },
+          {
+            "id": "speed_is",
+            "title": {
+              "en": "The extraction speed !{{is|is not}} a speed",
+              "nl": "De afzuigsnelheid !{{is|is niet}} een stand",
+              "de": "Die Absaugstufe !{{ist|ist nicht}} eine Stufe",
+              "it": "La velocità di aspirazione !{{è|non è}} una velocità",
+              "da": "Udsugningshastigheden !{{er|er ikke}} et trin"
+            },
+            "titleFormatted": {
+              "en": "The extraction speed !{{is|is not}} [[speed]]",
+              "nl": "De afzuigsnelheid !{{is|is niet}} stand [[speed]]",
+              "de": "Die Absaugstufe !{{ist|ist nicht}} [[speed]]",
+              "it": "La velocità di aspirazione !{{è|non è}} [[speed]]",
+              "da": "Udsugningshastigheden !{{er|er ikke}} trin [[speed]]"
+            },
+            "hint": {
+              "en": "True only when the extraction runs and Homey knows the speed. The hood itself reports nothing.",
+              "nl": "Alleen waar als de afzuiging draait en Homey de stand kent. De kap meldt zelf niets.",
+              "de": "Nur wahr, wenn die Absaugung läuft und Homey die Stufe kennt. Die Haube selbst meldet nichts.",
+              "it": "Vero solo quando l'aspirazione è accesa e Homey conosce la velocità. La cappa non comunica nulla.",
+              "da": "Kun sandt, når udsugningen kører, og Homey kender trinnet. Emhætten melder ikke selv noget."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              },
+              {
+                "type": "dropdown",
+                "name": "speed",
+                "title": {
+                  "en": "Speed",
+                  "nl": "Stand",
+                  "de": "Stufe",
+                  "it": "Velocità",
+                  "da": "Trin"
+                },
+                "values": [
+                  {
+                    "id": "1",
+                    "title": {
+                      "en": "1",
+                      "nl": "1",
+                      "de": "1",
+                      "it": "1",
+                      "da": "1"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "title": {
+                      "en": "2",
+                      "nl": "2",
+                      "de": "2",
+                      "it": "2",
+                      "da": "2"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "title": {
+                      "en": "3",
+                      "nl": "3",
+                      "de": "3",
+                      "it": "3",
+                      "da": "3"
+                    }
+                  },
+                  {
+                    "id": "4",
+                    "title": {
+                      "en": "4 (intensive)",
+                      "nl": "4 (intensief)",
+                      "de": "4 (Intensivstufe)",
+                      "it": "4 (intensiva)",
+                      "da": "4 (intensiv)"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hood_light_is_on",
+            "title": {
+              "en": "The light !{{is|is not}} on",
+              "nl": "Het licht !{{is|is niet}} aan",
+              "de": "Das Licht !{{ist|ist nicht}} an",
+              "it": "La luce !{{è|non è}} accesa",
+              "da": "Lyset !{{er|er ikke}} tændt"
+            },
+            "hint": {
+              "en": "Inferred from the buttons Homey sent and heard; the hood itself reports nothing.",
+              "nl": "Afgeleid uit de knoppen die Homey verzond en hoorde; de kap meldt zelf niets.",
+              "de": "Aus den gesendeten und empfangenen Tasten abgeleitet; die Haube selbst meldet nichts.",
+              "it": "Dedotto dai tasti inviati e ricevuti da Homey; la cappa non comunica nulla.",
+              "da": "Udledt af de knapper, Homey sendte og hørte; emhætten melder ikke selv noget."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood"
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "raise",
+            "title": {
+              "en": "Raise the downdraft",
+              "nl": "Downdraft omhoog",
+              "de": "Downdraft hochfahren",
+              "it": "Alza il downdraft",
+              "da": "Kør downdraften op"
+            },
+            "hint": {
+              "en": "Only when 'Raise and lower from Flows' is on in the device settings.",
+              "nl": "Alleen als 'Omhoog en omlaag vanuit Flows' aan staat in de apparaatinstellingen.",
+              "de": "Nur wenn 'Hoch- und Herunterfahren aus Flows' in den Geräteeinstellungen an ist.",
+              "it": "Solo se 'Alzare e abbassare dai Flow' è attivo nelle impostazioni del dispositivo.",
+              "da": "Kun når 'Op og ned fra Flows' er slået til i enhedens indstillinger."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ]
+          },
+          {
+            "id": "lower",
+            "title": {
+              "en": "Lower the downdraft",
+              "nl": "Downdraft omlaag",
+              "de": "Downdraft herunterfahren",
+              "it": "Abbassa il downdraft",
+              "da": "Kør downdraften ned"
+            },
+            "hint": {
+              "en": "Only when 'Raise and lower from Flows' is on in the device settings. Lowering switches the extraction off.",
+              "nl": "Alleen als 'Omhoog en omlaag vanuit Flows' aan staat in de apparaatinstellingen. Omlaag zet de afzuiging uit.",
+              "de": "Nur wenn 'Hoch- und Herunterfahren aus Flows' in den Geräteeinstellungen an ist. Herunterfahren schaltet die Absaugung aus.",
+              "it": "Solo se 'Alzare e abbassare dai Flow' è attivo nelle impostazioni del dispositivo. Abbassare spegne l'aspirazione.",
+              "da": "Kun når 'Op og ned fra Flows' er slået til i enhedens indstillinger. Ned slukker udsugningen."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ]
+          },
+          {
+            "id": "toggle_motor",
+            "title": {
+              "en": "Switch extraction on or off",
+              "nl": "Afzuiging aan of uit",
+              "de": "Absaugung ein- oder ausschalten",
+              "it": "Accendi o spegni l'aspirazione",
+              "da": "Tænd eller sluk udsugningen"
+            },
+            "hint": {
+              "en": "Sends the fan button once, as on the remote; it works only with the downdraft up.",
+              "nl": "Stuurt de ventilatorknop één keer, zoals op de afstandsbediening; werkt alleen met de downdraft omhoog.",
+              "de": "Sendet die Lüftertaste einmal, wie auf der Fernbedienung; funktioniert nur mit hochgefahrenem Downdraft.",
+              "it": "Invia una volta il tasto ventola, come sul telecomando; funziona solo con il downdraft alzato.",
+              "da": "Sender blæserknappen én gang, som på fjernbetjeningen; virker kun med downdraften oppe."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ]
+          },
+          {
+            "id": "speed_up",
+            "title": {
+              "en": "One speed faster",
+              "nl": "Eén stand sneller",
+              "de": "Eine Stufe schneller",
+              "it": "Una velocità in più",
+              "da": "Ét trin hurtigere"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ]
+          },
+          {
+            "id": "speed_down",
+            "title": {
+              "en": "One speed slower",
+              "nl": "Eén stand langzamer",
+              "de": "Eine Stufe langsamer",
+              "it": "Una velocità in meno",
+              "da": "Ét trin langsommere"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              }
+            ]
+          },
+          {
+            "id": "set_speed",
+            "title": {
+              "en": "Set the extraction speed",
+              "nl": "Zet de afzuigsnelheid",
+              "de": "Absaugstufe einstellen",
+              "it": "Imposta la velocità di aspirazione",
+              "da": "Indstil udsugningshastigheden"
+            },
+            "titleFormatted": {
+              "en": "Set the extraction to speed [[speed]]",
+              "nl": "Zet de afzuiging op stand [[speed]]",
+              "de": "Absaugung auf Stufe [[speed]] stellen",
+              "it": "Imposta l'aspirazione alla velocità [[speed]]",
+              "da": "Sæt udsugningen på trin [[speed]]"
+            },
+            "hint": {
+              "en": "Speed 4 is the intensive speed: the hood drops back to 2 after five minutes. If Homey does not know whether the extraction runs, it presses the fan button once and then steps to this speed. Only with the downdraft up.",
+              "nl": "Stand 4 is de intensieve stand: de kap valt na vijf minuten terug naar 2. Weet Homey niet of de afzuiging draait, dan drukt hij één keer op de afzuigknop en stapt dan naar deze stand. Alleen met de downdraft omhoog.",
+              "de": "Stufe 4 ist die Intensivstufe: Die Haube schaltet nach fünf Minuten auf 2 zurück. Weiß Homey nicht, ob die Absaugung läuft, drückt Homey einmal die Lüftertaste und stellt dann diese Stufe ein. Nur mit hochgefahrenem Downdraft.",
+              "it": "La velocità 4 è quella intensiva: la cappa torna a 2 dopo cinque minuti. Se Homey non sa se l'aspirazione è accesa, preme una volta il tasto della ventola e poi passa a questa velocità. Solo con il downdraft alzato.",
+              "da": "Trin 4 er det intensive trin: emhætten går tilbage til 2 efter fem minutter. Ved Homey ikke, om udsugningen kører, trykker den én gang på blæserknappen og går så til dette trin. Kun med downdraften oppe."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=downdraft"
+              },
+              {
+                "type": "dropdown",
+                "name": "speed",
+                "title": {
+                  "en": "Speed",
+                  "nl": "Stand",
+                  "de": "Stufe",
+                  "it": "Velocità",
+                  "da": "Trin"
+                },
+                "values": [
+                  {
+                    "id": "1",
+                    "title": {
+                      "en": "1",
+                      "nl": "1",
+                      "de": "1",
+                      "it": "1",
+                      "da": "1"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "title": {
+                      "en": "2",
+                      "nl": "2",
+                      "de": "2",
+                      "it": "2",
+                      "da": "2"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "title": {
+                      "en": "3",
+                      "nl": "3",
+                      "de": "3",
+                      "it": "3",
+                      "da": "3"
+                    }
+                  },
+                  {
+                    "id": "4",
+                    "title": {
+                      "en": "4 (intensive)",
+                      "nl": "4 (intensief)",
+                      "de": "4 (Intensivstufe)",
+                      "it": "4 (intensiva)",
+                      "da": "4 (intensiv)"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hood_light_on",
+            "title": {
+              "en": "Switch the light on",
+              "nl": "Zet het licht aan",
+              "de": "Licht einschalten",
+              "it": "Accendi la luce",
+              "da": "Tænd lyset"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood"
+              }
+            ]
+          },
+          {
+            "id": "hood_light_off",
+            "title": {
+              "en": "Switch the light off",
+              "nl": "Zet het licht uit",
+              "de": "Licht ausschalten",
+              "it": "Spegni la luce",
+              "da": "Sluk lyset"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood"
+              }
+            ]
+          },
+          {
+            "id": "hood_fan_up",
+            "title": {
+              "en": "One step faster",
+              "nl": "Eén stand sneller",
+              "de": "Eine Stufe schneller",
+              "it": "Una velocità in più",
+              "da": "Ét trin hurtigere"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood&capabilities=airone_fan_up"
+              }
+            ]
+          },
+          {
+            "id": "hood_fan_down",
+            "title": {
+              "en": "One step slower",
+              "nl": "Eén stand langzamer",
+              "de": "Eine Stufe langsamer",
+              "it": "Una velocità in meno",
+              "da": "Ét trin langsommere"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood&capabilities=airone_fan_down"
+              }
+            ]
+          },
+          {
+            "id": "hood_fan_off",
+            "title": {
+              "en": "Switch the extraction off",
+              "nl": "Zet de afzuiging uit",
+              "de": "Absaugung ausschalten",
+              "it": "Spegni l'aspirazione",
+              "da": "Sluk udsugningen"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood&capabilities=airone_fan_off"
+              }
+            ]
+          },
+          {
+            "id": "hood_run_on",
+            "title": {
+              "en": "Start the run-on",
+              "nl": "Start het nalopen",
+              "de": "Nachlüften starten",
+              "it": "Avvia il funzionamento ritardato",
+              "da": "Start efterløb"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood&capabilities=airone_run_on"
+              }
+            ]
+          },
+          {
+            "id": "hood_interval",
+            "title": {
+              "en": "Start the interval",
+              "nl": "Start het interval",
+              "de": "Intervall starten",
+              "it": "Avvia l'intervallo",
+              "da": "Start interval"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood&capabilities=airone_interval"
+              }
+            ]
+          },
+          {
+            "id": "hood_timer",
+            "title": {
+              "en": "Start the 10-minute timer",
+              "nl": "Start de timer van 10 minuten",
+              "de": "10-Minuten-Timer starten",
+              "it": "Avvia il timer di 10 minuti",
+              "da": "Start 10-minutters timer"
+            },
+            "hint": {
+              "en": "The hood switches the extraction off after 10 minutes.",
+              "nl": "De kap zet de afzuiging na 10 minuten uit.",
+              "de": "Die Haube schaltet die Absaugung nach 10 Minuten aus.",
+              "it": "La cappa spegne l'aspirazione dopo 10 minuti.",
+              "da": "Emhætten slukker udsugningen efter 10 minutter."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood&capabilities=airone_timer"
+              }
+            ]
+          },
+          {
+            "id": "hood_set_speed",
+            "title": {
+              "en": "Set the extraction speed",
+              "nl": "Zet de afzuigsnelheid",
+              "de": "Absaugstufe einstellen",
+              "it": "Imposta la velocità di aspirazione",
+              "da": "Indstil udsugningshastigheden"
+            },
+            "titleFormatted": {
+              "en": "Set the extraction to speed [[speed]]",
+              "nl": "Zet de afzuiging op stand [[speed]]",
+              "de": "Absaugung auf Stufe [[speed]] stellen",
+              "it": "Imposta l'aspirazione alla velocità [[speed]]",
+              "da": "Sæt udsugningen på trin [[speed]]"
+            },
+            "hint": {
+              "en": "Speed 4 is the intensive speed: the hood drops back to 2 after five minutes.",
+              "nl": "Stand 4 is de intensieve stand: de kap valt na vijf minuten terug naar 2.",
+              "de": "Stufe 4 ist die Intensivstufe: Die Haube schaltet nach fünf Minuten auf 2 zurück.",
+              "it": "La velocità 4 è quella intensiva: la cappa torna a 2 dopo cinque minuti.",
+              "da": "Trin 4 er det intensive trin: emhætten går tilbage til 2 efter fem minutter."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=hood&capabilities=fan_speed"
+              },
+              {
+                "type": "dropdown",
+                "name": "speed",
+                "title": {
+                  "en": "Speed",
+                  "nl": "Stand",
+                  "de": "Stufe",
+                  "it": "Velocità",
+                  "da": "Trin"
+                },
+                "values": [
+                  {
+                    "id": "1",
+                    "title": {
+                      "en": "1",
+                      "nl": "1",
+                      "de": "1",
+                      "it": "1",
+                      "da": "1"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "title": {
+                      "en": "2",
+                      "nl": "2",
+                      "de": "2",
+                      "it": "2",
+                      "da": "2"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "title": {
+                      "en": "3",
+                      "nl": "3",
+                      "de": "3",
+                      "it": "3",
+                      "da": "3"
+                    }
+                  },
+                  {
+                    "id": "4",
+                    "title": {
+                      "en": "4 (intensive)",
+                      "nl": "4 (intensief)",
+                      "de": "4 (Intensivstufe)",
+                      "it": "4 (intensiva)",
+                      "da": "4 (intensiv)"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": null,
+      "state": "live",
+      "stateChangedAt": "2026-12-16T10:49:25.683Z",
+      "bugs": null,
+      "homepage": null,
+      "support": null,
+      "source": null,
+      "contributors": null,
+      "contributing": null,
+      "permissions": [
+        "homey:wireless:433"
+      ],
+      "apiScopes": null,
+      "changelog": {
+        "en": "Homey can now also reach the downdraft or hood through a Homey Bridge, including on Homey Pro mini and Homey Self-Hosted Server, which have no 433 MHz radio of their own. Not tested with a Bridge yet. The app now needs Homey 12.10.0 or newer.",
+        "nl": "Homey kan de downdraft of kap nu ook via een Homey Bridge bereiken, ook op Homey Pro mini en Homey Self-Hosted Server, die zelf geen 433 MHz-radio hebben. Nog niet getest met een Bridge. De app vraagt nu Homey 12.10.0 of nieuwer.",
+        "de": "Homey kann den Downdraft oder die Haube jetzt auch über eine Homey Bridge erreichen, auch auf Homey Pro mini und Homey Self-Hosted Server, die selbst kein 433-MHz-Funkmodul haben. Noch nicht mit einer Bridge getestet. Die App braucht jetzt Homey 12.10.0 oder neuer.",
+        "it": "Homey ora può raggiungere il downdraft o la cappa anche tramite un Homey Bridge, anche su Homey Pro mini e Homey Self-Hosted Server, che non hanno una radio a 433 MHz propria. Non ancora provato con un Bridge. L'app ora richiede Homey 12.10.0 o successivo.",
+        "da": "Homey kan nu også nå downdraften eller emhætten via en Homey Bridge, også på Homey Pro mini og Homey Self-Hosted Server, som ikke selv har en 433 MHz-radio. Endnu ikke testet med en Bridge. Appen kræver nu Homey 12.10.0 eller nyere."
+      },
+      "compatibility": ">=12.10.0",
+      "tags": {
+        "en": [
+          "extractor hood",
+          "downdraft",
+          "cooker hood",
+          "433 MHz",
+          "Airone",
+          "Wave",
+          "EICO"
+        ],
+        "nl": [
+          "afzuigkap",
+          "downdraft",
+          "kookplaat",
+          "433 MHz",
+          "Airone",
+          "Wave",
+          "EICO"
+        ],
+        "de": [
+          "Dunstabzugshaube",
+          "Downdraft",
+          "433 MHz",
+          "Airone",
+          "Wave",
+          "EICO"
+        ],
+        "it": [
+          "cappa",
+          "downdraft",
+          "433 MHz",
+          "Airone",
+          "Wave",
+          "EICO"
+        ],
+        "da": [
+          "emhætte",
+          "downdraft",
+          "433 MHz",
+          "Airone",
+          "Wave",
+          "EICO"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "1.1.2",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "6b131e107a55d7d559988ed3",
+      "type": "user",
+      "userId": "57fbcbffa2fb52157175c596",
+      "name": "Enrico van de Craats",
+      "verified": false
+    },
+    "communityTopicId": null
+  }
+]

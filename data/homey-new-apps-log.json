@@ -1,17 +1,5 @@
 [
   {
-    "appId": "com.simplepc.rointe",
-    "name": "Rointe",
-    "developerName": "Simon Salvin",
-    "developerId": "6acd2e5bbdc8421d78c61bff",
-    "version": "0.5.6",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-16T11:40:29.235Z",
-    "updatedAt": "2026-11-16T11:40:29.235Z",
-    "communityTopicId": 161240,
-    "discoveredAt": "2026-11-16T11:40:29.235Z"
-  },
-  {
     "appId": "no.salhus.foreldrestyring",
     "name": "TV Parental Control",
     "developerName": "Erik Salhus",
@@ -850,5 +838,29 @@
     "updatedAt": "2026-12-15T17:22:34.485Z",
     "communityTopicId": 162956,
     "discoveredAt": "2026-12-15T17:22:26.043Z"
+  },
+  {
+    "appId": "com.andresensoft.dailyrhythm",
+    "name": "Daily Rhythm",
+    "developerName": "Lars Andresen",
+    "developerId": "6ac0acc5bdc7ced970ff7032",
+    "version": "2.0.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-16T14:34:31.437Z",
+    "updatedAt": "2026-12-16T14:34:31.437Z",
+    "communityTopicId": 161782,
+    "discoveredAt": "2026-12-16T14:34:31.437Z"
+  },
+  {
+    "appId": "com.vandecraats.airone",
+    "name": "Airone, Wave & EICO",
+    "developerName": "Enrico van de Craats",
+    "developerId": "6b131e107a55d7d559988ed3",
+    "version": "1.1.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-16T14:34:31.437Z",
+    "updatedAt": "2026-12-16T14:34:31.437Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-16T14:34:31.437Z"
   }
 ]
