@@ -20975,5 +20975,27 @@
     "publishedAt": "2026-12-16T14:34:31.437Z",
     "updatedAt": "2026-12-16T14:34:31.437Z",
     "communityTopicId": null
+  },
+  {
+    "appId": "nl.tieleman.weatherlink",
+    "name": "Davis Vantage WeatherLink",
+    "developerName": "Mathijs Tieleman",
+    "developerId": "6aff5ef00e42e0aad4b2c75a",
+    "version": "0.2.10",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-16T20:30:58.890Z",
+    "updatedAt": "2026-12-16T20:30:58.890Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "se.andreas.hems",
+    "name": "HEMS",
+    "developerName": "PowerGravio -",
+    "developerId": "690a7cfaae1d27bf099ebff9",
+    "version": "2.0.142",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-16T20:30:59.355Z",
+    "updatedAt": "2026-12-16T20:30:59.355Z",
+    "communityTopicId": null
   }
 ]

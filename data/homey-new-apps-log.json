@@ -1,89 +1,5 @@
 [
   {
-    "appId": "no.salhus.foreldrestyring",
-    "name": "TV Parental Control",
-    "developerName": "Erik Salhus",
-    "developerId": "6ae78ebf5776bdf41f8a8143",
-    "version": "1.0.1",
-    "sourceRepository": "https://github.com/eriksalhus/foreldrestyring",
-    "publishedAt": "2026-11-16T19:56:10.997Z",
-    "updatedAt": "2026-11-16T19:56:10.997Z",
-    "communityTopicId": 161648,
-    "discoveredAt": "2026-11-16T19:56:10.996Z"
-  },
-  {
-    "appId": "com.simon.fuelpricesuk",
-    "name": "Fuel Prices UK",
-    "developerName": "Simon Salvin",
-    "developerId": "6acd2e5bbdc8421d78c61bff",
-    "version": "1.2.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-16T19:56:10.997Z",
-    "updatedAt": "2026-11-16T19:56:10.997Z",
-    "communityTopicId": 162054,
-    "discoveredAt": "2026-11-16T19:56:10.996Z"
-  },
-  {
-    "appId": "no.vaermeldingen",
-    "name": "Værmeldingen",
-    "developerName": "Thomas Jahnsen",
-    "developerId": "69c10924699c29709c9eecab",
-    "version": "1.4.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-16T19:56:10.997Z",
-    "updatedAt": "2026-11-16T19:56:10.997Z",
-    "communityTopicId": 161501,
-    "discoveredAt": "2026-11-16T19:56:10.996Z"
-  },
-  {
-    "appId": "com.roypedrinis.poolwise",
-    "name": "PoolWise",
-    "developerName": "Roy PEDRINIS",
-    "developerId": "6adbcbe447d7399db6cc41b2",
-    "version": "1.0.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-16T19:56:10.997Z",
-    "updatedAt": "2026-11-16T19:56:10.997Z",
-    "communityTopicId": 162164,
-    "discoveredAt": "2026-11-16T19:56:10.996Z"
-  },
-  {
-    "appId": "com.roypedrinis.airwise",
-    "name": "AirWise",
-    "developerName": "Roy PEDRINIS",
-    "developerId": "6adbcbe447d7399db6cc41b2",
-    "version": "1.6.1",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-16T19:56:10.997Z",
-    "updatedAt": "2026-11-16T19:56:10.997Z",
-    "communityTopicId": 162170,
-    "discoveredAt": "2026-11-16T19:56:10.996Z"
-  },
-  {
-    "appId": "com.roue.frameo",
-    "name": "Frameo",
-    "developerName": "Vincent Roué",
-    "developerId": "69c6883d699c29709ca09066",
-    "version": "0.14.1",
-    "sourceRepository": "https://github.com/vincent-roue/com.roue.frameo/tree/v0.14.1",
-    "publishedAt": "2026-11-16T19:56:10.997Z",
-    "updatedAt": "2026-11-16T19:56:10.997Z",
-    "communityTopicId": 161844,
-    "discoveredAt": "2026-11-16T19:56:10.996Z"
-  },
-  {
-    "appId": "com.wolf.smartset",
-    "name": "Wolf SmartSet",
-    "developerName": "Henri Apperloo",
-    "developerId": "69b30019af832c1e463170e2",
-    "version": "1.0.2",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-16T19:56:10.997Z",
-    "updatedAt": "2026-11-16T19:56:10.997Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-16T19:56:10.996Z"
-  },
-  {
     "appId": "com.sensy-one",
     "name": "SENSY-ONE",
     "developerName": "SENSY-ONE",
@@ -862,5 +778,29 @@
     "updatedAt": "2026-12-16T14:34:31.437Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-16T14:34:31.437Z"
+  },
+  {
+    "appId": "nl.tieleman.weatherlink",
+    "name": "Davis Vantage WeatherLink",
+    "developerName": "Mathijs Tieleman",
+    "developerId": "6aff5ef00e42e0aad4b2c75a",
+    "version": "0.2.10",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-16T20:30:58.890Z",
+    "updatedAt": "2026-12-16T20:30:58.890Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-16T20:30:58.890Z"
+  },
+  {
+    "appId": "se.andreas.hems",
+    "name": "HEMS",
+    "developerName": "PowerGravio -",
+    "developerId": "690a7cfaae1d27bf099ebff9",
+    "version": "2.0.142",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-16T20:30:59.355Z",
+    "updatedAt": "2026-12-16T20:30:59.355Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-16T20:30:58.890Z"
   }
 ]
