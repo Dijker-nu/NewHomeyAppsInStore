@@ -20997,5 +20997,16 @@
     "publishedAt": "2026-12-16T20:30:59.355Z",
     "updatedAt": "2026-12-16T20:30:59.355Z",
     "communityTopicId": null
+  },
+  {
+    "appId": "il.co.switcher.home",
+    "name": "Switcher Home",
+    "developerName": "Idan Bush",
+    "developerId": "69a8814aaf832c1e4629fcce",
+    "version": "0.4.0",
+    "sourceRepository": "https://github.com/TheBlackBush/switcher-homey-app",
+    "publishedAt": "2026-12-17T10:39:56.136Z",
+    "updatedAt": "2026-12-17T10:39:56.136Z",
+    "communityTopicId": 160624
   }
 ]

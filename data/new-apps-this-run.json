@@ -1,1 +1,982 @@
-[]
+[
+  {
+    "id": "il.co.switcher.home",
+    "rating": null,
+    "liveBuild": {
+      "id": 10,
+      "name": {
+        "en": "Switcher Home"
+      },
+      "version": "0.4.0",
+      "readme": {
+        "en": "Switcher devices keep the home running in the background: the water heater is hot before the morning shower, the shutters close when the sun gets strong, the air conditioner cools the bedroom before bedtime, and the lights follow the routine of the house. This app brings them into Homey over the local network, so they respond instantly and keep working even when the internet is down.\n\nCombine them with everything else in your home. Heat the water when solar production peaks or when someone leaves work, close the shutters when the temperature rises, and get a notification when the boiler timer is about to run out.\n"
+      },
+      "description": {
+        "en": "Hot water, shutters, lights and air, ready when you are"
+      },
+      "category": "appliances",
+      "brandColor": "#FF5A41",
+      "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/assets/images/large.png",
+      "drivers": [
+        {
+          "id": "bath_heater",
+          "name": {
+            "en": "Bath Heater"
+          },
+          "class": "heater",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "measure_power",
+            "meter_power",
+            "measure_current",
+            "remaining_time"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "duration": true
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/bath_heater/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/bath_heater/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/bath_heater/assets/icon.svg"
+        },
+        {
+          "id": "boiler_s216",
+          "name": {
+            "en": "Boiler S216"
+          },
+          "class": "waterheater",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "measure_power",
+            "meter_power",
+            "measure_current",
+            "remaining_time"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "duration": true
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/boiler_s216/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/boiler_s216/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/boiler_s216/assets/icon.svg"
+        },
+        {
+          "id": "breeze",
+          "name": {
+            "en": "Breeze"
+          },
+          "class": "airconditioning",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "remaining_time",
+            "target_temperature",
+            "measure_temperature",
+            "thermostat_mode",
+            "fan_mode",
+            "oscillating"
+          ],
+          "capabilitiesOptions": {
+            "thermostat_mode": {
+              "title": {
+                "en": "Mode"
+              },
+              "values": [
+                {
+                  "id": "auto",
+                  "title": {
+                    "en": "Auto"
+                  }
+                },
+                {
+                  "id": "cool",
+                  "title": {
+                    "en": "Cool"
+                  }
+                },
+                {
+                  "id": "heat",
+                  "title": {
+                    "en": "Heat"
+                  }
+                },
+                {
+                  "id": "dry",
+                  "title": {
+                    "en": "Dry"
+                  }
+                },
+                {
+                  "id": "fan",
+                  "title": {
+                    "en": "Fan"
+                  }
+                }
+              ]
+            },
+            "target_temperature": {
+              "min": 16,
+              "max": 30,
+              "step": 1,
+              "decimals": 0
+            },
+            "measure_temperature": {
+              "title": {
+                "en": "Room temperature"
+              }
+            },
+            "fan_mode": {
+              "title": {
+                "en": "Fan speed"
+              },
+              "values": [
+                {
+                  "id": "auto",
+                  "title": {
+                    "en": "Auto"
+                  }
+                },
+                {
+                  "id": "low",
+                  "title": {
+                    "en": "Low"
+                  }
+                },
+                {
+                  "id": "medium",
+                  "title": {
+                    "en": "Medium"
+                  }
+                },
+                {
+                  "id": "high",
+                  "title": {
+                    "en": "High"
+                  }
+                }
+              ]
+            },
+            "oscillating": {
+              "title": {
+                "en": "Swing"
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/breeze/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/breeze/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/breeze/assets/icon.svg"
+        },
+        {
+          "id": "light_sl01",
+          "name": {
+            "en": "Light SL01"
+          },
+          "class": "light",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "remaining_time"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl01/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl01/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl01/assets/icon.svg"
+        },
+        {
+          "id": "light_sl01_mini",
+          "name": {
+            "en": "Light SL Mini 01"
+          },
+          "class": "light",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "remaining_time"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl01_mini/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl01_mini/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl01_mini/assets/icon.svg"
+        },
+        {
+          "id": "light_sl02",
+          "name": {
+            "en": "Light SL02"
+          },
+          "class": "light",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "remaining_time"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl02/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl02/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl02/assets/icon.svg"
+        },
+        {
+          "id": "light_sl02_mini",
+          "name": {
+            "en": "Light SL Mini 02"
+          },
+          "class": "light",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "remaining_time"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl02_mini/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl02_mini/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl02_mini/assets/icon.svg"
+        },
+        {
+          "id": "light_sl03",
+          "name": {
+            "en": "Light SL03"
+          },
+          "class": "light",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "remaining_time"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl03/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl03/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/light_sl03/assets/icon.svg"
+        },
+        {
+          "id": "long",
+          "name": {
+            "en": "Long"
+          },
+          "class": "waterheater",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "measure_power",
+            "meter_power",
+            "measure_current",
+            "remaining_time"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "duration": true
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/long/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/long/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/long/assets/icon.svg"
+        },
+        {
+          "id": "mini",
+          "name": {
+            "en": "Mini"
+          },
+          "class": "waterheater",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "measure_power",
+            "meter_power",
+            "measure_current",
+            "remaining_time"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "duration": true
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/mini/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/mini/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/mini/assets/icon.svg"
+        },
+        {
+          "id": "runner",
+          "name": {
+            "en": "Runner"
+          },
+          "class": "shutterblinds",
+          "capabilities": [
+            "windowcoverings_set",
+            "windowcoverings_state",
+            "child_lock"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner/assets/icon.svg"
+        },
+        {
+          "id": "runner_55",
+          "name": {
+            "en": "Runner 55"
+          },
+          "class": "shutterblinds",
+          "capabilities": [
+            "windowcoverings_set",
+            "windowcoverings_state",
+            "child_lock"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner_55/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner_55/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner_55/assets/icon.svg"
+        },
+        {
+          "id": "runner_s11",
+          "name": {
+            "en": "Runner S11"
+          },
+          "class": "light",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "remaining_time",
+            "windowcoverings_set",
+            "windowcoverings_state",
+            "child_lock"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner_s11/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner_s11/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner_s11/assets/icon.svg"
+        },
+        {
+          "id": "runner_s12",
+          "name": {
+            "en": "Runner S12"
+          },
+          "class": "light",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "remaining_time",
+            "windowcoverings_set",
+            "windowcoverings_state",
+            "child_lock"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner_s12/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner_s12/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/runner_s12/assets/icon.svg"
+        },
+        {
+          "id": "smart_plug",
+          "name": {
+            "en": "Smart Plug"
+          },
+          "class": "socket",
+          "capabilities": [
+            "onoff",
+            "measure_power",
+            "meter_power",
+            "measure_current"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "duration": true
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/smart_plug/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/smart_plug/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/smart_plug/assets/icon.svg"
+        },
+        {
+          "id": "touch",
+          "name": {
+            "en": "Touch"
+          },
+          "class": "waterheater",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "measure_power",
+            "meter_power",
+            "measure_current",
+            "remaining_time"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "duration": true
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/touch/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/touch/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/touch/assets/icon.svg"
+        },
+        {
+          "id": "v2",
+          "name": {
+            "en": "V2"
+          },
+          "class": "waterheater",
+          "capabilities": [
+            "onoff",
+            "timer",
+            "measure_power",
+            "meter_power",
+            "measure_current",
+            "remaining_time"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "duration": true
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/v2/assets/images/small.jpg",
+          "imageLarge": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/v2/assets/images/large.jpg",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/drivers/v2/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "time_left_changed",
+            "title": {
+              "en": "Time left changed"
+            },
+            "titleFormatted": {
+              "en": "Time left on [[device]] changed"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "capabilities=remaining_time"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "minutes",
+                "type": "number",
+                "title": {
+                  "en": "Minutes left"
+                },
+                "example": 25
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "child_lock_on",
+            "title": {
+              "en": "Child lock !{{is|isn't}} on"
+            },
+            "titleFormatted": {
+              "en": "Child lock of [[device]] !{{is|isn't}} on"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "capabilities=child_lock"
+              }
+            ]
+          },
+          {
+            "id": "timer_running",
+            "title": {
+              "en": "Timer !{{is|isn't}} running"
+            },
+            "titleFormatted": {
+              "en": "Timer of [[device]] !{{is|isn't}} running"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "capabilities=remaining_time"
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "correct_ac_state",
+            "title": {
+              "en": "Correct the known AC state"
+            },
+            "titleFormatted": {
+              "en": "The air conditioner is [[power]] in [[mode]] mode at [[temperature]] °C"
+            },
+            "hint": {
+              "en": "Use this after the air conditioner was changed with its own remote. Nothing is sent to the air conditioner."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=breeze"
+              },
+              {
+                "type": "dropdown",
+                "name": "power",
+                "title": {
+                  "en": "Power"
+                },
+                "values": [
+                  {
+                    "id": "on",
+                    "label": {
+                      "en": "on"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "label": {
+                      "en": "off"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "dropdown",
+                "name": "mode",
+                "title": {
+                  "en": "Mode"
+                },
+                "values": [
+                  {
+                    "id": "auto",
+                    "label": {
+                      "en": "auto"
+                    }
+                  },
+                  {
+                    "id": "cool",
+                    "label": {
+                      "en": "cool"
+                    }
+                  },
+                  {
+                    "id": "heat",
+                    "label": {
+                      "en": "heat"
+                    }
+                  },
+                  {
+                    "id": "dry",
+                    "label": {
+                      "en": "dry"
+                    }
+                  },
+                  {
+                    "id": "fan",
+                    "label": {
+                      "en": "fan"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "number",
+                "name": "temperature",
+                "title": {
+                  "en": "Temperature"
+                },
+                "placeholder": {
+                  "en": "24"
+                },
+                "min": 16,
+                "max": 32,
+                "step": 1
+              }
+            ]
+          },
+          {
+            "id": "set_ac",
+            "title": {
+              "en": "Set the air conditioner"
+            },
+            "titleFormatted": {
+              "en": "Turn on in [[mode]] mode at [[temperature]] °C, fan [[fan]], swing [[swing]]"
+            },
+            "hint": {
+              "en": "Sends the whole setting to the air conditioner in one command."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=breeze"
+              },
+              {
+                "type": "dropdown",
+                "name": "mode",
+                "title": {
+                  "en": "Mode"
+                },
+                "values": [
+                  {
+                    "id": "auto",
+                    "label": {
+                      "en": "auto"
+                    }
+                  },
+                  {
+                    "id": "cool",
+                    "label": {
+                      "en": "cool"
+                    }
+                  },
+                  {
+                    "id": "heat",
+                    "label": {
+                      "en": "heat"
+                    }
+                  },
+                  {
+                    "id": "dry",
+                    "label": {
+                      "en": "dry"
+                    }
+                  },
+                  {
+                    "id": "fan",
+                    "label": {
+                      "en": "fan"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "number",
+                "name": "temperature",
+                "title": {
+                  "en": "Temperature"
+                },
+                "placeholder": {
+                  "en": "24"
+                },
+                "min": 16,
+                "max": 32,
+                "step": 1
+              },
+              {
+                "type": "dropdown",
+                "name": "fan",
+                "title": {
+                  "en": "Fan speed"
+                },
+                "values": [
+                  {
+                    "id": "auto",
+                    "label": {
+                      "en": "auto"
+                    }
+                  },
+                  {
+                    "id": "low",
+                    "label": {
+                      "en": "low"
+                    }
+                  },
+                  {
+                    "id": "medium",
+                    "label": {
+                      "en": "medium"
+                    }
+                  },
+                  {
+                    "id": "high",
+                    "label": {
+                      "en": "high"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "dropdown",
+                "name": "swing",
+                "title": {
+                  "en": "Swing"
+                },
+                "values": [
+                  {
+                    "id": "on",
+                    "label": {
+                      "en": "on"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "label": {
+                      "en": "off"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_auto_shutdown",
+            "title": {
+              "en": "Set auto shutdown"
+            },
+            "titleFormatted": {
+              "en": "Set auto shutdown to [[hours]] h [[minutes]] min"
+            },
+            "hint": {
+              "en": "The device turns itself off after this time whenever it is switched on without a timer. For lights and the Breeze, the auto shutdown is turned off in the device settings with 0:00."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=v2|touch|mini|long|light_sl01|light_sl01_mini|light_sl02|light_sl02_mini|light_sl03|runner_s11|runner_s12|breeze&capabilities=onoff"
+              },
+              {
+                "type": "number",
+                "name": "hours",
+                "title": {
+                  "en": "Hours"
+                },
+                "placeholder": {
+                  "en": "1"
+                },
+                "min": 1,
+                "max": 23,
+                "step": 1
+              },
+              {
+                "type": "number",
+                "name": "minutes",
+                "title": {
+                  "en": "Minutes"
+                },
+                "placeholder": {
+                  "en": "30"
+                },
+                "min": 0,
+                "max": 59,
+                "step": 1
+              }
+            ]
+          },
+          {
+            "id": "set_child_lock",
+            "title": {
+              "en": "Set child lock"
+            },
+            "titleFormatted": {
+              "en": "Turn child lock of [[device]] [[state]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "capabilities=child_lock"
+              },
+              {
+                "type": "dropdown",
+                "name": "state",
+                "title": {
+                  "en": "State"
+                },
+                "values": [
+                  {
+                    "id": "on",
+                    "label": {
+                      "en": "on"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "label": {
+                      "en": "off"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "turn_on_for",
+            "title": {
+              "en": "Turn on for a set time"
+            },
+            "titleFormatted": {
+              "en": "Turn on [[device]] for [[minutes]] minutes"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "capabilities=remaining_time"
+              },
+              {
+                "type": "number",
+                "name": "minutes",
+                "title": {
+                  "en": "Minutes"
+                },
+                "placeholder": {
+                  "en": "30"
+                },
+                "min": 1,
+                "max": 1439,
+                "step": 1
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": 160624,
+      "state": "live",
+      "stateChangedAt": "2026-12-17T10:31:20.209Z",
+      "bugs": "https://github.com/TheBlackBush/homey-apps-support/issues",
+      "homepage": "https://github.com/TheBlackBush/homey-apps-support",
+      "support": "https://github.com/TheBlackBush/homey-apps-support/wiki/Switcher",
+      "source": "https://github.com/TheBlackBush/switcher-homey-app",
+      "contributors": {
+        "developers": [
+          {
+            "name": "Tomer Figenblat (aioswitcher)"
+          },
+          {
+            "name": "Nitay Ben-Zvi (switcher-js)"
+          }
+        ],
+        "translators": []
+      },
+      "contributing": {
+        "donate": {
+          "paypal": {
+            "username": "idanbush"
+          }
+        }
+      },
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "The app is now called Switcher Home. Lights and the Breeze get a timer, time left and an auto shutdown setting, as in the Switcher app. Water heaters, the Bath Heater and the Smart Plug show their current in amperes, the same as in the Switcher app."
+      },
+      "compatibility": ">=12.9.0",
+      "tags": null,
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "0.4.0",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "69a8814aaf832c1e4629fcce",
+      "type": "user",
+      "userId": "5a7021942d37656f41dab4e1",
+      "name": "Idan Bush",
+      "verified": false
+    },
+    "communityTopicId": 160624
+  }
+]
