@@ -3372,6 +3372,12 @@
     "forumUsername": null
   },
   {
+    "developerId": "6aff5ef00e42e0aad4b2c75a",
+    "developerName": "Mathijs Tieleman",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "5dcaba8e1c90c866f9364e65",
     "developerName": "Matjaž Lipuš",
     "forumUserID": null,
@@ -4148,8 +4154,8 @@
   {
     "developerId": "61a5101604c76f49f59d7496",
     "developerName": "Peter Szabo",
-    "forumUserID": null,
-    "forumUsername": null
+    "forumUserID": 20436,
+    "forumUsername": "szuperp"
   },
   {
     "developerId": "69c2638d699c29709c9f5cdf",
