@@ -21008,5 +21008,104 @@
     "publishedAt": "2026-12-17T10:39:56.136Z",
     "updatedAt": "2026-12-17T10:39:56.136Z",
     "communityTopicId": 160624
+  },
+  {
+    "appId": "io.github.marlark.melpump",
+    "name": "MelPump",
+    "developerName": "Ted Dÿring",
+    "developerId": "6ae8f9045776bdf41f8ad36e",
+    "version": "1.3.0",
+    "sourceRepository": "https://github.com/Marlark/melpump-homey",
+    "publishedAt": "2026-12-17T17:24:17.170Z",
+    "updatedAt": "2026-12-17T17:24:17.170Z",
+    "communityTopicId": 161700
+  },
+  {
+    "appId": "fr.cpistre.freeboxplan",
+    "name": "FreeboxPlan",
+    "developerName": "Christophe Pistre",
+    "developerId": "6af970c60f89e422d5f65196",
+    "version": "0.3.0",
+    "sourceRepository": "https://github.com/chrisdecagnes/FreeboxPlan",
+    "publishedAt": "2026-12-17T17:24:17.170Z",
+    "updatedAt": "2026-12-17T17:24:17.170Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "nl.kefje00.4heat",
+    "name": "4HEAT Pellet Stove",
+    "developerName": "Kevin Vullings",
+    "developerId": "6b0dacf57a55d7d55996e5d1",
+    "version": "3.0.16",
+    "sourceRepository": "https://github.com/Vullings/nl.kefje00.4heat",
+    "publishedAt": "2026-12-17T17:24:18.181Z",
+    "updatedAt": "2026-12-17T17:24:18.181Z",
+    "communityTopicId": 162929
+  },
+  {
+    "appId": "be.ezvizcommunity",
+    "name": "EZVIZ",
+    "developerName": "Danny van Soerland",
+    "developerId": "69cc140b699c29709ca3a1dc",
+    "version": "1.4.4",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-17T17:24:18.181Z",
+    "updatedAt": "2026-12-17T17:24:18.181Z",
+    "communityTopicId": 163095
+  },
+  {
+    "appId": "com.losslessradio",
+    "name": "Lossless Radio",
+    "developerName": "Lennart den Bakker",
+    "developerId": "6b168c757a55d7d559999f0a",
+    "version": "1.0.20",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-17T17:24:18.181Z",
+    "updatedAt": "2026-12-17T17:24:18.181Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.rickd.lucanderfbridge",
+    "name": "Lucande RF Bridge",
+    "developerName": "Richard Dubs",
+    "developerId": "6a63505128cddd02f8f07066",
+    "version": "1.0.3",
+    "sourceRepository": "https://github.com/RickD-CH/com.rickd.lucanderfbridge",
+    "publishedAt": "2026-12-17T17:24:18.783Z",
+    "updatedAt": "2026-12-17T17:24:18.783Z",
+    "communityTopicId": 163138
+  },
+  {
+    "appId": "nl.xenon62.ekey",
+    "name": "ekey bionyx",
+    "developerName": "Paul Persoon-van Klooster",
+    "developerId": "6b0a74dd7a55d7d559961310",
+    "version": "1.2.0",
+    "sourceRepository": "https://github.com/XeNoN6211/homey-ekey-bionyx",
+    "publishedAt": "2026-12-17T17:24:18.783Z",
+    "updatedAt": "2026-12-17T17:24:18.783Z",
+    "communityTopicId": 163191
+  },
+  {
+    "appId": "com.dezware.ziggo-monitor",
+    "name": "Ziggo Monitor",
+    "developerName": "dez ware",
+    "developerId": "6a5240abce38f245588dd30d",
+    "version": "0.7.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-17T17:24:18.783Z",
+    "updatedAt": "2026-12-17T17:24:18.783Z",
+    "communityTopicId": 162728
+  },
+  {
+    "appId": "com.onetvconnect.onetv",
+    "name": "OneTV Connect",
+    "developerName": "Jonathan Munier",
+    "developerId": "6b184f171626d9b64b6f6902",
+    "version": "1.0.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-17T17:24:18.783Z",
+    "updatedAt": "2026-12-17T17:24:18.783Z",
+    "communityTopicId": null
   }
 ]
