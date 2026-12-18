@@ -922,5 +922,29 @@
     "updatedAt": "2026-12-17T17:24:18.783Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-17T17:24:17.169Z"
+  },
+  {
+    "appId": "com.ceedee.dahuanvr",
+    "name": "Dahua",
+    "developerName": "Dawid Stryjewski",
+    "developerId": "6b0209427a55d7d559939cf9",
+    "version": "1.0.7",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-18T17:00:19.229Z",
+    "updatedAt": "2026-12-18T17:00:19.229Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-18T17:00:19.228Z"
+  },
+  {
+    "appId": "com.philips.homeid",
+    "name": "Philips HomeID",
+    "developerName": "Uğur BENEK",
+    "developerId": "697f46341aed127334df8978",
+    "version": "1.0.13",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-18T17:00:20.167Z",
+    "updatedAt": "2026-12-18T17:00:20.167Z",
+    "communityTopicId": 160059,
+    "discoveredAt": "2026-12-18T17:00:19.228Z"
   }
 ]
