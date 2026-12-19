@@ -3238,10 +3238,10 @@
     "name": "Denon HEOS",
     "developerName": "Athom B.V.",
     "developerId": "6a84336d4430c25338c20073",
-    "version": "2.2.6",
+    "version": "2.2.7",
     "sourceRepository": "",
     "publishedAt": "2019-11-12T14:06:20.550Z",
-    "updatedAt": "2026-04-21T14:04:31.867Z",
+    "updatedAt": "2026-12-19T09:24:49.816Z",
     "communityTopicId": null
   },
   {
@@ -5668,11 +5668,11 @@
     "appId": "com.jasco",
     "name": "GE Enbrighten",
     "developerName": "Jasco Products LLC",
-    "developerId": "615d841bf46a45e2e3b6bb0b",
+    "developerId": "6b25411b478a4f657c267c33",
     "version": "2.7.3",
     "sourceRepository": "",
     "publishedAt": "2021-10-06T11:10:20.047Z",
-    "updatedAt": "2025-10-10T09:02:38.327Z",
+    "updatedAt": "2026-12-19T09:24:49.817Z",
     "communityTopicId": 143575
   },
   {
@@ -11026,10 +11026,10 @@
     "name": "APsystems Solar Panels",
     "developerName": "Dick Juffermans",
     "developerId": "6833063f05693ceb74a95346",
-    "version": "1.5.0",
+    "version": "1.5.1",
     "sourceRepository": "https://github.com/Dickje/APS",
     "publishedAt": "2025-05-25T12:05:13.517Z",
-    "updatedAt": "2026-12-18T09:50:12.203Z",
+    "updatedAt": "2026-12-19T09:24:49.817Z",
     "communityTopicId": 74759
   },
   {
@@ -11928,10 +11928,10 @@
     "name": "ClimateControl",
     "developerName": "Sebastiaan Tammer",
     "developerId": "68f222d290cb8c20ed168a6b",
-    "version": "0.13.5",
+    "version": "0.13.7",
     "sourceRepository": "https://github.com/tammert/net.protoart.clima",
     "publishedAt": "2025-10-17T11:07:47.370Z",
-    "updatedAt": "2026-12-18T09:50:12.204Z",
+    "updatedAt": "2026-12-19T09:24:49.818Z",
     "communityTopicId": 145121
   },
   {
@@ -12390,10 +12390,10 @@
     "name": "WarmteWizard",
     "developerName": "Warmte Wizard",
     "developerId": "68ed4f8b78936837cbe81bee",
-    "version": "1.2.14",
+    "version": "1.2.16",
     "sourceRepository": "",
     "publishedAt": "2025-12-11T00:56:34.461Z",
-    "updatedAt": "2026-12-10T18:32:13.541Z",
+    "updatedAt": "2026-12-19T09:24:49.818Z",
     "communityTopicId": null
   },
   {
@@ -15943,10 +15943,10 @@
     "name": "MCP AI Bridge",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "6.3.52",
+    "version": "6.3.55",
     "sourceRepository": "",
     "publishedAt": "2026-05-26T17:17:27.891Z",
-    "updatedAt": "2026-12-18T09:50:12.205Z",
+    "updatedAt": "2026-12-19T09:24:49.818Z",
     "communityTopicId": null
   },
   {
@@ -16262,10 +16262,10 @@
     "name": "Salus Controls",
     "developerName": "Justin Zarb",
     "developerId": "6a35d775cafd650bab526624",
-    "version": "1.2.19",
+    "version": "1.2.20",
     "sourceRepository": "",
     "publishedAt": "2026-06-20T20:51:39.627Z",
-    "updatedAt": "2026-12-09T16:58:49.081Z",
+    "updatedAt": "2026-12-19T09:24:49.818Z",
     "communityTopicId": null
   },
   {
@@ -16911,10 +16911,10 @@
     "name": "Device Watchdog",
     "developerName": "Richard Dubs",
     "developerId": "6a63505128cddd02f8f07066",
-    "version": "1.9.64",
+    "version": "1.9.65",
     "sourceRepository": "https://github.com/RickD-CH/com.rickd.devicewatchdog",
     "publishedAt": "2026-07-24T11:45:21.817Z",
-    "updatedAt": "2026-12-10T18:32:13.541Z",
+    "updatedAt": "2026-12-19T09:24:49.818Z",
     "communityTopicId": 157537
   },
   {
@@ -19232,10 +19232,10 @@
     "name": "PV Forecast",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "2.10.10",
+    "version": "2.10.12",
     "sourceRepository": "",
     "publishedAt": "2026-10-14T16:05:13.081Z",
-    "updatedAt": "2026-12-18T09:50:12.205Z",
+    "updatedAt": "2026-12-19T09:24:49.819Z",
     "communityTopicId": 160366
   },
   {
@@ -21116,8 +21116,8 @@
     "version": "1.0.7",
     "sourceRepository": "",
     "publishedAt": "2026-12-18T17:00:19.229Z",
-    "updatedAt": "2026-12-18T17:00:19.229Z",
-    "communityTopicId": null
+    "updatedAt": "2026-12-19T09:24:49.820Z",
+    "communityTopicId": 162838
   },
   {
     "appId": "com.philips.homeid",

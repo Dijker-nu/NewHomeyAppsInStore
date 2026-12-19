@@ -1010,8 +1010,8 @@
   {
     "developerId": "6b0209427a55d7d559939cf9",
     "developerName": "Dawid Stryjewski",
-    "forumUserID": null,
-    "forumUsername": null
+    "forumUserID": 66583,
+    "forumUsername": "ceedee"
   },
   {
     "developerId": "69eb4cdc384eb48fac0e5b28",
@@ -2263,6 +2263,12 @@
   },
   {
     "developerId": "615d841bf46a45e2e3b6bb0b",
+    "developerName": "Jasco Products LLC",
+    "forumUserID": 17660,
+    "forumUsername": "drenso"
+  },
+  {
+    "developerId": "6b25411b478a4f657c267c33",
     "developerName": "Jasco Products LLC",
     "forumUserID": 17660,
     "forumUsername": "drenso"
