@@ -21129,5 +21129,16 @@
     "publishedAt": "2026-12-18T17:00:20.167Z",
     "updatedAt": "2026-12-20T09:32:44.636Z",
     "communityTopicId": 160059
+  },
+  {
+    "appId": "fr.sncf.trains",
+    "name": "SNCF Trains",
+    "developerName": "Pierre Verron",
+    "developerId": "65044d4d6d8019ba165e62a1",
+    "version": "2.3.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-20T16:27:27.016Z",
+    "updatedAt": "2026-12-20T16:27:27.016Z",
+    "communityTopicId": null
   }
 ]

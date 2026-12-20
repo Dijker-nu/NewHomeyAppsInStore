@@ -1,1 +1,403 @@
-[]
+[
+  {
+    "id": "fr.sncf.trains",
+    "rating": null,
+    "liveBuild": {
+      "id": 1,
+      "name": {
+        "en": "SNCF Trains",
+        "fr": "Trains SNCF"
+      },
+      "version": "2.3.2",
+      "readme": {
+        "en": "Follow the trains you take on Homey Pro. See scheduled and estimated times, delays, cancellations, and platforms when available.\n\nEnter your personal SNCF API key in the app settings. Add a station, choose departures or arrivals, and select the direct trains you want to track. You can set how early monitoring starts for each station or refresh the data on demand.\n\nAdd the Tracked trains widget to your dashboard and choose a station. Use Flow to react to live changes for one train or all tracked trains. The action that retrieves live train details is available in Advanced Flow. You can also link your own Telegram bot for optional notifications.\n\nSNCF Trains is an independent community app. Train data is provided by SNCF, with additional platform data from SNCF (ODbL) via Train Nomade.\n",
+        "fr": "Suivez vos trains sur Homey Pro et consultez les horaires théoriques et estimés, les retards, les suppressions et les voies quand elles sont disponibles.\n\nEnregistrez votre clé personnelle de l’API SNCF dans les paramètres. Ajoutez une gare, choisissez les départs ou les arrivées, puis sélectionnez les trains directs à suivre. Réglez le délai de surveillance pour chaque gare ou actualisez les données à la demande.\n\nAjoutez le widget Trains suivis à votre tableau de bord et choisissez une gare. Créez un Flow qui réagit à une mise à jour pour un train ou pour tous vos trains suivis. La carte qui récupère les informations temps réel est disponible dans Advanced Flow. Vous pouvez aussi associer votre propre bot Telegram pour recevoir des notifications.\n\nTrains SNCF est une application communautaire indépendante. Les données ferroviaires sont fournies par SNCF et les données de voie proviennent de SNCF (ODbL), via Train Nomade.\n"
+      },
+      "description": {
+        "en": "Track train times, delays, cancellations, and platforms.",
+        "fr": "Suivez les horaires, retards, suppressions et voies de vos trains."
+      },
+      "category": "tools",
+      "brandColor": "#A1006B",
+      "icon": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/assets/images/large.png",
+      "drivers": null,
+      "flow": {
+        "triggers": [
+          {
+            "id": "any_train_realtime_changed",
+            "title": {
+              "en": "Live update · All tracked trains",
+              "fr": "Mise à jour · Tous les trains suivis"
+            },
+            "hint": {
+              "en": "Starts for any tracked train when live information first becomes available for a stop, or when the delay, platform or cancellation status changes.",
+              "fr": "Se déclenche pour chaque train suivi à la première information temps réel d’un passage, puis si le retard, la voie ou le statut de suppression change."
+            },
+            "tokens": [
+              {
+                "name": "train_number",
+                "type": "string",
+                "title": {
+                  "en": "Train number",
+                  "fr": "Numéro du train"
+                },
+                "example": "17610"
+              },
+              {
+                "name": "theoretical_time",
+                "type": "string",
+                "title": {
+                  "en": "Scheduled time",
+                  "fr": "Heure théorique"
+                },
+                "example": "08:57"
+              },
+              {
+                "name": "estimated_time",
+                "type": "string",
+                "title": {
+                  "en": "Estimated time",
+                  "fr": "Heure de passage estimée"
+                },
+                "example": "09:04"
+              },
+              {
+                "name": "on_time",
+                "type": "boolean",
+                "title": {
+                  "en": "On time",
+                  "fr": "À l’heure"
+                },
+                "example": false
+              },
+              {
+                "name": "delay_minutes",
+                "type": "number",
+                "title": {
+                  "en": "Delay in minutes",
+                  "fr": "Retard en minutes"
+                },
+                "example": 7
+              },
+              {
+                "name": "cancelled",
+                "type": "boolean",
+                "title": {
+                  "en": "Cancelled",
+                  "fr": "Supprimé"
+                },
+                "example": false
+              },
+              {
+                "name": "platform",
+                "type": "string",
+                "title": {
+                  "en": "Platform",
+                  "fr": "Voie"
+                },
+                "example": "D"
+              },
+              {
+                "name": "message",
+                "type": "string",
+                "title": {
+                  "en": "Message",
+                  "fr": "Message"
+                },
+                "example": {
+                  "en": "Train 17610 · Departure from Grenoble · 07:51 → 07:58 (+7 min) · Platform D",
+                  "fr": "Train 17610 · Départ de Grenoble · 07:51 → 07:58 (+7 min) · Voie D"
+                }
+              }
+            ]
+          },
+          {
+            "id": "train_realtime_changed",
+            "title": {
+              "en": "Live train update",
+              "fr": "Mise à jour du suivi d’un train"
+            },
+            "titleFormatted": {
+              "en": "Live update · [[train]]",
+              "fr": "Mise à jour · [[train]]"
+            },
+            "hint": {
+              "en": "Starts when live information first becomes available for a stop, or when the delay, platform or cancellation status changes.",
+              "fr": "Se déclenche à la première information temps réel d’un passage, puis si le retard, la voie ou le statut de suppression change."
+            },
+            "args": [
+              {
+                "name": "train",
+                "type": "autocomplete",
+                "title": {
+                  "en": "Tracked train",
+                  "fr": "Train suivi"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "theoretical_time",
+                "type": "string",
+                "title": {
+                  "en": "Scheduled time",
+                  "fr": "Heure théorique"
+                },
+                "example": "08:57"
+              },
+              {
+                "name": "estimated_time",
+                "type": "string",
+                "title": {
+                  "en": "Estimated time",
+                  "fr": "Heure de passage estimée"
+                },
+                "example": "09:04"
+              },
+              {
+                "name": "on_time",
+                "type": "boolean",
+                "title": {
+                  "en": "On time",
+                  "fr": "À l’heure"
+                },
+                "example": false
+              },
+              {
+                "name": "delay_minutes",
+                "type": "number",
+                "title": {
+                  "en": "Delay in minutes",
+                  "fr": "Retard en minutes"
+                },
+                "example": 7
+              },
+              {
+                "name": "cancelled",
+                "type": "boolean",
+                "title": {
+                  "en": "Cancelled",
+                  "fr": "Supprimé"
+                },
+                "example": false
+              },
+              {
+                "name": "platform",
+                "type": "string",
+                "title": {
+                  "en": "Platform",
+                  "fr": "Voie"
+                },
+                "example": "D"
+              },
+              {
+                "name": "message",
+                "type": "string",
+                "title": {
+                  "en": "Message",
+                  "fr": "Message"
+                },
+                "example": {
+                  "en": "Train 17610 · Departure from Grenoble · 07:51 → 07:58 (+7 min) · Platform D",
+                  "fr": "Train 17610 · Départ de Grenoble · 07:51 → 07:58 (+7 min) · Voie D"
+                }
+              }
+            ]
+          }
+        ],
+        "conditions": null,
+        "actions": [
+          {
+            "id": "get_train_realtime",
+            "title": {
+              "en": "Get live train information",
+              "fr": "Récupérer les infos temps réel d’un train"
+            },
+            "titleFormatted": {
+              "en": "Get live information for train [[train]]",
+              "fr": "Récupérer les infos temps réel du train [[train]]"
+            },
+            "hint": {
+              "en": "Returns live information for the next stop of the selected train. The error output is used when live information is unavailable.",
+              "fr": "Renvoie les informations du prochain passage du train suivi. La carte emprunte la sortie d’erreur si les informations temps réel sont indisponibles."
+            },
+            "args": [
+              {
+                "name": "train",
+                "type": "autocomplete",
+                "title": {
+                  "en": "Tracked train",
+                  "fr": "Train suivi"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "theoretical_time",
+                "type": "string",
+                "title": {
+                  "en": "Scheduled time",
+                  "fr": "Heure théorique"
+                },
+                "example": "08:57"
+              },
+              {
+                "name": "estimated_time",
+                "type": "string",
+                "title": {
+                  "en": "Estimated time",
+                  "fr": "Heure de passage estimée"
+                },
+                "example": "09:04"
+              },
+              {
+                "name": "on_time",
+                "type": "boolean",
+                "title": {
+                  "en": "On time",
+                  "fr": "À l’heure"
+                },
+                "example": false
+              },
+              {
+                "name": "delay_minutes",
+                "type": "number",
+                "title": {
+                  "en": "Delay in minutes",
+                  "fr": "Retard en minutes"
+                },
+                "example": 7
+              },
+              {
+                "name": "cancelled",
+                "type": "boolean",
+                "title": {
+                  "en": "Cancelled",
+                  "fr": "Supprimé"
+                },
+                "example": false
+              },
+              {
+                "name": "platform",
+                "type": "string",
+                "title": {
+                  "en": "Platform",
+                  "fr": "Voie"
+                },
+                "example": "D"
+              }
+            ],
+            "advanced": true
+          }
+        ]
+      },
+      "widgets": {
+        "station-trains": {
+          "name": {
+            "en": "Tracked trains",
+            "fr": "Trains suivis"
+          },
+          "settings": [
+            {
+              "id": "station",
+              "type": "autocomplete",
+              "title": {
+                "en": "Station",
+                "fr": "Gare"
+              },
+              "hint": {
+                "en": "Choose a station from the app settings.",
+                "fr": "Choisis une gare configurée dans les paramètres de l’application."
+              }
+            },
+            {
+              "id": "show_station_name",
+              "type": "checkbox",
+              "title": {
+                "en": "Show station name",
+                "fr": "Afficher le nom de la gare"
+              },
+              "value": true
+            },
+            {
+              "id": "max_height",
+              "type": "number",
+              "title": {
+                "en": "Maximum height (px)",
+                "fr": "Hauteur maximale (px)"
+              },
+              "hint": {
+                "en": "The train list scrolls when the widget reaches this height.",
+                "fr": "La liste défile quand le widget atteint cette hauteur."
+              },
+              "value": 420,
+              "min": 120
+            }
+          ],
+          "api": {
+            "getStation": {
+              "method": "GET",
+              "path": "/station"
+            }
+          },
+          "id": "station-trains",
+          "previewDark": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/widgets/station-trains/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/widgets/station-trains/preview-light.png"
+        }
+      },
+      "screensavers": [],
+      "homeyCommunityTopicId": null,
+      "state": "live",
+      "stateChangedAt": "2026-12-20T12:32:38.471Z",
+      "bugs": null,
+      "homepage": null,
+      "support": null,
+      "source": null,
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "First App Store submission. Track SNCF trains on Homey Pro with a dashboard widget, Flow cards and optional Telegram alerts for delays, cancellations and platform announcements.",
+        "fr": "Première soumission à l’App Store. Suivez vos trains SNCF sur Homey Pro avec un widget, des cartes Flow et des alertes Telegram pour les retards, les suppressions et les annonces de voie."
+      },
+      "compatibility": ">=12.4.0",
+      "tags": {
+        "en": [
+          "train",
+          "railway",
+          "station",
+          "timetable"
+        ],
+        "fr": [
+          "train",
+          "gare",
+          "horaires",
+          "voie"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "2.3.2",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "65044d4d6d8019ba165e62a1",
+      "type": "user",
+      "userId": "5e29f1910edbc6569468a432",
+      "name": "Pierre Verron",
+      "verified": false
+    },
+    "communityTopicId": null
+  }
+]
