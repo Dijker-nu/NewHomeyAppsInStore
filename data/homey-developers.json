@@ -1116,6 +1116,12 @@
     "forumUsername": null
   },
   {
+    "developerId": "6aad7a9330dc90a8d6e216b0",
+    "developerName": "Dimitri Terlouw",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "6a541613ce38f245588e36a7",
     "developerName": "Djordie Hendriks",
     "forumUserID": 23653,
@@ -2356,6 +2362,12 @@
     "developerName": "Jeroen Wienk",
     "forumUserID": 11757,
     "forumUsername": "Jero"
+  },
+  {
+    "developerId": "6ae6017e5776bdf41f8a2204",
+    "developerName": "Jesper Hardyson",
+    "forumUserID": null,
+    "forumUsername": null
   },
   {
     "developerId": "680e9f9e61abe0f3b0c016f8",
@@ -4490,8 +4502,8 @@
   {
     "developerId": "69bf8ad7699c29709c9e9558",
     "developerName": "Rian Brooks-Kane",
-    "forumUserID": null,
-    "forumUsername": null
+    "forumUserID": 61221,
+    "forumUsername": "rianbk"
   },
   {
     "developerId": "5dcabbb31c90c866f9365da2",

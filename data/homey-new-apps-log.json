@@ -922,5 +922,41 @@
     "updatedAt": "2026-12-20T16:27:27.016Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-20T16:27:27.016Z"
+  },
+  {
+    "appId": "app.expressive.home",
+    "name": "Expressive Home",
+    "developerName": "Dimitri Terlouw",
+    "developerId": "6aad7a9330dc90a8d6e216b0",
+    "version": "1.7.0",
+    "sourceRepository": "https://github.com/DIMENTS/expressive-home",
+    "publishedAt": "2026-12-21T10:51:07.036Z",
+    "updatedAt": "2026-12-21T10:51:07.036Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-21T10:51:07.036Z"
+  },
+  {
+    "appId": "se.hardyson.sopor",
+    "name": "Waste Collection",
+    "developerName": "Jesper Hardyson",
+    "developerId": "6ae6017e5776bdf41f8a2204",
+    "version": "1.5.0",
+    "sourceRepository": "https://github.com/jesperhardyson/sopor/tree/main/integrations/homey",
+    "publishedAt": "2026-12-21T10:51:07.621Z",
+    "updatedAt": "2026-12-21T10:51:07.621Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-21T10:51:07.036Z"
+  },
+  {
+    "appId": "com.qingping.airmonitor",
+    "name": "Qingping Air Monitor",
+    "developerName": "Wout van den Dool",
+    "developerId": "6923456d66abe4254749a827",
+    "version": "1.0.3",
+    "sourceRepository": "https://github.com/wdool/com.qingping.airmonitor",
+    "publishedAt": "2026-12-21T10:51:08.058Z",
+    "updatedAt": "2026-12-21T10:51:08.058Z",
+    "communityTopicId": 161005,
+    "discoveredAt": "2026-12-21T10:51:07.036Z"
   }
 ]

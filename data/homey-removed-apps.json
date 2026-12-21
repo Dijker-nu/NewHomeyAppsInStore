@@ -8,7 +8,7 @@
     "sourceRepository": "",
     "publishedAt": "2022-05-02T20:20:45.160Z",
     "communityTopicId": 63043,
-    "lastCheckedAt": "2026-12-20T09:32:45.042Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.486Z",
     "removedAt": "2026-09-22T21:00:34.629Z",
     "liveVersion": "0.1.1",
     "private": true,
@@ -21,7 +21,7 @@
     "developerId": "68be80a592a3a87a4b59b1ee",
     "version": "1.1.10",
     "removedAt": "2026-09-22T20:47:36.013Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.410Z",
+    "lastCheckedAt": "2026-12-21T10:51:45.222Z",
     "private": true,
     "type": "private",
     "communityTopicId": 145469
@@ -36,7 +36,7 @@
     "communityTopicId": null,
     "publishedAt": "",
     "removedAt": "2026-09-29T17:27:58.330Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.116Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.490Z",
     "type": "private",
     "private": true
   },
@@ -50,7 +50,7 @@
     "communityTopicId": null,
     "publishedAt": "",
     "removedAt": "2026-09-29T17:27:58.330Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.740Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.501Z",
     "type": "test",
     "private": false
   },
@@ -64,7 +64,7 @@
     "communityTopicId": null,
     "publishedAt": "",
     "removedAt": "2026-09-29T19:36:16.541Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.722Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.497Z",
     "type": "test",
     "private": false
   },
@@ -78,7 +78,7 @@
     "communityTopicId": null,
     "publishedAt": "2026-04-16T21:01:06.030Z",
     "removedAt": "2026-10-01T10:16:38.796Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.724Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.480Z",
     "type": "removed",
     "private": null
   },
@@ -92,7 +92,7 @@
     "communityTopicId": null,
     "publishedAt": "2026-09-14T09:03:49.293Z",
     "removedAt": "2026-10-01T10:16:38.802Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.122Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.483Z",
     "type": "private",
     "private": true
   },
@@ -106,7 +106,7 @@
     "communityTopicId": 16518,
     "publishedAt": "2019-11-12T14:07:39.113Z",
     "removedAt": "2026-10-05T10:37:47.248Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.720Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.481Z",
     "type": "private",
     "private": true
   },
@@ -120,7 +120,7 @@
     "communityTopicId": null,
     "publishedAt": "2021-06-18T22:31:48.814Z",
     "removedAt": "2026-10-14T08:50:55.739Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.951Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.854Z",
     "type": "removed",
     "private": null
   },
@@ -134,7 +134,7 @@
     "communityTopicId": null,
     "publishedAt": "2020-07-29T19:38:48.631Z",
     "removedAt": "2026-10-27T09:09:01.757Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.797Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.573Z",
     "type": "removed",
     "private": null
   },
@@ -148,7 +148,7 @@
     "communityTopicId": 161392,
     "publishedAt": "2026-10-28T17:32:12.585Z",
     "removedAt": "2026-10-29T10:09:56.095Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.803Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.575Z",
     "type": "removed",
     "private": null
   },
@@ -162,7 +162,7 @@
     "communityTopicId": null,
     "publishedAt": "2019-11-12T13:59:17.506Z",
     "removedAt": "2026-11-01T10:37:46.524Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.952Z",
+    "lastCheckedAt": "2026-12-21T10:51:45.023Z",
     "type": "removed",
     "private": null
   },
@@ -176,7 +176,7 @@
     "communityTopicId": null,
     "publishedAt": "",
     "removedAt": "2026-11-02T21:43:28.034Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.884Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.589Z",
     "type": "private",
     "private": true
   },
@@ -190,7 +190,7 @@
     "communityTopicId": null,
     "publishedAt": "",
     "removedAt": "2026-11-02T21:43:28.034Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.117Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.590Z",
     "type": "test",
     "private": false
   },
@@ -199,12 +199,12 @@
     "name": "Heatpump Smart Control",
     "developerName": "Kenny S",
     "developerId": "6acaa815bdc8421d78c58672",
-    "version": "2.1.7",
+    "version": "2.1.15",
     "sourceRepository": "",
     "communityTopicId": 160675,
     "publishedAt": "",
     "removedAt": "2026-11-02T21:43:28.034Z",
-    "lastCheckedAt": "2026-12-20T09:32:44.978Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.608Z",
     "type": "test",
     "private": false
   },
@@ -218,7 +218,7 @@
     "communityTopicId": 161262,
     "publishedAt": "",
     "removedAt": "2026-11-02T21:43:28.034Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.035Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.676Z",
     "type": "test",
     "private": false
   },
@@ -232,7 +232,7 @@
     "communityTopicId": null,
     "publishedAt": "",
     "removedAt": "2026-11-02T21:43:28.034Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.300Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.675Z",
     "type": "test",
     "private": false
   },
@@ -246,7 +246,7 @@
     "communityTopicId": 61418,
     "publishedAt": "2024-05-15T10:00:29.067Z",
     "removedAt": "2026-11-10T11:23:16.821Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.055Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.681Z",
     "type": "removed",
     "private": null
   },
@@ -260,7 +260,7 @@
     "communityTopicId": 160717,
     "publishedAt": "2026-10-12T11:02:42.842Z",
     "removedAt": "2026-11-20T11:53:24.409Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.115Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.683Z",
     "type": "removed",
     "private": null
   },
@@ -274,7 +274,7 @@
     "communityTopicId": 160523,
     "publishedAt": "2026-10-08T18:05:24.603Z",
     "removedAt": "2026-11-27T12:43:07.100Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.127Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.706Z",
     "type": "private",
     "private": true
   },
@@ -288,7 +288,7 @@
     "communityTopicId": 16642,
     "publishedAt": "2019-11-12T14:07:36.487Z",
     "removedAt": "2026-12-05T12:14:22.409Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.139Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.872Z",
     "type": "private",
     "private": true
   },
@@ -302,7 +302,7 @@
     "communityTopicId": 162236,
     "publishedAt": "2026-11-23T13:08:33.309Z",
     "removedAt": "2026-12-10T18:32:13.675Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.193Z",
+    "lastCheckedAt": "2026-12-21T10:51:45.029Z",
     "type": "removed",
     "private": null
   },
@@ -316,7 +316,7 @@
     "communityTopicId": 161782,
     "publishedAt": "2026-11-04T18:58:25.880Z",
     "removedAt": "2026-12-16T14:35:10.998Z",
-    "lastCheckedAt": "2026-12-20T09:32:45.206Z",
+    "lastCheckedAt": "2026-12-21T10:51:44.906Z",
     "type": "private",
     "private": true
   }

@@ -1,207 +1,69 @@
 [
   {
-    "id": "fr.sncf.trains",
+    "id": "app.expressive.home",
     "rating": null,
     "liveBuild": {
-      "id": 1,
+      "id": 9,
       "name": {
-        "en": "SNCF Trains",
-        "fr": "Trains SNCF"
+        "en": "Expressive Home",
+        "nl": "Expressive Home"
       },
-      "version": "2.3.2",
+      "version": "1.7.0",
       "readme": {
-        "en": "Follow the trains you take on Homey Pro. See scheduled and estimated times, delays, cancellations, and platforms when available.\n\nEnter your personal SNCF API key in the app settings. Add a station, choose departures or arrivals, and select the direct trains you want to track. You can set how early monitoring starts for each station or refresh the data on demand.\n\nAdd the Tracked trains widget to your dashboard and choose a station. Use Flow to react to live changes for one train or all tracked trains. The action that retrieves live train details is available in Advanced Flow. You can also link your own Telegram bot for optional notifications.\n\nSNCF Trains is an independent community app. Train data is provided by SNCF, with additional platform data from SNCF (ODbL) via Train Nomade.\n",
-        "fr": "Suivez vos trains sur Homey Pro et consultez les horaires théoriques et estimés, les retards, les suppressions et les voies quand elles sont disponibles.\n\nEnregistrez votre clé personnelle de l’API SNCF dans les paramètres. Ajoutez une gare, choisissez les départs ou les arrivées, puis sélectionnez les trains directs à suivre. Réglez le délai de surveillance pour chaque gare ou actualisez les données à la demande.\n\nAjoutez le widget Trains suivis à votre tableau de bord et choisissez une gare. Créez un Flow qui réagit à une mise à jour pour un train ou pour tous vos trains suivis. La carte qui récupère les informations temps réel est disponible dans Advanced Flow. Vous pouvez aussi associer votre propre bot Telegram pour recevoir des notifications.\n\nTrains SNCF est une application communautaire indépendante. Les données ferroviaires sont fournies par SNCF et les données de voie proviennent de SNCF (ODbL), via Train Nomade.\n"
+        "en": "See your whole home at a glance, on the tablet on the wall, on your laptop and on your phone. Expressive Home makes a dashboard from your own devices and rooms the moment you open it, and you can arrange it the way you like. Locks, garage doors and alarms ask to be held or confirmed, so nothing opens by accident.\n\nScan a code in the settings of the app to add a device. At home everything stays on your own network and keeps working without internet. If you pair a device for away from home, your dashboards (their arrangement, themes and widgets), what the widgets of your apps show and the titles and times of your appointments go through the Homey cloud. Calendars you add by their link are read by the app on your Homey. For Homey Pro.\n",
+        "nl": "Zie je hele huis in één oogopslag: op de tablet aan de muur, op je laptop en op je telefoon. Expressive Home maakt meteen een dashboard van je eigen apparaten en kamers, en je kunt het helemaal naar je hand zetten. Sloten, garagedeuren en alarmen vragen om vasthouden of een bevestiging, zodat er niets per ongeluk opengaat.\n\nScan een code in de instellingen van de app om een apparaat toe te voegen. Thuis blijft alles op je eigen netwerk en werkt het door zonder internet. Koppel je een apparaat voor onderweg, dan gaan je dashboards (indeling, thema's en widgets), wat de widgets van je apps tonen en de titels en tijden van je afspraken via de Homey-cloud. Agenda’s die je met hun link toevoegt, leest de app op je Homey. Voor Homey Pro.\n"
       },
       "description": {
-        "en": "Track train times, delays, cancellations, and platforms.",
-        "fr": "Suivez les horaires, retards, suppressions et voies de vos trains."
+        "en": "A beautiful dashboard for your tablet, laptop and phone",
+        "nl": "Een mooi dashboard voor je tablet, laptop en telefoon"
       },
       "category": "tools",
-      "brandColor": "#A1006B",
-      "icon": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/assets/icon.svg",
-      "imageSmall": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/assets/images/small.png",
-      "imageLarge": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/assets/images/large.png",
+      "brandColor": "#3B6939",
+      "icon": "https://apps.homeycdn.net/app/app.expressive.home/9/c3bbfb0e-eaba-429d-913f-2d16fcfe3a68/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/app.expressive.home/9/c3bbfb0e-eaba-429d-913f-2d16fcfe3a68/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/app.expressive.home/9/c3bbfb0e-eaba-429d-913f-2d16fcfe3a68/assets/images/large.png",
       "drivers": null,
       "flow": {
         "triggers": [
           {
-            "id": "any_train_realtime_changed",
+            "id": "dashboard_button",
             "title": {
-              "en": "Live update · All tracked trains",
-              "fr": "Mise à jour · Tous les trains suivis"
-            },
-            "hint": {
-              "en": "Starts for any tracked train when live information first becomes available for a stop, or when the delay, platform or cancellation status changes.",
-              "fr": "Se déclenche pour chaque train suivi à la première information temps réel d’un passage, puis si le retard, la voie ou le statut de suppression change."
-            },
-            "tokens": [
-              {
-                "name": "train_number",
-                "type": "string",
-                "title": {
-                  "en": "Train number",
-                  "fr": "Numéro du train"
-                },
-                "example": "17610"
-              },
-              {
-                "name": "theoretical_time",
-                "type": "string",
-                "title": {
-                  "en": "Scheduled time",
-                  "fr": "Heure théorique"
-                },
-                "example": "08:57"
-              },
-              {
-                "name": "estimated_time",
-                "type": "string",
-                "title": {
-                  "en": "Estimated time",
-                  "fr": "Heure de passage estimée"
-                },
-                "example": "09:04"
-              },
-              {
-                "name": "on_time",
-                "type": "boolean",
-                "title": {
-                  "en": "On time",
-                  "fr": "À l’heure"
-                },
-                "example": false
-              },
-              {
-                "name": "delay_minutes",
-                "type": "number",
-                "title": {
-                  "en": "Delay in minutes",
-                  "fr": "Retard en minutes"
-                },
-                "example": 7
-              },
-              {
-                "name": "cancelled",
-                "type": "boolean",
-                "title": {
-                  "en": "Cancelled",
-                  "fr": "Supprimé"
-                },
-                "example": false
-              },
-              {
-                "name": "platform",
-                "type": "string",
-                "title": {
-                  "en": "Platform",
-                  "fr": "Voie"
-                },
-                "example": "D"
-              },
-              {
-                "name": "message",
-                "type": "string",
-                "title": {
-                  "en": "Message",
-                  "fr": "Message"
-                },
-                "example": {
-                  "en": "Train 17610 · Departure from Grenoble · 07:51 → 07:58 (+7 min) · Platform D",
-                  "fr": "Train 17610 · Départ de Grenoble · 07:51 → 07:58 (+7 min) · Voie D"
-                }
-              }
-            ]
-          },
-          {
-            "id": "train_realtime_changed",
-            "title": {
-              "en": "Live train update",
-              "fr": "Mise à jour du suivi d’un train"
+              "en": "A dashboard button was pressed",
+              "nl": "Er is op een dashboardknop gedrukt"
             },
             "titleFormatted": {
-              "en": "Live update · [[train]]",
-              "fr": "Mise à jour · [[train]]"
+              "en": "Dashboard button [[button]] was pressed",
+              "nl": "Er is op de dashboardknop [[button]] gedrukt"
             },
             "hint": {
-              "en": "Starts when live information first becomes available for a stop, or when the delay, platform or cancellation status changes.",
-              "fr": "Se déclenche à la première information temps réel d’un passage, puis si le retard, la voie ou le statut de suppression change."
+              "en": "Choose a name for the button. It appears on the dashboard by itself, with the other flows. Every flow with the same name starts.",
+              "nl": "Kies een naam voor de knop. Hij verschijnt vanzelf op het dashboard, bij de andere flows. Elke flow met dezelfde naam start."
             },
             "args": [
               {
-                "name": "train",
-                "type": "autocomplete",
+                "type": "text",
+                "name": "button",
                 "title": {
-                  "en": "Tracked train",
-                  "fr": "Train suivi"
+                  "en": "Name of the button",
+                  "nl": "Naam van de knop"
+                },
+                "placeholder": {
+                  "en": "Watch a film",
+                  "nl": "Film kijken"
                 }
               }
             ],
             "tokens": [
               {
-                "name": "theoretical_time",
+                "name": "device",
                 "type": "string",
                 "title": {
-                  "en": "Scheduled time",
-                  "fr": "Heure théorique"
-                },
-                "example": "08:57"
-              },
-              {
-                "name": "estimated_time",
-                "type": "string",
-                "title": {
-                  "en": "Estimated time",
-                  "fr": "Heure de passage estimée"
-                },
-                "example": "09:04"
-              },
-              {
-                "name": "on_time",
-                "type": "boolean",
-                "title": {
-                  "en": "On time",
-                  "fr": "À l’heure"
-                },
-                "example": false
-              },
-              {
-                "name": "delay_minutes",
-                "type": "number",
-                "title": {
-                  "en": "Delay in minutes",
-                  "fr": "Retard en minutes"
-                },
-                "example": 7
-              },
-              {
-                "name": "cancelled",
-                "type": "boolean",
-                "title": {
-                  "en": "Cancelled",
-                  "fr": "Supprimé"
-                },
-                "example": false
-              },
-              {
-                "name": "platform",
-                "type": "string",
-                "title": {
-                  "en": "Platform",
-                  "fr": "Voie"
-                },
-                "example": "D"
-              },
-              {
-                "name": "message",
-                "type": "string",
-                "title": {
-                  "en": "Message",
-                  "fr": "Message"
+                  "en": "Device with the dashboard",
+                  "nl": "Apparaat met het dashboard"
                 },
                 "example": {
-                  "en": "Train 17610 · Departure from Grenoble · 07:51 → 07:58 (+7 min) · Platform D",
-                  "fr": "Train 17610 · Départ de Grenoble · 07:51 → 07:58 (+7 min) · Voie D"
+                  "en": "Kitchen tablet",
+                  "nl": "Tablet in de keuken"
                 }
               }
             ]
@@ -210,172 +72,132 @@
         "conditions": null,
         "actions": [
           {
-            "id": "get_train_realtime",
+            "id": "night_on",
             "title": {
-              "en": "Get live train information",
-              "fr": "Récupérer les infos temps réel d’un train"
+              "en": "Switch the wall tablets to night",
+              "nl": "Zet de wandtablets op nacht"
+            }
+          },
+          {
+            "id": "night_off",
+            "title": {
+              "en": "End the night on the wall tablets",
+              "nl": "Haal de wandtablets uit de nacht"
+            }
+          },
+          {
+            "id": "theme_set",
+            "title": {
+              "en": "Set the theme of the house",
+              "nl": "Zet het thema van het huis"
             },
             "titleFormatted": {
-              "en": "Get live information for train [[train]]",
-              "fr": "Récupérer les infos temps réel du train [[train]]"
+              "en": "Set the theme of the house to [[theme]]",
+              "nl": "Zet het thema van het huis op [[theme]]"
             },
             "hint": {
-              "en": "Returns live information for the next stop of the selected train. The error output is used when live information is unavailable.",
-              "fr": "Renvoie les informations du prochain passage du train suivi. La carte emprunte la sortie d’erreur si les informations temps réel sont indisponibles."
+              "en": "Every dashboard that follows the house changes at once. A theme of its own on a dashboard stays.",
+              "nl": "Elk dashboard dat het huis volgt, verandert meteen. Een eigen thema van een dashboard blijft."
             },
             "args": [
               {
-                "name": "train",
                 "type": "autocomplete",
+                "name": "theme",
                 "title": {
-                  "en": "Tracked train",
-                  "fr": "Train suivi"
+                  "en": "Theme",
+                  "nl": "Thema"
+                },
+                "placeholder": {
+                  "en": "Glass",
+                  "nl": "Glas"
                 }
               }
-            ],
-            "tokens": [
+            ]
+          },
+          {
+            "id": "mode_set",
+            "title": {
+              "en": "Set light or dark for the house",
+              "nl": "Zet licht of donker voor het huis"
+            },
+            "titleFormatted": {
+              "en": "Set the house to [[mode]]",
+              "nl": "Zet het huis op [[mode]]"
+            },
+            "hint": {
+              "en": "For every dashboard that follows the house in light or dark.",
+              "nl": "Voor elk dashboard dat het huis volgt in licht of donker."
+            },
+            "args": [
               {
-                "name": "theoretical_time",
-                "type": "string",
+                "type": "dropdown",
+                "name": "mode",
                 "title": {
-                  "en": "Scheduled time",
-                  "fr": "Heure théorique"
+                  "en": "Light or dark",
+                  "nl": "Licht of donker"
                 },
-                "example": "08:57"
-              },
-              {
-                "name": "estimated_time",
-                "type": "string",
-                "title": {
-                  "en": "Estimated time",
-                  "fr": "Heure de passage estimée"
-                },
-                "example": "09:04"
-              },
-              {
-                "name": "on_time",
-                "type": "boolean",
-                "title": {
-                  "en": "On time",
-                  "fr": "À l’heure"
-                },
-                "example": false
-              },
-              {
-                "name": "delay_minutes",
-                "type": "number",
-                "title": {
-                  "en": "Delay in minutes",
-                  "fr": "Retard en minutes"
-                },
-                "example": 7
-              },
-              {
-                "name": "cancelled",
-                "type": "boolean",
-                "title": {
-                  "en": "Cancelled",
-                  "fr": "Supprimé"
-                },
-                "example": false
-              },
-              {
-                "name": "platform",
-                "type": "string",
-                "title": {
-                  "en": "Platform",
-                  "fr": "Voie"
-                },
-                "example": "D"
+                "values": [
+                  {
+                    "id": "light",
+                    "title": {
+                      "en": "light",
+                      "nl": "licht"
+                    }
+                  },
+                  {
+                    "id": "dark",
+                    "title": {
+                      "en": "dark",
+                      "nl": "donker"
+                    }
+                  },
+                  {
+                    "id": "auto",
+                    "title": {
+                      "en": "automatic",
+                      "nl": "automatisch"
+                    }
+                  }
+                ]
               }
-            ],
-            "advanced": true
+            ]
           }
         ]
       },
-      "widgets": {
-        "station-trains": {
-          "name": {
-            "en": "Tracked trains",
-            "fr": "Trains suivis"
-          },
-          "settings": [
-            {
-              "id": "station",
-              "type": "autocomplete",
-              "title": {
-                "en": "Station",
-                "fr": "Gare"
-              },
-              "hint": {
-                "en": "Choose a station from the app settings.",
-                "fr": "Choisis une gare configurée dans les paramètres de l’application."
-              }
-            },
-            {
-              "id": "show_station_name",
-              "type": "checkbox",
-              "title": {
-                "en": "Show station name",
-                "fr": "Afficher le nom de la gare"
-              },
-              "value": true
-            },
-            {
-              "id": "max_height",
-              "type": "number",
-              "title": {
-                "en": "Maximum height (px)",
-                "fr": "Hauteur maximale (px)"
-              },
-              "hint": {
-                "en": "The train list scrolls when the widget reaches this height.",
-                "fr": "La liste défile quand le widget atteint cette hauteur."
-              },
-              "value": 420,
-              "min": 120
-            }
-          ],
-          "api": {
-            "getStation": {
-              "method": "GET",
-              "path": "/station"
-            }
-          },
-          "id": "station-trains",
-          "previewDark": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/widgets/station-trains/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/widgets/station-trains/preview-light.png"
-        }
-      },
+      "widgets": null,
       "screensavers": [],
       "homeyCommunityTopicId": null,
       "state": "live",
-      "stateChangedAt": "2026-12-20T12:32:38.471Z",
-      "bugs": null,
+      "stateChangedAt": "2026-12-21T09:14:53.716Z",
+      "bugs": "https://github.com/DIMENTS/expressive-home/issues",
       "homepage": null,
       "support": null,
-      "source": null,
+      "source": "https://github.com/DIMENTS/expressive-home",
       "contributors": null,
       "contributing": null,
-      "permissions": [],
+      "permissions": [
+        "homey:manager:api"
+      ],
       "apiScopes": null,
       "changelog": {
-        "en": "First App Store submission. Track SNCF trains on Homey Pro with a dashboard widget, Flow cards and optional Telegram alerts for delays, cancellations and platform announcements.",
-        "fr": "Première soumission à l’App Store. Suivez vos trains SNCF sur Homey Pro avec un widget, des cartes Flow et des alertes Telegram pour les retards, les suppressions et les annonces de voie."
+        "en": "Widgets of other apps and the calendar now also work on a phone paired for away from home: the widgets through the Homey cloud, the calendar with only the titles and times of appointments. A device away from home can no longer put a widget of an app on a dashboard. On a phone, the times in the calendar no longer stand over the titles.",
+        "nl": "Widgets van andere apps en de Agenda werken nu ook op een telefoon die voor onderweg gekoppeld is: de widgets via de Homey-cloud, de Agenda met alleen de titels en tijden van afspraken. Een apparaat van buiten zet geen widget van een app meer op een dashboard. Op de telefoon staan de tijden in de Agenda niet meer over de titels."
       },
-      "compatibility": ">=12.4.0",
+      "compatibility": ">=12.2.0",
       "tags": {
         "en": [
-          "train",
-          "railway",
-          "station",
-          "timetable"
+          "dashboard",
+          "tablet",
+          "wall",
+          "panel",
+          "screen"
         ],
-        "fr": [
-          "train",
-          "gare",
-          "horaires",
-          "voie"
+        "nl": [
+          "dashboard",
+          "tablet",
+          "muur",
+          "paneel",
+          "scherm"
         ]
       },
       "platforms": [
@@ -386,18 +208,1273 @@
       "platformLocalOptionalFeatures": [],
       "runtime": "nodejs"
     },
-    "liveVersion": "2.3.2",
+    "liveVersion": "1.7.0",
     "testBuild": null,
     "testVersion": null,
     "private": false,
     "sponsoredUrl": {},
     "author": {
-      "id": "65044d4d6d8019ba165e62a1",
+      "id": "6aad7a9330dc90a8d6e216b0",
       "type": "user",
-      "userId": "5e29f1910edbc6569468a432",
-      "name": "Pierre Verron",
+      "userId": "693b3081ad8c020a124179a1",
+      "name": "Dimitri Terlouw",
       "verified": false
     },
     "communityTopicId": null
+  },
+  {
+    "id": "se.hardyson.sopor",
+    "rating": null,
+    "liveBuild": {
+      "id": 10,
+      "name": {
+        "en": "Waste Collection",
+        "sv": "Sophämtning"
+      },
+      "version": "1.5.0",
+      "readme": {
+        "en": "Sophämtning shows when your household waste is collected at your Swedish address, and lets you use it in your flows. Add your address by searching for it, and the device shows the next collection, days left, what is collected tomorrow and one row per waste type. Get a reminder the evening before or on the morning of a collection, check whether a waste type is collected today, tomorrow or in a number of days, and be told when the schedule changes, for example around holidays, or when the waste company announces something, such as new collection routes. A dashboard widget shows the next collections in the colour of each waste type. You can also add your waste bins and choose what goes in each one. A bin shows its next emptying, has its own flow cards and a put-out switch, so you can be reminded if the bin is not out. Put out switches off by itself the night after the bin is emptied.\n\nThe data comes from Sopor, a free and unofficial service that reads the municipalities' public collection schedules. Sopor does not cover every municipality yet. Search for your address on sopor.hardyson.se to check that it is included before you install. It is not affiliated with any municipality or waste company. In case of differences, the information from your municipality always applies.\n",
+        "sv": "Sophämtning visar när soporna hämtas på din adress och låter dig använda det i dina flöden. Lägg till adressen genom att söka på den, så visar enheten nästa hämtning, dagar kvar, vad som hämtas i morgon och en rad per avfallstyp. Få en påminnelse kvällen innan eller på morgonen samma dag, kolla om en avfallstyp hämtas i dag, i morgon eller om ett antal dagar, och få veta när schemat ändras, till exempel kring helgdagar, eller när avfallsbolaget meddelar något, som att hämtrutterna läggs om. En widget på din dashboard visar de närmaste hämtningarna i avfallstypernas färger. Lägg också till dina sopkärl och välj vad som slängs i vart och ett. Kärlet visar nästa tömning, har egna flödeskort och en knapp för utställt, så att du kan påminnas om kärlet inte står ute. Utställt slås av av sig självt natten efter tömningen.\n\nDatan kommer från Sopor, en gratis och inofficiell tjänst som läser kommunernas publika hämtscheman. Sopor finns inte i alla kommuner än. Sök på din adress på sopor.hardyson.se för att se om den finns med innan du installerar. Den är inte knuten till någon kommun eller något avfallsbolag. Vid avvikelser gäller alltid kommunens information.\n"
+      },
+      "description": {
+        "en": "Never miss a collection day again",
+        "sv": "Missa aldrig sophämtningen"
+      },
+      "category": "tools",
+      "brandColor": "#157A46",
+      "icon": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/assets/images/large.png",
+      "drivers": [
+        {
+          "id": "adress",
+          "name": {
+            "en": "Address",
+            "sv": "Adress"
+          },
+          "class": "other",
+          "capabilities": [
+            "sopor_summary",
+            "sopor_days",
+            "sopor_tomorrow"
+          ],
+          "imageSmall": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/drivers/adress/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/drivers/adress/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "cloud"
+          ],
+          "icon": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/drivers/adress/assets/icon.svg"
+        },
+        {
+          "id": "karl",
+          "name": {
+            "en": "Waste bin",
+            "sv": "Sopkärl"
+          },
+          "class": "other",
+          "capabilities": [
+            "sopor_next",
+            "sopor_days",
+            "sopor_utstallt"
+          ],
+          "capabilitiesOptions": {
+            "sopor_next": {
+              "title": {
+                "en": "Next emptying",
+                "sv": "Nästa tömning"
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/drivers/karl/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/drivers/karl/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "cloud"
+          ],
+          "icon": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/drivers/karl/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "hamtas_i_morgon",
+            "title": {
+              "en": "Waste is collected tomorrow",
+              "sv": "Sopor hämtas i morgon"
+            },
+            "titleFormatted": {
+              "en": "[[fraktion]] is collected tomorrow",
+              "sv": "[[fraktion]] hämtas i morgon"
+            },
+            "hint": {
+              "en": "Runs once a day at the reminder time in the device settings (18:00 unless you change it), if something is collected the next day.",
+              "sv": "Går en gång om dagen vid påminnelsetiden i enhetens inställningar (18:00 om du inte ändrar den), om något hämtas dagen efter."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=adress"
+              },
+              {
+                "name": "fraktion",
+                "type": "autocomplete",
+                "title": {
+                  "en": "Waste type",
+                  "sv": "Avfallstyp"
+                },
+                "placeholder": {
+                  "en": "Any waste",
+                  "sv": "Något avfall"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "fraktioner",
+                "type": "string",
+                "title": {
+                  "en": "Waste types",
+                  "sv": "Avfallstyper"
+                },
+                "example": {
+                  "en": "Plastic packaging, Metal",
+                  "sv": "Plastförpackningar, Metall"
+                }
+              },
+              {
+                "name": "antal",
+                "type": "number",
+                "title": {
+                  "en": "Number of waste types",
+                  "sv": "Antal avfallstyper"
+                },
+                "example": 2
+              },
+              {
+                "name": "datum",
+                "type": "string",
+                "title": {
+                  "en": "Date",
+                  "sv": "Datum"
+                },
+                "example": {
+                  "en": "thu 5 nov",
+                  "sv": "tors 5 nov"
+                }
+              }
+            ]
+          },
+          {
+            "id": "hamtas_i_dag",
+            "title": {
+              "en": "Waste is collected today",
+              "sv": "Sopor hämtas i dag"
+            },
+            "titleFormatted": {
+              "en": "[[fraktion]] is collected today",
+              "sv": "[[fraktion]] hämtas i dag"
+            },
+            "hint": {
+              "en": "Runs once on a collection day at the morning time in the device settings (07:00 unless you change it).",
+              "sv": "Går en gång på en hämtningsdag vid morgontiden i enhetens inställningar (07:00 om du inte ändrar den)."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=adress"
+              },
+              {
+                "name": "fraktion",
+                "type": "autocomplete",
+                "title": {
+                  "en": "Waste type",
+                  "sv": "Avfallstyp"
+                },
+                "placeholder": {
+                  "en": "Any waste",
+                  "sv": "Något avfall"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "fraktioner",
+                "type": "string",
+                "title": {
+                  "en": "Waste types",
+                  "sv": "Avfallstyper"
+                },
+                "example": {
+                  "en": "Plastic packaging, Metal",
+                  "sv": "Plastförpackningar, Metall"
+                }
+              },
+              {
+                "name": "antal",
+                "type": "number",
+                "title": {
+                  "en": "Number of waste types",
+                  "sv": "Antal avfallstyper"
+                },
+                "example": 2
+              },
+              {
+                "name": "datum",
+                "type": "string",
+                "title": {
+                  "en": "Date",
+                  "sv": "Datum"
+                },
+                "example": {
+                  "en": "thu 5 nov",
+                  "sv": "tors 5 nov"
+                }
+              }
+            ]
+          },
+          {
+            "id": "schema_andrat",
+            "title": {
+              "en": "The collection schedule changed",
+              "sv": "Hämtschemat ändrades"
+            },
+            "titleFormatted": {
+              "en": "The schedule changed for [[fraktion]]",
+              "sv": "Hämtschemat ändrades för [[fraktion]]"
+            },
+            "hint": {
+              "en": "Runs when the next collection of a waste type is moved, cancelled or added, for example around holidays.",
+              "sv": "Går när nästa hämtning av en avfallstyp flyttas, ställs in eller tillkommer, till exempel kring helgdagar."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=adress"
+              },
+              {
+                "name": "fraktion",
+                "type": "autocomplete",
+                "title": {
+                  "en": "Waste type",
+                  "sv": "Avfallstyp"
+                },
+                "placeholder": {
+                  "en": "Any waste",
+                  "sv": "Något avfall"
+                }
+              }
+            ],
+            "tokens": [
+              {
+                "name": "fraktion",
+                "type": "string",
+                "title": {
+                  "en": "Waste type",
+                  "sv": "Avfallstyp"
+                },
+                "example": {
+                  "en": "Plastic packaging",
+                  "sv": "Plastförpackningar"
+                }
+              },
+              {
+                "name": "text",
+                "type": "string",
+                "title": {
+                  "en": "Description",
+                  "sv": "Beskrivning"
+                },
+                "example": {
+                  "en": "Plastförpackningar flyttas från ons 4 nov till tors 5 nov",
+                  "sv": "Plastförpackningar flyttas från ons 4 nov till tors 5 nov"
+                }
+              },
+              {
+                "name": "tidigare",
+                "type": "string",
+                "title": {
+                  "en": "Previous date",
+                  "sv": "Tidigare datum"
+                },
+                "example": {
+                  "en": "wed 4 nov",
+                  "sv": "ons 4 nov"
+                }
+              },
+              {
+                "name": "nytt",
+                "type": "string",
+                "title": {
+                  "en": "New date",
+                  "sv": "Nytt datum"
+                },
+                "example": {
+                  "en": "thu 5 nov",
+                  "sv": "tors 5 nov"
+                }
+              },
+              {
+                "name": "orsak",
+                "type": "string",
+                "title": {
+                  "en": "Reason",
+                  "sv": "Orsak"
+                },
+                "example": {
+                  "en": "Public holiday",
+                  "sv": "Allhelgonahelgen"
+                }
+              }
+            ]
+          },
+          {
+            "id": "nytt_meddelande",
+            "title": {
+              "en": "The waste company has a new message",
+              "sv": "Källan har ett nytt meddelande"
+            },
+            "hint": {
+              "en": "Runs once per message from the waste company, for example that collection routes are changing and the schedule may be wrong. The message is also shown as a warning on the device while it applies. A message that already applies when the address is added runs right away.",
+              "sv": "Går en gång per meddelande från källan, till exempel att hämtrutterna läggs om och att schemat kan bli fel. Meddelandet visas också som en varning på enheten medan det gäller. Ett meddelande som redan gäller när adressen läggs till går direkt."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=adress"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "rubrik",
+                "type": "string",
+                "title": {
+                  "en": "Title",
+                  "sv": "Rubrik"
+                },
+                "example": {
+                  "en": "Hämtrutterna läggs om",
+                  "sv": "Hämtrutterna läggs om"
+                }
+              },
+              {
+                "name": "text",
+                "type": "string",
+                "title": {
+                  "en": "Message",
+                  "sv": "Meddelande"
+                },
+                "example": {
+                  "en": "Schemat här kan bli fel.",
+                  "sv": "Schemat här kan bli fel."
+                }
+              },
+              {
+                "name": "lank",
+                "type": "string",
+                "title": {
+                  "en": "Link",
+                  "sv": "Länk"
+                },
+                "example": {
+                  "en": "https://avestavatten.se/avfall/Narsorterat/",
+                  "sv": "https://avestavatten.se/avfall/Narsorterat/"
+                }
+              }
+            ]
+          },
+          {
+            "id": "karl_toms_i_morgon",
+            "title": {
+              "en": "The waste bin is emptied tomorrow",
+              "sv": "Sopkärlet töms i morgon"
+            },
+            "hint": {
+              "en": "Runs once a day at the reminder time of the bin's address (18:00 unless you change it), if the bin is emptied the next day.",
+              "sv": "Går en gång om dagen vid påminnelsetiden för kärlets adress (18:00 om du inte ändrar den), om kärlet töms dagen efter."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=karl"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "fraktioner",
+                "type": "string",
+                "title": {
+                  "en": "Waste types",
+                  "sv": "Avfallstyper"
+                },
+                "example": {
+                  "en": "Food waste",
+                  "sv": "Matavfall"
+                }
+              },
+              {
+                "name": "datum",
+                "type": "string",
+                "title": {
+                  "en": "Date",
+                  "sv": "Datum"
+                },
+                "example": {
+                  "en": "Thu 5 Nov",
+                  "sv": "tors 5 nov"
+                }
+              }
+            ]
+          },
+          {
+            "id": "karl_toms_i_dag",
+            "title": {
+              "en": "The waste bin is emptied today",
+              "sv": "Sopkärlet töms i dag"
+            },
+            "hint": {
+              "en": "Runs at the morning time of the bin's address (07:00 unless you change it) on the day the bin is emptied.",
+              "sv": "Går vid morgontiden för kärlets adress (07:00 om du inte ändrar den) den dag kärlet töms."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=karl"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "fraktioner",
+                "type": "string",
+                "title": {
+                  "en": "Waste types",
+                  "sv": "Avfallstyper"
+                },
+                "example": {
+                  "en": "Food waste",
+                  "sv": "Matavfall"
+                }
+              },
+              {
+                "name": "datum",
+                "type": "string",
+                "title": {
+                  "en": "Date",
+                  "sv": "Datum"
+                },
+                "example": {
+                  "en": "Thu 5 Nov",
+                  "sv": "tors 5 nov"
+                }
+              }
+            ]
+          },
+          {
+            "id": "karl_stalldes_ut",
+            "title": {
+              "en": "The waste bin was put out",
+              "sv": "Sopkärlet ställdes ut"
+            },
+            "hint": {
+              "en": "Runs when Put out is switched on, in the app, from the device tile or with a flow card.",
+              "sv": "Går när Utställt slås på, i appen, från enhetens ruta eller med ett flödeskort."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=karl"
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "hamtas",
+            "title": {
+              "en": "Waste is !{{|not}} collected",
+              "sv": "Sopor hämtas !{{|inte}}"
+            },
+            "titleFormatted": {
+              "en": "[[fraktion]] is !{{|not}} collected [[nar]]",
+              "sv": "[[fraktion]] hämtas !{{|inte}} [[nar]]"
+            },
+            "hint": {
+              "en": "Checks the collection schedule for this address. Use it after a time card, for example at 19:00, to get a reminder the evening before.",
+              "sv": "Kollar hämtschemat för den här adressen. Använd det efter ett tidskort, till exempel kl. 19:00, för en påminnelse kvällen innan."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=adress"
+              },
+              {
+                "name": "fraktion",
+                "type": "autocomplete",
+                "title": {
+                  "en": "Waste type",
+                  "sv": "Avfallstyp"
+                },
+                "placeholder": {
+                  "en": "Any waste",
+                  "sv": "Något avfall"
+                }
+              },
+              {
+                "name": "nar",
+                "type": "dropdown",
+                "title": {
+                  "en": "When",
+                  "sv": "När"
+                },
+                "values": [
+                  {
+                    "id": "0",
+                    "label": {
+                      "en": "today",
+                      "sv": "i dag"
+                    }
+                  },
+                  {
+                    "id": "1",
+                    "label": {
+                      "en": "tomorrow",
+                      "sv": "i morgon"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "label": {
+                      "en": "the day after tomorrow",
+                      "sv": "i övermorgon"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hamtas_om",
+            "title": {
+              "en": "Waste is !{{|not}} collected in a number of days",
+              "sv": "Sopor hämtas !{{|inte}} om ett antal dagar"
+            },
+            "titleFormatted": {
+              "en": "[[fraktion]] is !{{|not}} collected in [[dagar]] days",
+              "sv": "[[fraktion]] hämtas !{{|inte}} om [[dagar]] dagar"
+            },
+            "hint": {
+              "en": "0 is today, 1 is tomorrow.",
+              "sv": "0 är i dag, 1 är i morgon."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=adress"
+              },
+              {
+                "name": "fraktion",
+                "type": "autocomplete",
+                "title": {
+                  "en": "Waste type",
+                  "sv": "Avfallstyp"
+                },
+                "placeholder": {
+                  "en": "Any waste",
+                  "sv": "Något avfall"
+                }
+              },
+              {
+                "name": "dagar",
+                "type": "number",
+                "title": {
+                  "en": "Days",
+                  "sv": "Dagar"
+                },
+                "min": 0,
+                "max": 60,
+                "step": 1,
+                "placeholder": {
+                  "en": "3",
+                  "sv": "3"
+                }
+              }
+            ]
+          },
+          {
+            "id": "karl_toms",
+            "title": {
+              "en": "The waste bin is !{{|not}} emptied",
+              "sv": "Sopkärlet töms !{{|inte}}"
+            },
+            "titleFormatted": {
+              "en": "The waste bin is !{{|not}} emptied [[nar]]",
+              "sv": "Sopkärlet töms !{{|inte}} [[nar]]"
+            },
+            "hint": {
+              "en": "Checks the bin's waste types in the address's collection schedule. A bin with several compartments is emptied when any of them is collected.",
+              "sv": "Kollar kärlets avfallstyper i adressens hämtschema. Ett kärl med flera fack töms när något av dem hämtas."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=karl"
+              },
+              {
+                "name": "nar",
+                "type": "dropdown",
+                "title": {
+                  "en": "When",
+                  "sv": "När"
+                },
+                "values": [
+                  {
+                    "id": "0",
+                    "label": {
+                      "en": "today",
+                      "sv": "i dag"
+                    }
+                  },
+                  {
+                    "id": "1",
+                    "label": {
+                      "en": "tomorrow",
+                      "sv": "i morgon"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "label": {
+                      "en": "the day after tomorrow",
+                      "sv": "i övermorgon"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "karl_utstallt",
+            "title": {
+              "en": "The waste bin is !{{|not}} put out",
+              "sv": "Sopkärlet är !{{|inte}} utställt"
+            },
+            "hint": {
+              "en": "Put out is switched off by itself the night after the bin is emptied.",
+              "sv": "Utställt slås av av sig självt natten efter att kärlet tömts."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=karl"
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "uppdatera",
+            "title": {
+              "en": "Update the collection schedule",
+              "sv": "Uppdatera hämtschemat"
+            },
+            "hint": {
+              "en": "Fetches the schedule from Sopor right away. It is otherwise updated automatically.",
+              "sv": "Hämtar schemat från Sopor direkt. Annars uppdateras det automatiskt."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=adress"
+              }
+            ]
+          },
+          {
+            "id": "vad_hamtas",
+            "title": {
+              "en": "What waste is collected?",
+              "sv": "Vilka sopor hämtas?"
+            },
+            "titleFormatted": {
+              "en": "What waste is collected [[nar]]?",
+              "sv": "Vilka sopor hämtas [[nar]]?"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=adress"
+              },
+              {
+                "name": "nar",
+                "type": "dropdown",
+                "title": {
+                  "en": "When",
+                  "sv": "När"
+                },
+                "values": [
+                  {
+                    "id": "0",
+                    "label": {
+                      "en": "today",
+                      "sv": "i dag"
+                    }
+                  },
+                  {
+                    "id": "1",
+                    "label": {
+                      "en": "tomorrow",
+                      "sv": "i morgon"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "label": {
+                      "en": "the day after tomorrow",
+                      "sv": "i övermorgon"
+                    }
+                  }
+                ]
+              }
+            ],
+            "tokens": [
+              {
+                "name": "fraktioner",
+                "type": "string",
+                "title": {
+                  "en": "Waste types",
+                  "sv": "Avfallstyper"
+                },
+                "example": {
+                  "en": "Plastic packaging, Metal",
+                  "sv": "Plastförpackningar, Metall"
+                }
+              },
+              {
+                "name": "antal",
+                "type": "number",
+                "title": {
+                  "en": "Number of waste types",
+                  "sv": "Antal avfallstyper"
+                },
+                "example": 2
+              }
+            ]
+          },
+          {
+            "id": "karl_satt_utstallt",
+            "title": {
+              "en": "Mark the waste bin as put out or taken in",
+              "sv": "Markera sopkärlet som utställt eller intaget"
+            },
+            "titleFormatted": {
+              "en": "Mark the waste bin as [[lage]]",
+              "sv": "Markera sopkärlet som [[lage]]"
+            },
+            "hint": {
+              "en": "Put out is switched off by itself the night after the bin is emptied.",
+              "sv": "Utställt slås av av sig självt natten efter att kärlet tömts."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=karl"
+              },
+              {
+                "name": "lage",
+                "type": "dropdown",
+                "title": {
+                  "en": "State",
+                  "sv": "Läge"
+                },
+                "values": [
+                  {
+                    "id": "ute",
+                    "label": {
+                      "en": "put out",
+                      "sv": "utställt"
+                    }
+                  },
+                  {
+                    "id": "inne",
+                    "label": {
+                      "en": "taken in",
+                      "sv": "intaget"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": {
+        "nasta-hamtning": {
+          "name": {
+            "en": "Next collection",
+            "sv": "Nästa hämtning"
+          },
+          "transparent": true,
+          "settings": [
+            {
+              "id": "adress",
+              "type": "autocomplete",
+              "title": {
+                "en": "Address",
+                "sv": "Adress"
+              },
+              "hint": {
+                "en": "Which of your Sophämtning addresses to show. Without a choice, the first one is shown.",
+                "sv": "Vilken av dina adresser i Sophämtning som visas. Utan val visas den första."
+              }
+            }
+          ],
+          "api": {
+            "getRows": {
+              "method": "GET",
+              "path": "/"
+            }
+          },
+          "id": "nasta-hamtning",
+          "previewDark": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/widgets/nasta-hamtning/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/se.hardyson.sopor/10/301a18ee-fefe-4153-837d-c92a09d272f6/widgets/nasta-hamtning/preview-light.png"
+        }
+      },
+      "screensavers": [],
+      "homeyCommunityTopicId": null,
+      "state": "live",
+      "stateChangedAt": "2026-12-21T09:35:53.696Z",
+      "bugs": "https://github.com/jesperhardyson/sopor/issues",
+      "homepage": "https://sopor.hardyson.se",
+      "support": "https://github.com/jesperhardyson/sopor/issues",
+      "source": "https://github.com/jesperhardyson/sopor/tree/main/integrations/homey",
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "When an area is retired, the device shows a warning and Repair lets you choose the new area.",
+        "sv": "När ett område läggs ner visar enheten en varning, och under Reparera väljer du det nya området."
+      },
+      "compatibility": ">=12.3.0",
+      "tags": null,
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "1.5.0",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "6ae6017e5776bdf41f8a2204",
+      "type": "user",
+      "userId": "5bfbb5e733241b3f4a5df7c3",
+      "name": "Jesper Hardyson",
+      "verified": false
+    },
+    "communityTopicId": null
+  },
+  {
+    "id": "com.qingping.airmonitor",
+    "rating": null,
+    "liveBuild": {
+      "id": 3,
+      "name": {
+        "en": "Qingping Air Monitor",
+        "nl": "Qingping Luchtmonitor"
+      },
+      "version": "1.0.3",
+      "readme": {
+        "en": "Stuffy room, tired head? Qingping Air Monitor brings the readings of your Qingping air quality monitors into Homey, so you always know how fresh the air in your home really is. CO₂, fine dust (PM2.5 and PM10), temperature and humidity show up on your devices and in Insights, so you can spot patterns over days and weeks.\n\nLet Homey act on it: get a notification, switch on the ventilation or start the air purifier as soon as CO₂ or fine dust rises above a level you choose.\n",
+        "nl": "Benauwde kamer, suf hoofd? Qingping Luchtmonitor brengt de metingen van je Qingping-luchtkwaliteitsmeters naar Homey, zodat je altijd weet hoe fris de lucht in huis echt is. CO₂, fijnstof (PM2.5 en PM10), temperatuur en luchtvochtigheid zie je bij je apparaten en in Insights, zodat je patronen over dagen en weken ontdekt.\n\nLaat Homey er iets mee doen: ontvang een melding, zet de ventilatie aan of start de luchtreiniger zodra CO₂ of fijnstof boven een door jou gekozen waarde komt.\n"
+      },
+      "description": {
+        "en": "Know exactly when it is time to open a window.",
+        "nl": "Weet precies wanneer het tijd is om een raam open te zetten."
+      },
+      "category": "climate",
+      "brandColor": "#1C2B2D",
+      "icon": "https://apps.homeycdn.net/app/com.qingping.airmonitor/3/5f86da87-c9a2-4a32-87ff-2fb14a4bd01b/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.qingping.airmonitor/3/5f86da87-c9a2-4a32-87ff-2fb14a4bd01b/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.qingping.airmonitor/3/5f86da87-c9a2-4a32-87ff-2fb14a4bd01b/assets/images/large.png",
+      "drivers": [
+        {
+          "id": "air-monitor",
+          "name": {
+            "en": "Air Monitor",
+            "nl": "Luchtmonitor"
+          },
+          "class": "sensor",
+          "capabilities": [
+            "measure_temperature",
+            "measure_humidity",
+            "measure_co2",
+            "measure_pm25",
+            "measure_pm10"
+          ],
+          "capabilitiesOptions": {
+            "measure_temperature": {
+              "title": {
+                "en": "Temperature",
+                "nl": "Temperatuur"
+              }
+            },
+            "measure_humidity": {
+              "title": {
+                "en": "Humidity",
+                "nl": "Vochtigheid"
+              }
+            },
+            "measure_co2": {
+              "title": {
+                "en": "CO₂",
+                "nl": "CO₂"
+              }
+            },
+            "measure_pm25": {
+              "title": {
+                "en": "PM2.5",
+                "nl": "PM2.5"
+              }
+            },
+            "measure_pm10": {
+              "title": {
+                "en": "PM10",
+                "nl": "PM10"
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.qingping.airmonitor/3/5f86da87-c9a2-4a32-87ff-2fb14a4bd01b/drivers/air-monitor/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.qingping.airmonitor/3/5f86da87-c9a2-4a32-87ff-2fb14a4bd01b/drivers/air-monitor/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.qingping.airmonitor/3/5f86da87-c9a2-4a32-87ff-2fb14a4bd01b/drivers/air-monitor/assets/icon.svg",
+          "connectivity": null
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "co2_threshold_exceeded",
+            "title": {
+              "en": "CO₂ rises above a value",
+              "nl": "CO₂ stijgt boven een waarde"
+            },
+            "titleFormatted": {
+              "en": "CO₂ exceeds [[threshold]] ppm",
+              "nl": "CO₂ overschrijdt [[threshold]] ppm"
+            },
+            "hint": {
+              "en": "Triggered when CO₂ level rises above the set threshold.",
+              "nl": "Geactiveerd wanneer het CO₂-niveau boven de ingestelde drempelwaarde stijgt."
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=air-monitor"
+              },
+              {
+                "name": "threshold",
+                "type": "number",
+                "placeholder": {
+                  "en": "ppm",
+                  "nl": "ppm"
+                },
+                "min": 400,
+                "max": 5000
+              }
+            ],
+            "tokens": [
+              {
+                "name": "co2",
+                "type": "number",
+                "title": {
+                  "en": "CO₂ (ppm)",
+                  "nl": "CO₂ (ppm)"
+                }
+              }
+            ]
+          },
+          {
+            "id": "pm25_threshold_exceeded",
+            "title": {
+              "en": "PM2.5 rises above a value",
+              "nl": "PM2.5 stijgt boven een waarde"
+            },
+            "titleFormatted": {
+              "en": "PM2.5 exceeds [[threshold]] μg/m³",
+              "nl": "PM2.5 overschrijdt [[threshold]] μg/m³"
+            },
+            "hint": {
+              "en": "Triggered when PM2.5 concentration rises above the set threshold.",
+              "nl": "Geactiveerd wanneer de PM2.5-concentratie boven de ingestelde drempelwaarde stijgt."
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=air-monitor"
+              },
+              {
+                "name": "threshold",
+                "type": "number",
+                "placeholder": {
+                  "en": "μg/m³",
+                  "nl": "μg/m³"
+                },
+                "min": 0,
+                "max": 1000
+              }
+            ],
+            "tokens": [
+              {
+                "name": "pm25",
+                "type": "number",
+                "title": {
+                  "en": "PM2.5 (μg/m³)",
+                  "nl": "PM2.5 (μg/m³)"
+                }
+              }
+            ]
+          },
+          {
+            "id": "pm10_threshold_exceeded",
+            "title": {
+              "en": "PM10 rises above a value",
+              "nl": "PM10 stijgt boven een waarde"
+            },
+            "titleFormatted": {
+              "en": "PM10 exceeds [[threshold]] μg/m³",
+              "nl": "PM10 overschrijdt [[threshold]] μg/m³"
+            },
+            "hint": {
+              "en": "Triggered when PM10 concentration rises above the set threshold.",
+              "nl": "Geactiveerd wanneer de PM10-concentratie boven de ingestelde drempelwaarde stijgt."
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=air-monitor"
+              },
+              {
+                "name": "threshold",
+                "type": "number",
+                "placeholder": {
+                  "en": "μg/m³",
+                  "nl": "μg/m³"
+                },
+                "min": 0,
+                "max": 1000
+              }
+            ],
+            "tokens": [
+              {
+                "name": "pm10",
+                "type": "number",
+                "title": {
+                  "en": "PM10 (μg/m³)",
+                  "nl": "PM10 (μg/m³)"
+                }
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "co2_is_above",
+            "title": {
+              "en": "CO₂ !{{is|is not}} above",
+              "nl": "CO₂ !{{is|is niet}} boven"
+            },
+            "titleFormatted": {
+              "en": "CO₂ !{{is|is not}} above [[threshold]] ppm",
+              "nl": "CO₂ !{{is|is niet}} boven [[threshold]] ppm"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=air-monitor"
+              },
+              {
+                "name": "threshold",
+                "type": "number",
+                "placeholder": {
+                  "en": "ppm",
+                  "nl": "ppm"
+                }
+              }
+            ]
+          },
+          {
+            "id": "pm25_is_above",
+            "title": {
+              "en": "PM2.5 !{{is|is not}} above",
+              "nl": "PM2.5 !{{is|is niet}} boven"
+            },
+            "titleFormatted": {
+              "en": "PM2.5 !{{is|is not}} above [[threshold]] μg/m³",
+              "nl": "PM2.5 !{{is|is niet}} boven [[threshold]] μg/m³"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=air-monitor"
+              },
+              {
+                "name": "threshold",
+                "type": "number",
+                "placeholder": {
+                  "en": "μg/m³",
+                  "nl": "μg/m³"
+                }
+              }
+            ]
+          },
+          {
+            "id": "pm10_is_above",
+            "title": {
+              "en": "PM10 !{{is|is not}} above",
+              "nl": "PM10 !{{is|is niet}} boven"
+            },
+            "titleFormatted": {
+              "en": "PM10 !{{is|is not}} above [[threshold]] μg/m³",
+              "nl": "PM10 !{{is|is niet}} boven [[threshold]] μg/m³"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=air-monitor"
+              },
+              {
+                "name": "threshold",
+                "type": "number",
+                "placeholder": {
+                  "en": "μg/m³",
+                  "nl": "μg/m³"
+                }
+              }
+            ]
+          },
+          {
+            "id": "humidity_is_above",
+            "title": {
+              "en": "Humidity !{{is|is not}} above",
+              "nl": "Vochtigheid !{{is|is niet}} boven"
+            },
+            "titleFormatted": {
+              "en": "Humidity !{{is|is not}} above [[threshold]]%",
+              "nl": "Vochtigheid !{{is|is niet}} boven [[threshold]]%"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=air-monitor"
+              },
+              {
+                "name": "threshold",
+                "type": "number",
+                "placeholder": {
+                  "en": "%",
+                  "nl": "%"
+                }
+              }
+            ]
+          }
+        ],
+        "actions": null
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": 161005,
+      "state": "live",
+      "stateChangedAt": "2026-12-21T10:21:32.404Z",
+      "bugs": "https://github.com/wdool/com.qingping.airmonitor/issues",
+      "homepage": "https://www.qingping.co",
+      "support": null,
+      "source": "https://github.com/wdool/com.qingping.airmonitor",
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "New app and device photos"
+      },
+      "compatibility": ">=12.2.0",
+      "tags": {
+        "en": [
+          "air quality",
+          "CO2",
+          "PM2.5",
+          "PM10",
+          "temperature",
+          "humidity",
+          "Qingping",
+          "Cleargrass",
+          "indoor",
+          "sensor"
+        ],
+        "nl": [
+          "luchtkwaliteit",
+          "CO2",
+          "PM2.5",
+          "PM10",
+          "temperatuur",
+          "vochtigheid",
+          "Qingping",
+          "Cleargrass",
+          "binnen",
+          "sensor"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "1.0.3",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "6923456d66abe4254749a827",
+      "type": "user",
+      "userId": "5a6328ba2d37656f41d882c7",
+      "name": "Wout van den Dool",
+      "verified": false
+    },
+    "communityTopicId": 161005
   }
 ]
