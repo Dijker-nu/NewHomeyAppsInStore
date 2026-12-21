@@ -958,5 +958,113 @@
     "updatedAt": "2026-12-21T10:51:08.058Z",
     "communityTopicId": 161005,
     "discoveredAt": "2026-12-21T10:51:07.036Z"
+  },
+  {
+    "appId": "com.xcthings",
+    "name": "Linklemo",
+    "developerName": "Sven Serlier",
+    "developerId": "68e268c515677f0f51ffe6f4",
+    "version": "1.0.1",
+    "sourceRepository": "https://github.com/smarthomesven/homey-linklemo",
+    "publishedAt": "2026-12-21T20:30:52.345Z",
+    "updatedAt": "2026-12-21T20:30:52.345Z",
+    "communityTopicId": 163332,
+    "discoveredAt": "2026-12-21T20:30:52.344Z"
+  },
+  {
+    "appId": "nl.gykm.snapmaker",
+    "name": "Snapmaker",
+    "developerName": "Remco Gykm",
+    "developerId": "6a208efc095776559e79a6e6",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-21T20:30:52.345Z",
+    "updatedAt": "2026-12-21T20:30:52.345Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-21T20:30:52.344Z"
+  },
+  {
+    "appId": "eu.lvi.e3",
+    "name": "CleverTouch",
+    "developerName": "Lars Håkan",
+    "developerId": "6b1afc0ddd60bb9ef8cee4ac",
+    "version": "1.0.1",
+    "sourceRepository": "https://github.com/Laro1979/homey-clevertouch",
+    "publishedAt": "2026-12-21T20:30:52.819Z",
+    "updatedAt": "2026-12-21T20:30:52.819Z",
+    "communityTopicId": 163340,
+    "discoveredAt": "2026-12-21T20:30:52.344Z"
+  },
+  {
+    "appId": "com.thomassidor.affalddk",
+    "name": "Affald DK",
+    "developerName": "Thomas R. Sidor",
+    "developerId": "6a7cc169c6a80eeabce1bb26",
+    "version": "1.2.0",
+    "sourceRepository": "https://github.com/thomassidor/homey-affalddk",
+    "publishedAt": "2026-12-21T20:30:52.819Z",
+    "updatedAt": "2026-12-21T20:30:52.819Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-21T20:30:52.344Z"
+  },
+  {
+    "appId": "com.aimlapi.toolkit",
+    "name": "AIMLAPI Toolkit",
+    "developerName": "Maxim Naegels",
+    "developerId": "6b1d56fddd60bb9ef8cfb700",
+    "version": "2.1.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-21T20:30:53.251Z",
+    "updatedAt": "2026-12-21T20:30:53.251Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-21T20:30:52.344Z"
+  },
+  {
+    "appId": "com.sokesekken.pixelcurtain",
+    "name": "Pixel Curtain",
+    "developerName": "Sverre Rakkenes",
+    "developerId": "6b15d0fe7a55d7d5599961e7",
+    "version": "1.1.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-21T20:30:53.623Z",
+    "updatedAt": "2026-12-21T20:30:53.623Z",
+    "communityTopicId": 163165,
+    "discoveredAt": "2026-12-21T20:30:52.344Z"
+  },
+  {
+    "appId": "nl.senseshare",
+    "name": "SenseShare",
+    "developerName": "Jan-Kees de Rijke",
+    "developerId": "69906058cd19af4229e22d88",
+    "version": "1.0.5",
+    "sourceRepository": "https://github.com/jankeesder/homey-senseshare",
+    "publishedAt": "2026-12-21T20:30:53.623Z",
+    "updatedAt": "2026-12-21T20:30:53.623Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-21T20:30:52.344Z"
+  },
+  {
+    "appId": "com.KyleMichiels.iPixelLED-Bluetooth",
+    "name": "iPixel LED",
+    "developerName": "Kyle Michiels",
+    "developerId": "686eca2d9a8375f11d4b6dab",
+    "version": "4.2.5",
+    "sourceRepository": "https://github.com/misterk99/com.KyleMichiels.iPixelLED-Bluetooth",
+    "publishedAt": "2026-12-21T20:30:53.945Z",
+    "updatedAt": "2026-12-21T20:30:53.945Z",
+    "communityTopicId": 144909,
+    "discoveredAt": "2026-12-21T20:30:52.344Z"
+  },
+  {
+    "appId": "be.heatmiserneo",
+    "name": "Heatmiser",
+    "developerName": "Danny van Soerland",
+    "developerId": "69cc140b699c29709ca3a1dc",
+    "version": "1.4.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-21T20:30:53.945Z",
+    "updatedAt": "2026-12-21T20:30:53.945Z",
+    "communityTopicId": 163093,
+    "discoveredAt": "2026-12-21T20:30:52.344Z"
   }
 ]
