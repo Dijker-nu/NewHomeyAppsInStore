@@ -21294,5 +21294,38 @@
     "publishedAt": "2026-12-22T10:27:48.041Z",
     "updatedAt": "2026-12-22T10:27:48.041Z",
     "communityTopicId": null
+  },
+  {
+    "appId": "fr.cpistre.globalscheduler",
+    "name": "Global Scheduler",
+    "developerName": "Christophe Pistre",
+    "developerId": "6af970c60f89e422d5f65196",
+    "version": "2.2.0",
+    "sourceRepository": "https://github.com/chrisdecagnes/homey-global-schleduler",
+    "publishedAt": "2026-12-22T15:22:53.322Z",
+    "updatedAt": "2026-12-22T15:22:53.322Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "fr.cpistre.thermoplan",
+    "name": "ThermoPlan",
+    "developerName": "Christophe Pistre",
+    "developerId": "6af970c60f89e422d5f65196",
+    "version": "3.1.2",
+    "sourceRepository": "https://github.com/chrisdecagnes/ThermoPlan",
+    "publishedAt": "2026-12-22T15:22:53.797Z",
+    "updatedAt": "2026-12-22T15:22:53.797Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.msd.graph",
+    "name": "Graph Widgets",
+    "developerName": "Michal Stráník",
+    "developerId": "62cfe4f7d13d04b0df74848f",
+    "version": "1.0.3",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-22T15:22:54.148Z",
+    "updatedAt": "2026-12-22T15:22:54.148Z",
+    "communityTopicId": null
   }
 ]

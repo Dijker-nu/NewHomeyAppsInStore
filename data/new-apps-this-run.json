@@ -1,605 +1,757 @@
 [
   {
-    "id": "be.charlesarnaud.stroohm",
+    "id": "fr.cpistre.globalscheduler",
     "rating": null,
     "liveBuild": {
       "id": 3,
       "name": {
-        "en": "Stroohm",
-        "fr": "Stroohm",
-        "nl": "Stroohm",
-        "de": "Stroohm",
-        "it": "Stroohm"
+        "en": "Global Scheduler",
+        "fr": "Global Scheduler"
       },
-      "version": "1.0.2",
+      "version": "2.2.0",
       "readme": {
-        "en": "Charging your company car at home and getting refunded through STROOHM? Stroohm brings it all into Homey: the kWh you charged, the refund due this month, what is still pending and everything refunded since day one. Set your own electricity tariff, including day/night, and see what home charging really earns or costs you each month, next to your public charging.\n\nUse the values in Flows, on your dashboard or as the device indicator, and export a monthly report instead of rebuilding an Excel sheet. Your data stays on your Homey. This community app is not affiliated with STROOHM or Monta.\n",
-        "de": "Sie laden Ihren Firmenwagen zu Hause und erhalten die Kosten über STROOHM erstattet? Stroohm bringt alles in Homey: die geladenen kWh, die fällige Erstattung dieses Monats, was noch aussteht und alles, was seit Beginn erstattet wurde. Legen Sie Ihren eigenen Stromtarif fest, auch Tag/Nacht, und sehen Sie, was Ihnen das Laden zu Hause jeden Monat wirklich einbringt oder kostet, neben Ihrem öffentlichen Laden.\n\nNutzen Sie die Werte in Flows, auf Ihrem Dashboard oder als Geräteanzeige und exportieren Sie einen Monatsbericht, statt eine Excel-Tabelle nachzubauen. Ihre Daten bleiben auf Ihrem Homey. Diese Community-App steht in keiner Verbindung zu STROOHM oder Monta.\n",
-        "fr": "Vous rechargez votre voiture de société à domicile et êtes remboursé via STROOHM ? Stroohm rassemble tout dans Homey : les kWh rechargés, le remboursement dû ce mois-ci, ce qui est encore en attente et tout ce qui a été remboursé depuis le début. Encodez votre propre tarif d'électricité, jour/nuit compris, et voyez ce que la recharge à domicile vous rapporte ou vous coûte réellement chaque mois, à côté de vos recharges publiques.\n\nUtilisez les valeurs dans vos Flows, sur votre tableau de bord ou comme indicateur de l'appareil, et exportez un rapport mensuel au lieu de refaire un fichier Excel. Vos données restent sur votre Homey. Cette app communautaire n'est pas affiliée à STROOHM ni à Monta.\n",
-        "it": "Ricarichi a casa l'auto aziendale e vieni rimborsato tramite STROOHM? Stroohm porta tutto in Homey: i kWh ricaricati, il rimborso dovuto questo mese, quanto è ancora in attesa e tutto ciò che è stato rimborsato dall'inizio. Imposta la tua tariffa elettrica, anche giorno/notte, e scopri quanto ti rende o ti costa davvero ogni mese la ricarica a casa, accanto alle ricariche pubbliche.\n\nUsa i valori nei Flow, sulla dashboard o come indicatore del dispositivo, ed esporta un report mensile invece di ricostruire un foglio Excel. I tuoi dati restano sul tuo Homey. Questa app della community non è affiliata a STROOHM né a Monta.\n",
-        "nl": "Laad je je bedrijfswagen thuis op en word je terugbetaald via STROOHM? Stroohm brengt alles naar Homey: de geladen kWh, de terugbetaling van deze maand, wat nog openstaat en alles wat sinds het begin is terugbetaald. Stel je eigen elektriciteitstarief in, ook dag/nacht, en zie wat thuisladen je elke maand echt oplevert of kost, naast je openbaar laden.\n\nGebruik de waarden in Flows, op je dashboard of als apparaatindicator, en exporteer een maandrapport in plaats van een Excel-bestand na te bouwen. Je gegevens blijven op je Homey. Deze community-app is niet verbonden aan STROOHM of Monta.\n"
+        "en": "Global Scheduler runs weekly time schedules for your devices: on/off sockets (water heater, fragrance diffuser, mosquito killer...), dimmable lights, blinds and roller shutters, whatever their brand or protocol.\n\nCreate several named schedules per device, each with a period of validity (all year, a season — dates are adjustable — or custom dates). For each time slot choose the days, start and end time, and the action: on/off, light intensity in %, or for blinds up, down, opening % or slats %.\n\nWith the free UserPlan and SeasonPlan apps, a schedule can take the occupants into account (teleworking, home, asleep, on holiday), as well as the real season, heatwaves and weather alerts (raise the blinds before strong wind). When several schedules control the same device, priority is clear: weather alert, then heatwave, then occupants, then the normal schedule.\n\nA device changed by hand is detected: you choose to respect that change, to let the schedule take over again after a delay in minutes, or to restore the planned state. New in 2.2: timers. An on/off device (for example a bathroom heater) switches itself off after the chosen time every time it is switched on, with a « Timer » widget and Flow cards.\n\nA weekly timeline, test buttons, a command log, a dashboard widget, a holiday mode and Flow cards help you keep track of everything.\n",
+        "fr": "Global Scheduler programme vos appareils selon un calendrier jour / heure : prises ON/OFF (chauffe-eau, diffuseur de parfum, anti-moustique…), lumières à variateur, stores et volets roulants, quels que soient leur marque et leur protocole.\n\nCréez plusieurs programmes nommés par appareil, chacun avec une période de validité (toute l'année, une saison — dates réglables — ou dates au choix). Pour chaque plage horaire, choisissez les jours, l'heure de début et de fin, et l'action : ON/OFF, intensité en %, ou pour les stores haut, bas, ouverture % ou lames %.\n\nAvec les apps gratuites UserPlan et SeasonPlan, un programme peut tenir compte des habitants (télétravail, présence, sommeil, congés), de la saison réelle, de la canicule et des alertes météo (remonter les stores avant un coup de vent). Quand plusieurs programmes commandent le même appareil, la priorité est claire : alerte météo, puis canicule, puis habitants, puis programme normal.\n\nUn appareil changé à la main est repéré : vous choisissez de respecter ce choix, de laisser le programme reprendre la main après un délai en minutes, ou de remettre l'état prévu. Nouveau en 2.2 : des minuteries. Un appareil ON/OFF (par exemple le radiateur de la salle de bain) s'éteint tout seul après la durée choisie chaque fois qu'il est allumé, avec un widget « Minuterie » et des cartes Flow.\n\nUne frise hebdomadaire, des boutons de test, un journal des commandes, un widget de tableau de bord, un mode vacances et des cartes Flow permettent de tout suivre.\n"
       },
       "description": {
-        "en": "Your home-charging refund, down to the cent",
-        "fr": "Votre remboursement de recharge à domicile, au centime près",
-        "nl": "Je terugbetaling voor thuisladen, tot op de cent",
-        "de": "Ihre Erstattung fürs Laden zu Hause, auf den Cent genau",
-        "it": "Il rimborso della tua ricarica a casa, al centesimo"
+        "en": "Your home follows your rhythm, automatically",
+        "fr": "Votre maison suit votre rythme, automatiquement"
       },
-      "category": "energy",
-      "brandColor": "#0E9F7E",
-      "icon": "https://apps.homeycdn.net/app/be.charlesarnaud.stroohm/3/4d8c1b48-9455-4a3e-a5a7-95f2342e75f9/assets/icon.svg",
-      "imageSmall": "https://apps.homeycdn.net/app/be.charlesarnaud.stroohm/3/4d8c1b48-9455-4a3e-a5a7-95f2342e75f9/assets/images/small.png",
-      "imageLarge": "https://apps.homeycdn.net/app/be.charlesarnaud.stroohm/3/4d8c1b48-9455-4a3e-a5a7-95f2342e75f9/assets/images/large.png",
-      "drivers": [
-        {
-          "id": "driver",
-          "name": {
-            "en": "Stroohm",
-            "fr": "Stroohm",
-            "nl": "Stroohm",
-            "de": "Stroohm",
-            "it": "Stroohm"
-          },
-          "class": "other",
-          "capabilities": [
-            "measure_stroohm_cost_per_kwh_month",
-            "measure_stroohm_home_cost_month",
-            "measure_stroohm_home_kwh_month",
-            "measure_stroohm_home_kwh_prev_month",
-            "measure_stroohm_home_kwh_total",
-            "measure_stroohm_home_kwh_year",
-            "measure_stroohm_home_share_month",
-            "measure_stroohm_home_share_total",
-            "measure_stroohm_home_share_year",
-            "measure_stroohm_last_session_kwh",
-            "measure_stroohm_last_session_refund",
-            "measure_stroohm_net_month",
-            "measure_stroohm_net_total",
-            "measure_stroohm_net_year",
-            "measure_stroohm_public_amount_month",
-            "measure_stroohm_public_amount_total",
-            "measure_stroohm_public_amount_year",
-            "measure_stroohm_public_kwh_month",
-            "measure_stroohm_public_kwh_total",
-            "measure_stroohm_public_kwh_year",
-            "measure_stroohm_rate",
-            "measure_stroohm_refund_due_month",
-            "measure_stroohm_refund_due_prev_month",
-            "measure_stroohm_refund_due_total",
-            "measure_stroohm_refund_due_year",
-            "measure_stroohm_refund_paid_total",
-            "measure_stroohm_refund_pending",
-            "measure_stroohm_refund_projection_month",
-            "stroohm_last_session_date"
-          ],
-          "imageSmall": "https://apps.homeycdn.net/app/be.charlesarnaud.stroohm/3/4d8c1b48-9455-4a3e-a5a7-95f2342e75f9/drivers/driver/assets/images/small.png",
-          "imageLarge": "https://apps.homeycdn.net/app/be.charlesarnaud.stroohm/3/4d8c1b48-9455-4a3e-a5a7-95f2342e75f9/drivers/driver/assets/images/large.png",
-          "platforms": [
-            "local"
-          ],
-          "connectivity": [
-            "cloud"
-          ],
-          "icon": "https://apps.homeycdn.net/app/be.charlesarnaud.stroohm/3/4d8c1b48-9455-4a3e-a5a7-95f2342e75f9/drivers/driver/assets/icon.svg"
-        }
-      ],
+      "category": "tools",
+      "brandColor": "#2E7D5B",
+      "icon": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/assets/images/large.png",
+      "drivers": null,
       "flow": {
         "triggers": [
           {
-            "id": "home_session_ended",
+            "id": "plan_switched",
             "title": {
-              "en": "Home charging session ended",
-              "fr": "Session de recharge maison terminée",
-              "nl": "Thuislaadsessie beëindigd",
-              "de": "Ladevorgang zu Hause beendet",
-              "it": "Sessione di ricarica a casa terminata"
+              "en": "A schedule controlled a device",
+              "fr": "Un programme a commandé un appareil"
             },
-            "args": [
-              {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=driver"
-              }
-            ],
+            "hint": {
+              "en": "Starts a Flow each time a schedule switches or moves a device (start or end of a time slot, return from holiday mode, re-apply).",
+              "fr": "Démarre un Flow chaque fois qu'un programme allume, éteint ou déplace un appareil (début ou fin de plage, fin du mode vacances, réapplication)."
+            },
             "tokens": [
               {
-                "name": "kwh",
-                "type": "number",
+                "name": "plan",
+                "type": "string",
                 "title": {
-                  "en": "kWh",
-                  "fr": "kWh",
-                  "nl": "kWh",
-                  "de": "kWh",
-                  "it": "kWh"
+                  "en": "Schedule",
+                  "fr": "Programme"
                 },
-                "example": 12.4
+                "example": {
+                  "en": "Water heater",
+                  "fr": "Chauffe-eau"
+                }
               },
               {
-                "name": "refund",
-                "type": "number",
+                "name": "device",
+                "type": "string",
                 "title": {
-                  "en": "Refund",
-                  "fr": "Remboursement",
-                  "nl": "Terugbetaling",
-                  "de": "Rückerstattung",
-                  "it": "Rimborso"
+                  "en": "Device",
+                  "fr": "Appareil"
                 },
-                "example": 4.69
+                "example": {
+                  "en": "Socket",
+                  "fr": "Prise"
+                }
               },
               {
-                "name": "net",
-                "type": "number",
+                "name": "state",
+                "type": "boolean",
                 "title": {
-                  "en": "Net result",
-                  "fr": "Gain/perte",
-                  "nl": "Nettoresultaat",
-                  "de": "Nettoergebnis",
-                  "it": "Risultato netto"
+                  "en": "On",
+                  "fr": "Allumé"
                 },
-                "example": -2.1
+                "example": true
+              },
+              {
+                "name": "action",
+                "type": "string",
+                "title": {
+                  "en": "Action",
+                  "fr": "Action"
+                },
+                "example": {
+                  "en": "ON 60 %",
+                  "fr": "Ouverture 40 %"
+                }
               }
             ]
           },
           {
-            "id": "month_closed",
+            "id": "timer_started",
             "title": {
-              "en": "A month has been closed",
-              "fr": "Un mois vient d'être clôturé",
-              "nl": "Een maand is afgesloten",
-              "de": "Ein Monat wurde abgeschlossen",
-              "it": "Un mese è stato chiuso"
+              "en": "A timer started",
+              "fr": "Une minuterie a démarré"
+            },
+            "titleFormatted": {
+              "en": "The timer of [[device]] started",
+              "fr": "La minuterie de [[device]] a démarré"
+            },
+            "hint": {
+              "en": "Fires when the device is switched on with timer mode enabled, or by the card « Turn on for a set time ».",
+              "fr": "Se déclenche quand l'appareil est allumé avec le mode minuterie actif, ou par la carte « Allumer pendant une durée »."
             },
             "args": [
               {
-                "type": "device",
+                "type": "autocomplete",
                 "name": "device",
-                "filter": "driver_id=driver"
+                "title": {
+                  "en": "Device",
+                  "fr": "Appareil"
+                },
+                "placeholder": {
+                  "en": "Device with a timer",
+                  "fr": "Appareil avec minuterie"
+                }
               }
             ],
             "tokens": [
               {
-                "name": "month",
+                "name": "device",
                 "type": "string",
                 "title": {
-                  "en": "Month",
-                  "fr": "Mois",
-                  "nl": "Maand",
-                  "de": "Monat",
-                  "it": "Mese"
+                  "en": "Device",
+                  "fr": "Appareil"
                 },
-                "example": "2026-10"
+                "example": {
+                  "en": "Bathroom heater",
+                  "fr": "Radiateur salle de bain"
+                }
               },
               {
-                "name": "kwh",
+                "name": "duration",
                 "type": "number",
                 "title": {
-                  "en": "Home kWh",
-                  "fr": "kWh maison",
-                  "nl": "kWh thuis",
-                  "de": "kWh zu Hause",
-                  "it": "kWh a casa"
+                  "en": "Duration (min)",
+                  "fr": "Durée (min)"
                 },
-                "example": 130
-              },
-              {
-                "name": "due",
-                "type": "number",
-                "title": {
-                  "en": "Refund due",
-                  "fr": "Remboursement dû",
-                  "nl": "Verschuldigd",
-                  "de": "Fällige Rückerstattung",
-                  "it": "Rimborso dovuto"
-                },
-                "example": 49.1
-              },
-              {
-                "name": "pending",
-                "type": "number",
-                "title": {
-                  "en": "Pending",
-                  "fr": "En attente",
-                  "nl": "In afwachting",
-                  "de": "Ausstehend",
-                  "it": "In attesa"
-                },
-                "example": 14.3
+                "example": 30
               }
             ]
           },
           {
-            "id": "public_session_ended",
+            "id": "timer_finished",
             "title": {
-              "en": "Public charging session ended",
-              "fr": "Session de recharge publique terminée",
-              "nl": "Openbare laadsessie beëindigd",
-              "de": "Öffentlicher Ladevorgang beendet",
-              "it": "Sessione di ricarica pubblica terminata"
+              "en": "A timer finished",
+              "fr": "Une minuterie est terminée"
+            },
+            "titleFormatted": {
+              "en": "The timer of [[device]] finished",
+              "fr": "La minuterie de [[device]] est terminée"
+            },
+            "hint": {
+              "en": "Fires when the device was switched off automatically at the end of its timer.",
+              "fr": "Se déclenche quand l'appareil a été éteint automatiquement à la fin de sa minuterie."
             },
             "args": [
               {
-                "type": "device",
+                "type": "autocomplete",
                 "name": "device",
-                "filter": "driver_id=driver"
+                "title": {
+                  "en": "Device",
+                  "fr": "Appareil"
+                },
+                "placeholder": {
+                  "en": "Device with a timer",
+                  "fr": "Appareil avec minuterie"
+                }
               }
             ],
             "tokens": [
               {
-                "name": "kwh",
-                "type": "number",
-                "title": {
-                  "en": "kWh",
-                  "fr": "kWh",
-                  "nl": "kWh",
-                  "de": "kWh",
-                  "it": "kWh"
-                },
-                "example": 22.1
-              },
-              {
-                "name": "amount",
-                "type": "number",
-                "title": {
-                  "en": "Amount",
-                  "fr": "Montant",
-                  "nl": "Bedrag",
-                  "de": "Betrag",
-                  "it": "Importo"
-                },
-                "example": 14.2
-              }
-            ]
-          },
-          {
-            "id": "rate_changed",
-            "title": {
-              "en": "The refund rate changed",
-              "fr": "Le taux de remboursement a changé",
-              "nl": "Het terugbetalingstarief is gewijzigd",
-              "de": "Der Erstattungssatz hat sich geändert",
-              "it": "La tariffa di rimborso è cambiata"
-            },
-            "args": [
-              {
-                "type": "device",
                 "name": "device",
-                "filter": "driver_id=driver"
-              }
-            ],
-            "tokens": [
-              {
-                "name": "old_rate",
-                "type": "number",
-                "title": {
-                  "en": "Old rate",
-                  "fr": "Ancien taux",
-                  "nl": "Oud tarief",
-                  "de": "Alter Satz",
-                  "it": "Tariffa precedente"
-                },
-                "example": 0.378
-              },
-              {
-                "name": "new_rate",
-                "type": "number",
-                "title": {
-                  "en": "New rate",
-                  "fr": "Nouveau taux",
-                  "nl": "Nieuw tarief",
-                  "de": "Neuer Satz",
-                  "it": "Nuova tariffa"
-                },
-                "example": 0.39
-              }
-            ]
-          },
-          {
-            "id": "report_ready",
-            "title": {
-              "en": "A monthly report is ready",
-              "fr": "Un rapport mensuel est prêt",
-              "nl": "Een maandrapport is klaar",
-              "de": "Ein Monatsbericht ist bereit",
-              "it": "Un report mensile è pronto"
-            },
-            "args": [
-              {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=driver"
-              }
-            ],
-            "tokens": [
-              {
-                "name": "month",
                 "type": "string",
                 "title": {
-                  "en": "Month",
-                  "fr": "Mois",
-                  "nl": "Maand",
-                  "de": "Monat",
-                  "it": "Mese"
+                  "en": "Device",
+                  "fr": "Appareil"
                 },
-                "example": "2026-10"
-              },
-              {
-                "name": "summary",
-                "type": "string",
-                "title": {
-                  "en": "Summary",
-                  "fr": "Résumé",
-                  "nl": "Samenvatting",
-                  "de": "Zusammenfassung",
-                  "it": "Riepilogo"
-                },
-                "example": "2026-10 : 130 kWh, 49,10 € dus, 49,10 € reçus."
-              },
-              {
-                "name": "csv",
-                "type": "string",
-                "title": {
-                  "en": "CSV",
-                  "fr": "CSV",
-                  "nl": "CSV",
-                  "de": "CSV",
-                  "it": "CSV"
-                },
-                "example": "Mois;kWh maison;Remboursement dû (€)"
-              },
-              {
-                "name": "kwh",
-                "type": "number",
-                "title": {
-                  "en": "Home kWh",
-                  "fr": "kWh maison",
-                  "nl": "kWh thuis",
-                  "de": "kWh zu Hause",
-                  "it": "kWh a casa"
-                },
-                "example": 130
-              },
-              {
-                "name": "due",
-                "type": "number",
-                "title": {
-                  "en": "Refund due",
-                  "fr": "Remboursement dû",
-                  "nl": "Verschuldigd",
-                  "de": "Fällige Rückerstattung",
-                  "it": "Rimborso dovuto"
-                },
-                "example": 49.1
-              },
-              {
-                "name": "paid",
-                "type": "number",
-                "title": {
-                  "en": "Received",
-                  "fr": "Reçu",
-                  "nl": "Ontvangen",
-                  "de": "Erhalten",
-                  "it": "Ricevuto"
-                },
-                "example": 49.1
-              },
-              {
-                "name": "pending",
-                "type": "number",
-                "title": {
-                  "en": "Pending",
-                  "fr": "En attente",
-                  "nl": "In afwachting",
-                  "de": "Ausstehend",
-                  "it": "In attesa"
-                },
-                "example": 0
+                "example": {
+                  "en": "Bathroom heater",
+                  "fr": "Radiateur salle de bain"
+                }
               }
             ]
           }
         ],
         "conditions": [
           {
-            "id": "net_negative",
+            "id": "plan_enabled",
             "title": {
-              "en": "The result this month is negative",
-              "fr": "Le résultat de ce mois est négatif",
-              "nl": "Het resultaat van deze maand is negatief",
-              "de": "Das Ergebnis dieses Monats ist negativ",
-              "it": "Il risultato di questo mese è negativo"
+              "en": "Schedule !{{is|is not}} enabled",
+              "fr": "Le programme !{{est|n'est pas}} actif"
             },
             "titleFormatted": {
-              "en": "This month's result is !{{negative|not negative}}",
-              "fr": "Le résultat de ce mois est !{{négatif|non négatif}}",
-              "nl": "Het resultaat van deze maand is !{{negatief|niet negatief}}",
-              "de": "Das Ergebnis dieses Monats ist !{{negativ|nicht negativ}}",
-              "it": "Il risultato di questo mese !{{è negativo|non è negativo}}"
+              "en": "Schedule [[plan]] !{{is|is not}} enabled",
+              "fr": "Le programme [[plan]] !{{est|n'est pas}} actif"
+            },
+            "hint": {
+              "en": "Checks the ON/OFF switch of the schedule. An enabled schedule controls its devices during its period of validity.",
+              "fr": "Vérifie l'interrupteur ON/OFF du programme. Un programme actif commande ses appareils pendant sa période de validité."
             },
             "args": [
               {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=driver"
+                "type": "autocomplete",
+                "name": "plan",
+                "title": {
+                  "en": "Schedule",
+                  "fr": "Programme"
+                },
+                "placeholder": {
+                  "en": "Schedule",
+                  "fr": "Programme"
+                }
               }
             ]
           },
           {
-            "id": "pending_above",
+            "id": "scheduler_paused",
             "title": {
-              "en": "Pending refund is above an amount",
-              "fr": "Le remboursement en attente dépasse un montant",
-              "nl": "Terugbetaling in afwachting is hoger dan een bedrag",
-              "de": "Ausstehende Rückerstattung liegt über einem Betrag",
-              "it": "Il rimborso in attesa supera un importo"
+              "en": "Holiday mode !{{is|is not}} active",
+              "fr": "Le mode vacances !{{est|n'est pas}} actif"
+            },
+            "hint": {
+              "en": "While holiday mode is active, no schedule controls any device.",
+              "fr": "Tant que le mode vacances est actif, aucun programme ne commande d'appareil."
+            }
+          },
+          {
+            "id": "somebody_home",
+            "title": {
+              "en": "Somebody !{{is|is not}} home",
+              "fr": "Quelqu'un !{{est|n'est pas}} à la maison"
+            },
+            "hint": {
+              "en": "Uses the presence mode of Global Scheduler: in Automatic mode, somebody is home when at least one Homey user with location enabled is home; the Home and Away modes force the answer.",
+              "fr": "Suit le mode de présence de Global Scheduler : en mode Automatique, quelqu'un est à la maison quand au moins un utilisateur Homey dont la localisation est activée est présent ; les modes Présent et Absent imposent la réponse."
+            }
+          },
+          {
+            "id": "timer_mode_is_on",
+            "title": {
+              "en": "Timer mode !{{is|is not}} enabled",
+              "fr": "Le mode minuterie !{{est|n'est pas}} activé"
             },
             "titleFormatted": {
-              "en": "Pending refund is !{{above|not above}} [[amount]] €",
-              "fr": "Le remboursement en attente est !{{supérieur|inférieur ou égal}} à [[amount]] €",
-              "nl": "Terugbetaling in afwachting is !{{hoger|niet hoger}} dan [[amount]] €",
-              "de": "Ausstehende Rückerstattung liegt !{{über|nicht über}} [[amount]] €",
-              "it": "Il rimborso in attesa !{{supera|non supera}} [[amount]] €"
+              "en": "Timer mode of [[device]] !{{is|is not}} enabled",
+              "fr": "Le mode minuterie de [[device]] !{{est|n'est pas}} activé"
+            },
+            "hint": {
+              "en": "With timer mode on, the device switches itself off after its duration each time it is switched on.",
+              "fr": "Mode minuterie actif : l'appareil s'éteint tout seul après sa durée chaque fois qu'il est allumé."
             },
             "args": [
               {
-                "type": "device",
+                "type": "autocomplete",
                 "name": "device",
-                "filter": "driver_id=driver"
-              },
-              {
-                "name": "amount",
-                "type": "number",
                 "title": {
-                  "en": "Amount",
-                  "fr": "Montant",
-                  "nl": "Bedrag",
-                  "de": "Betrag",
-                  "it": "Importo"
+                  "en": "Device",
+                  "fr": "Appareil"
                 },
                 "placeholder": {
-                  "en": "50",
-                  "fr": "50",
-                  "nl": "50",
-                  "de": "50",
-                  "it": "50"
+                  "en": "Device with a timer",
+                  "fr": "Appareil avec minuterie"
+                }
+              }
+            ]
+          },
+          {
+            "id": "timer_is_running",
+            "title": {
+              "en": "A timer !{{is|is not}} running",
+              "fr": "Une minuterie !{{est|n'est pas}} en cours"
+            },
+            "titleFormatted": {
+              "en": "The timer of [[device]] !{{is|is not}} running",
+              "fr": "La minuterie de [[device]] !{{est|n'est pas}} en cours"
+            },
+            "hint": {
+              "en": "True while the device is on and its countdown has not finished.",
+              "fr": "Vrai tant que l'appareil est allumé et que son décompte n'est pas terminé."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "device",
+                "title": {
+                  "en": "Device",
+                  "fr": "Appareil"
                 },
-                "min": 0,
-                "step": 1
+                "placeholder": {
+                  "en": "Device with a timer",
+                  "fr": "Appareil avec minuterie"
+                }
               }
             ]
           }
         ],
         "actions": [
           {
-            "id": "month_report",
+            "id": "enable_plan",
             "title": {
-              "en": "Generate a monthly report",
-              "fr": "Générer un rapport mensuel",
-              "nl": "Maandrapport genereren",
-              "de": "Monatsbericht erstellen",
-              "it": "Genera un report mensile"
+              "en": "Enable a schedule",
+              "fr": "Activer un programme"
             },
             "titleFormatted": {
-              "en": "Generate the report of [[month]]",
-              "fr": "Générer le rapport de [[month]]",
-              "nl": "Rapport van [[month]] genereren",
-              "de": "Bericht für [[month]] erstellen",
-              "it": "Genera il report di [[month]]"
+              "en": "Enable schedule [[plan]]",
+              "fr": "Activer le programme [[plan]]"
+            },
+            "hint": {
+              "en": "Switches the schedule on: it immediately puts its devices in the planned state.",
+              "fr": "Active le programme : il met aussitôt ses appareils dans l'état prévu."
             },
             "args": [
               {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=driver"
-              },
-              {
-                "name": "month",
-                "type": "text",
+                "type": "autocomplete",
+                "name": "plan",
                 "title": {
-                  "en": "Month (YYYY-MM, empty = last month)",
-                  "fr": "Mois (AAAA-MM, vide = mois dernier)",
-                  "nl": "Maand (JJJJ-MM, leeg = vorige maand)",
-                  "de": "Monat (JJJJ-MM, leer = letzter Monat)",
-                  "it": "Mese (AAAA-MM, vuoto = mese scorso)"
+                  "en": "Schedule",
+                  "fr": "Programme"
                 },
                 "placeholder": {
-                  "en": "2026-10",
-                  "fr": "2026-10",
-                  "nl": "2026-10",
-                  "de": "2026-10",
-                  "it": "2026-10"
-                },
-                "required": false
+                  "en": "Schedule",
+                  "fr": "Programme"
+                }
               }
             ]
           },
           {
-            "id": "refresh_now",
+            "id": "disable_plan",
             "title": {
-              "en": "Refresh now",
-              "fr": "Actualiser maintenant",
-              "nl": "Nu vernieuwen",
-              "de": "Jetzt aktualisieren",
-              "it": "Aggiorna ora"
+              "en": "Disable a schedule",
+              "fr": "Désactiver un programme"
             },
             "titleFormatted": {
-              "en": "Refresh now",
-              "fr": "Actualiser maintenant",
-              "nl": "Nu vernieuwen",
-              "de": "Jetzt aktualisieren",
-              "it": "Aggiorna ora"
+              "en": "Disable schedule [[plan]]",
+              "fr": "Désactiver le programme [[plan]]"
+            },
+            "hint": {
+              "en": "Switches the schedule off: its devices are left as they are and no longer controlled by it.",
+              "fr": "Désactive le programme : ses appareils restent dans leur état actuel et ne sont plus commandés par lui."
             },
             "args": [
               {
-                "type": "device",
+                "type": "autocomplete",
+                "name": "plan",
+                "title": {
+                  "en": "Schedule",
+                  "fr": "Programme"
+                },
+                "placeholder": {
+                  "en": "Schedule",
+                  "fr": "Programme"
+                }
+              }
+            ]
+          },
+          {
+            "id": "apply_plans",
+            "title": {
+              "en": "Re-apply all schedules now",
+              "fr": "Réappliquer tous les programmes maintenant"
+            },
+            "hint": {
+              "en": "Sends the planned state to every device of the enabled schedules, and ends any manual takeover in progress.",
+              "fr": "Envoie l'état prévu à tous les appareils des programmes actifs, et met fin aux prises en main manuelles en cours."
+            }
+          },
+          {
+            "id": "pause_scheduler",
+            "title": {
+              "en": "Start holiday mode",
+              "fr": "Activer le mode vacances"
+            },
+            "hint": {
+              "en": "Stops all schedules until holiday mode is stopped. Devices stay as they are. Timers keep working.",
+              "fr": "Arrête tous les programmes jusqu'à l'arrêt du mode vacances. Les appareils restent dans leur état actuel. Les minuteries continuent de fonctionner."
+            }
+          },
+          {
+            "id": "pause_scheduler_days",
+            "title": {
+              "en": "Start holiday mode for a number of days",
+              "fr": "Activer le mode vacances pendant un nombre de jours"
+            },
+            "titleFormatted": {
+              "en": "Start holiday mode for [[days]] days",
+              "fr": "Activer le mode vacances pendant [[days]] jours"
+            },
+            "hint": {
+              "en": "Stops all schedules for this number of days. At the end, every device gets back the state planned by its schedule.",
+              "fr": "Arrête tous les programmes pendant ce nombre de jours. À la fin, chaque appareil retrouve l'état prévu par son programme."
+            },
+            "args": [
+              {
+                "type": "number",
+                "name": "days",
+                "min": 1,
+                "max": 365,
+                "step": 1,
+                "placeholder": {
+                  "en": "Days",
+                  "fr": "Jours"
+                }
+              }
+            ]
+          },
+          {
+            "id": "resume_scheduler",
+            "title": {
+              "en": "Stop holiday mode",
+              "fr": "Arrêter le mode vacances"
+            },
+            "hint": {
+              "en": "Ends holiday mode: every device immediately gets back the state planned by its schedule.",
+              "fr": "Met fin au mode vacances : chaque appareil retrouve aussitôt l'état prévu par son programme."
+            }
+          },
+          {
+            "id": "set_mode",
+            "title": {
+              "en": "Set the presence mode",
+              "fr": "Choisir le mode de présence"
+            },
+            "titleFormatted": {
+              "en": "Set the presence mode to [[mode]]",
+              "fr": "Passer en mode [[mode]]"
+            },
+            "hint": {
+              "en": "Automatic: the home is empty when every Homey user with location enabled is away. Home / Away force the presence. Schedules with the « Nobody home » option are suspended while nobody is home.",
+              "fr": "Automatique : la maison est vide quand tous les utilisateurs Homey dont la localisation est activée sont absents. Présent / Absent imposent la présence. Les programmes avec l'option « Personne à la maison » sont suspendus tant que personne n'est là."
+            },
+            "args": [
+              {
+                "type": "dropdown",
+                "name": "mode",
+                "values": [
+                  {
+                    "id": "auto",
+                    "label": {
+                      "en": "Automatic",
+                      "fr": "Automatique"
+                    }
+                  },
+                  {
+                    "id": "home",
+                    "label": {
+                      "en": "Somebody home",
+                      "fr": "Présent"
+                    }
+                  },
+                  {
+                    "id": "away",
+                    "label": {
+                      "en": "Nobody home",
+                      "fr": "Absent"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "turn_on_for",
+            "title": {
+              "en": "Turn on for a set time",
+              "fr": "Allumer pendant une durée"
+            },
+            "titleFormatted": {
+              "en": "Turn on [[device]] for [[duration]] minutes",
+              "fr": "Allumer [[device]] pendant [[duration]] minutes"
+            },
+            "hint": {
+              "en": "Switches the device on and off again after this time, even if timer mode is disabled. The saved duration is not changed.",
+              "fr": "Allume l'appareil et l'éteint après cette durée, même si le mode minuterie est désactivé. La durée enregistrée n'est pas modifiée."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
                 "name": "device",
-                "filter": "driver_id=driver"
+                "title": {
+                  "en": "Device",
+                  "fr": "Appareil"
+                },
+                "placeholder": {
+                  "en": "Device with a timer",
+                  "fr": "Appareil avec minuterie"
+                }
+              },
+              {
+                "name": "duration",
+                "type": "number",
+                "min": 1,
+                "max": 720,
+                "step": 1,
+                "placeholder": {
+                  "en": "30",
+                  "fr": "30"
+                },
+                "title": {
+                  "en": "Minutes",
+                  "fr": "Minutes"
+                }
+              }
+            ]
+          },
+          {
+            "id": "set_timer_duration",
+            "title": {
+              "en": "Set timer duration",
+              "fr": "Régler la durée de la minuterie"
+            },
+            "titleFormatted": {
+              "en": "Set the timer of [[device]] to [[duration]] minutes",
+              "fr": "Régler la minuterie de [[device]] sur [[duration]] minutes"
+            },
+            "hint": {
+              "en": "Saves the duration used each time the device is switched on. A running countdown restarts from now with this duration.",
+              "fr": "Enregistre la durée utilisée à chaque allumage. Un décompte en cours repart de maintenant avec cette durée."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "device",
+                "title": {
+                  "en": "Device",
+                  "fr": "Appareil"
+                },
+                "placeholder": {
+                  "en": "Device with a timer",
+                  "fr": "Appareil avec minuterie"
+                }
+              },
+              {
+                "name": "duration",
+                "type": "number",
+                "min": 5,
+                "max": 180,
+                "step": 5,
+                "placeholder": {
+                  "en": "30",
+                  "fr": "30"
+                },
+                "title": {
+                  "en": "Minutes",
+                  "fr": "Minutes"
+                }
+              }
+            ]
+          },
+          {
+            "id": "set_timer_mode",
+            "title": {
+              "en": "Enable or disable timer mode",
+              "fr": "Activer ou désactiver le mode minuterie"
+            },
+            "titleFormatted": {
+              "en": "[[mode]] the timer mode of [[device]]",
+              "fr": "[[mode]] le mode minuterie de [[device]]"
+            },
+            "hint": {
+              "en": "When disabled, the device is no longer switched off automatically (a running countdown is stopped, the device stays on).",
+              "fr": "Désactivé, l'appareil n'est plus éteint automatiquement (un décompte en cours est arrêté, l'appareil reste allumé)."
+            },
+            "args": [
+              {
+                "name": "mode",
+                "type": "dropdown",
+                "title": {
+                  "en": "Mode",
+                  "fr": "Mode"
+                },
+                "values": [
+                  {
+                    "id": "on",
+                    "label": {
+                      "en": "Enable",
+                      "fr": "Activer"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "label": {
+                      "en": "Disable",
+                      "fr": "Désactiver"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "autocomplete",
+                "name": "device",
+                "title": {
+                  "en": "Device",
+                  "fr": "Appareil"
+                },
+                "placeholder": {
+                  "en": "Device with a timer",
+                  "fr": "Appareil avec minuterie"
+                }
               }
             ]
           }
         ]
       },
       "widgets": {
-        "month": {
+        "programmes": {
+          "id": "programmes",
           "name": {
-            "en": "Refund this month",
-            "fr": "Remboursement du mois",
-            "nl": "Terugbetaling deze maand",
-            "de": "Rückerstattung diesen Monat",
-            "it": "Rimborso del mese"
+            "en": "Schedules",
+            "fr": "Programmes"
           },
-          "height": 260,
+          "height": 220,
+          "settings": [
+            {
+              "id": "filter",
+              "type": "dropdown",
+              "title": {
+                "en": "Show",
+                "fr": "Afficher"
+              },
+              "value": "all",
+              "values": [
+                {
+                  "id": "all",
+                  "title": {
+                    "en": "All schedules",
+                    "fr": "Tous les programmes"
+                  }
+                },
+                {
+                  "id": "active",
+                  "title": {
+                    "en": "Only enabled and in-season schedules",
+                    "fr": "Seulement les programmes actifs et en période"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "device",
+              "type": "autocomplete",
+              "title": {
+                "en": "Device shown (empty = all)",
+                "fr": "Appareil affiché (vide = tous)"
+              }
+            },
+            {
+              "id": "showDeviceFilter",
+              "type": "checkbox",
+              "title": {
+                "en": "Show the device filter menu in the widget",
+                "fr": "Afficher le menu de filtre par appareil dans le widget"
+              },
+              "value": true
+            },
+            {
+              "id": "showActions",
+              "type": "checkbox",
+              "title": {
+                "en": "Show the holiday and re-apply buttons",
+                "fr": "Afficher les boutons vacances et réappliquer"
+              },
+              "value": true
+            }
+          ],
+          "api": {
+            "getStatus": {
+              "method": "GET",
+              "path": "/status"
+            },
+            "setEnabled": {
+              "method": "POST",
+              "path": "/plans/:id/enabled"
+            },
+            "setPause": {
+              "method": "POST",
+              "path": "/pause"
+            },
+            "apply": {
+              "method": "POST",
+              "path": "/apply"
+            }
+          },
+          "previewDark": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/widgets/programmes/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/widgets/programmes/preview-light.png"
+        },
+        "minuterie": {
+          "id": "minuterie",
+          "name": {
+            "en": "Timer",
+            "fr": "Minuterie"
+          },
+          "height": 232,
+          "transparent": false,
+          "deprecated": false,
           "settings": [
             {
               "id": "device",
               "type": "autocomplete",
               "title": {
-                "en": "Device",
-                "fr": "Appareil",
-                "nl": "Apparaat",
-                "de": "Gerät",
-                "it": "Dispositivo"
-              },
-              "hint": {
-                "en": "Leave empty to use your only Stroohm device.",
-                "fr": "Laissez vide pour utiliser votre unique appareil Stroohm.",
-                "nl": "Leeg laten om je enige Stroohm-apparaat te gebruiken.",
-                "de": "Leer lassen, um Ihr einziges Stroohm-Gerät zu verwenden.",
-                "it": "Lascia vuoto per usare il tuo unico dispositivo Stroohm."
+                "en": "Device (socket, heater…)",
+                "fr": "Appareil (prise, radiateur…)"
               }
             }
           ],
           "api": {
-            "getData": {
+            "getState": {
               "method": "GET",
-              "path": "/"
+              "path": "/state"
+            },
+            "setState": {
+              "method": "PUT",
+              "path": "/state"
             }
           },
-          "id": "month",
-          "previewDark": "https://apps.homeycdn.net/app/be.charlesarnaud.stroohm/3/4d8c1b48-9455-4a3e-a5a7-95f2342e75f9/widgets/month/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/be.charlesarnaud.stroohm/3/4d8c1b48-9455-4a3e-a5a7-95f2342e75f9/widgets/month/preview-light.png"
+          "previewDark": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/widgets/minuterie/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/widgets/minuterie/preview-light.png"
         }
       },
       "screensavers": [],
       "homeyCommunityTopicId": null,
       "state": "live",
-      "stateChangedAt": "2026-12-22T08:37:40.686Z",
-      "bugs": "https://github.com/arnaudcharles/homey-stroohm/issues",
+      "stateChangedAt": "2026-12-22T13:00:57.747Z",
+      "bugs": "https://github.com/chrisdecagnes/homey-global-schleduler/issues",
       "homepage": null,
-      "support": "mailto:help@charlesarnaud.be",
-      "source": "https://github.com/arnaudcharles/homey-stroohm",
+      "support": null,
+      "source": "https://github.com/chrisdecagnes/homey-global-schleduler",
       "contributors": null,
-      "contributing": {},
-      "permissions": [],
+      "contributing": null,
+      "permissions": [
+        "homey:manager:api",
+        "homey:app:fr.cpistre.seasonplan"
+      ],
       "apiScopes": null,
       "changelog": {
-        "en": "New app and device pictures, lighter app package.",
-        "fr": "Nouvelles images de l'app et de l'appareil, paquet de l'app allégé.",
-        "nl": "Nieuwe afbeeldingen voor de app en het apparaat, lichter app-pakket.",
-        "de": "Neue Bilder für App und Gerät, schlankeres App-Paket.",
-        "it": "Nuove immagini per l'app e il dispositivo, pacchetto dell'app più leggero."
+        "en": "New: timers (taken over from the HeatingSdb app). Give a timer to any on/off device, e.g. a bathroom heater: every time it is switched on (wall switch, Homey app, widget, Flow or schedule) it switches itself off after the chosen time (5 to 180 min). Timer mode can be turned off. The timer comes before schedules. New « Timer » dashboard widget (on/off, countdown, duration, timer mode), « Timers » tab in the app settings page, and Flow cards: timer started / finished, timer mode enabled, timer running, turn on for X minutes, set duration, enable or disable timer mode. A running timer survives a restart of Homey.",
+        "fr": "Nouveau : minuteries (reprise de l'app HeatingSdb). Donnez une minuterie à n'importe quel appareil ON/OFF, par exemple le radiateur de la salle de bain : chaque fois qu'il est allumé (interrupteur, appli Homey, widget, Flow ou programme), il s'éteint tout seul après la durée choisie (5 à 180 min). Le mode minuterie peut être désactivé. La minuterie passe avant les programmes. Nouveau widget « Minuterie » (marche/arrêt, compte à rebours, durée, mode minuterie), onglet « Minuteries » dans la page de l'app et cartes Flow : minuterie démarrée / terminée, mode minuterie activé, minuterie en cours, allumer pendant X minutes, régler la durée, activer ou désactiver le mode minuterie. Un décompte en cours survit à un redémarrage de Homey."
       },
       "compatibility": ">=12.3.0",
-      "tags": null,
+      "tags": {
+        "en": [
+          "scheduler",
+          "schedule",
+          "timer",
+          "blinds",
+          "water heater",
+          "heater",
+          "bathroom"
+        ],
+        "fr": [
+          "planificateur",
+          "programmation",
+          "minuterie",
+          "store",
+          "chauffe-eau",
+          "radiateur",
+          "salle de bain"
+        ]
+      },
       "platforms": [
         "local"
       ],
@@ -608,169 +760,323 @@
       "platformLocalOptionalFeatures": [],
       "runtime": "nodejs"
     },
-    "liveVersion": "1.0.2",
+    "liveVersion": "2.2.0",
     "testBuild": null,
     "testVersion": null,
     "private": false,
     "sponsoredUrl": {},
     "author": {
-      "id": "6af579040f89e422d5f2f40f",
+      "id": "6af970c60f89e422d5f65196",
       "type": "user",
-      "userId": "5d8fada3dc34b30c29238be8",
-      "name": "Arnaud Charles",
+      "userId": "5d825a83a47fd90c341337a4",
+      "name": "Christophe Pistre",
       "verified": false
     },
     "communityTopicId": null
   },
   {
-    "id": "dev.ildevice.mqtt",
+    "id": "fr.cpistre.thermoplan",
     "rating": null,
     "liveBuild": {
-      "id": 7,
+      "id": 3,
       "name": {
-        "en": "IL Device"
+        "en": "ThermoPlan",
+        "fr": "ThermoPlan",
+        "nl": "ThermoPlan",
+        "de": "ThermoPlan"
       },
-      "version": "0.0.7",
+      "version": "3.1.2",
       "readme": {
-        "en": "IL Device brings devices that describe themselves over MQTT into Homey. Each device publishes a descriptor of what it has, following the ildevice convention, and the app turns it into a Homey device with matching controls, readings and Flow cards. When a device changes its descriptor, its Homey device follows.\n\nOn the app's settings page, choose whether Homey connects to your MQTT broker or acts as the broker itself, and which topic prefixes to read. Devices then appear when you add a device in Homey.\n",
-        "ko": "IL Device는 MQTT로 스스로를 설명하는 기기를 Homey로 가져옵니다. 각 기기는 ildevice 규약에 따라 자신이 가진 기능을 설명하는 descriptor를 발행하고, 앱은 이를 알맞은 제어, 측정값, Flow 카드를 갖춘 Homey 기기로 만듭니다. 기기가 descriptor를 바꾸면 Homey 기기도 따라 바뀝니다.\n\n앱 설정 화면에서 Homey가 사용 중인 MQTT 브로커에 접속할지, 직접 브로커가 될지, 그리고 어떤 토픽 prefix를 읽을지 고르세요. 그다음 Homey에서 기기를 추가하면 기기가 나타납니다.\n"
+        "en": "ThermoPlan runs your heating, air conditioning and fans from weekly schedules, without building a single Flow. Choose the rooms and devices of a schedule, set the times and temperatures, and ThermoPlan adjusts your thermostats, radiator valves, heaters, air conditioners and fans by itself, using the room temperature to decide when to heat or cool.\n\nThe app follows the seasons: heating in winter, cooling and fans in summer, based on dates or on the outdoor temperature. It adapts to your daily life with modes such as a day at home, holidays or sleeping, pauses when a window is open or when nobody is home, and lets you adjust a schedule by hand from its virtual thermostat or from the dashboard widget.\n",
+        "de": "ThermoPlan steuert deine Heizung, Klimaanlage und Ventilatoren mit Wochenzeitplänen, ganz ohne einen einzigen Flow zu erstellen. Wähle die Räume und Geräte eines Zeitplans, lege Zeiten und Temperaturen fest, und ThermoPlan stellt deine Thermostate, Heizkörperventile, Heizgeräte, Klimaanlagen und Ventilatoren selbst ein und entscheidet anhand der Raumtemperatur, wann geheizt oder gekühlt wird.\n\nDie App folgt den Jahreszeiten: Heizen im Winter, Kühlen und Lüften im Sommer, nach festen Daten oder nach der Außentemperatur. Sie passt sich deinem Alltag mit Modi wie einem Tag zu Hause, Urlaub oder Schlafen an, pausiert bei offenem Fenster oder wenn niemand zu Hause ist, und lässt dich einen Zeitplan jederzeit über seinen virtuellen Thermostat oder das Dashboard-Widget von Hand anpassen.\n",
+        "fr": "ThermoPlan pilote votre chauffage, votre climatisation et vos ventilateurs à partir de programmes hebdomadaires, sans créer un seul Flow. Choisissez les pièces et les appareils d'un programme, réglez les horaires et les températures, et ThermoPlan ajuste lui-même vos thermostats, têtes thermostatiques, radiateurs, climatiseurs et ventilateurs, en s'appuyant sur la température de la pièce pour décider quand chauffer ou rafraîchir.\n\nL'application suit les saisons : chauffage en hiver, climatisation et ventilation en été, selon des dates ou selon la température extérieure. Elle s'adapte à votre quotidien avec des modes comme une journée à la maison, les vacances ou la nuit, se met en pause quand une fenêtre est ouverte ou quand personne n'est à la maison, et vous permet d'ajuster un programme à la main depuis son thermostat virtuel ou depuis le widget du tableau de bord.\n",
+        "nl": "ThermoPlan regelt je verwarming, airconditioning en ventilatoren met weekschema's, zonder dat je één Flow hoeft te maken. Kies de ruimtes en apparaten van een schema, stel de tijden en temperaturen in, en ThermoPlan past zelf je thermostaten, radiatorkranen, kachels, airco's en ventilatoren aan, op basis van de kamertemperatuur om te bepalen wanneer er verwarmd of gekoeld moet worden.\n\nDe app volgt de seizoenen: verwarmen in de winter, koelen en ventileren in de zomer, op basis van data of van de buitentemperatuur. Hij past zich aan je dagelijks leven aan met modi zoals een dag thuis, vakantie of slapen, pauzeert als er een raam openstaat of als er niemand thuis is, en laat je een schema met de hand bijstellen via de virtuele thermostaat of de dashboardwidget.\n"
       },
       "description": {
-        "en": "Devices that describe themselves, at home in Homey",
-        "ko": "스스로를 설명하는 기기를 Homey에서 그대로"
+        "en": "Heating, air conditioning and fans, season by season",
+        "fr": "Chauffage, climatisation et ventilation, au fil des saisons",
+        "nl": "Verwarming, airconditioning en ventilatie, seizoen na seizoen",
+        "de": "Heizung, Klimaanlage und Ventilatoren, Jahreszeit für Jahreszeit"
       },
-      "category": "tools",
-      "brandColor": "#4f46e5",
-      "icon": "https://apps.homeycdn.net/app/dev.ildevice.mqtt/7/8d9df22a-1ec9-4f9c-bd28-9e2a6cb991ed/assets/icon.svg",
-      "imageSmall": "https://apps.homeycdn.net/app/dev.ildevice.mqtt/7/8d9df22a-1ec9-4f9c-bd28-9e2a6cb991ed/assets/images/small.png",
-      "imageLarge": "https://apps.homeycdn.net/app/dev.ildevice.mqtt/7/8d9df22a-1ec9-4f9c-bd28-9e2a6cb991ed/assets/images/large.png",
+      "category": "climate",
+      "brandColor": "#E8590C",
+      "icon": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/assets/images/large.png",
       "drivers": [
         {
-          "id": "il",
+          "id": "virtual-thermostat",
           "name": {
-            "en": "IL device",
-            "ko": "IL 기기"
+            "en": "Virtual thermostat",
+            "fr": "Thermostat virtuel",
+            "nl": "Virtuele thermostaat",
+            "de": "Virtueller Thermostat"
           },
-          "class": "other",
-          "capabilities": [],
-          "imageSmall": "https://apps.homeycdn.net/app/dev.ildevice.mqtt/7/8d9df22a-1ec9-4f9c-bd28-9e2a6cb991ed/drivers/il/assets/images/small.png",
-          "imageLarge": "https://apps.homeycdn.net/app/dev.ildevice.mqtt/7/8d9df22a-1ec9-4f9c-bd28-9e2a6cb991ed/drivers/il/assets/images/large.png",
+          "class": "thermostat",
+          "capabilities": [
+            "onoff",
+            "target_temperature",
+            "measure_temperature",
+            "thermostat_override"
+          ],
+          "capabilitiesOptions": {
+            "onoff": {
+              "title": {
+                "en": "Schedule enabled",
+                "fr": "Programme actif",
+                "nl": "Schema actief",
+                "de": "Zeitplan aktiv"
+              }
+            },
+            "target_temperature": {
+              "min": 4,
+              "max": 35,
+              "step": 0.5
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/drivers/virtual-thermostat/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/drivers/virtual-thermostat/assets/images/large.png",
           "platforms": [
             "local"
           ],
-          "connectivity": [
-            "lan"
-          ],
-          "icon": "https://apps.homeycdn.net/app/dev.ildevice.mqtt/7/8d9df22a-1ec9-4f9c-bd28-9e2a6cb991ed/drivers/il/assets/icon.svg"
+          "connectivity": [],
+          "icon": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/drivers/virtual-thermostat/assets/icon.svg"
         }
       ],
       "flow": {
         "triggers": [
           {
-            "id": "il_changed",
+            "id": "away_ended",
             "title": {
-              "en": "A property changed",
-              "ko": "속성이 바뀜"
+              "en": "Away mode ended",
+              "fr": "Le mode absence est terminé",
+              "nl": "Afwezigheidsmodus beëindigd",
+              "de": "Abwesenheitsmodus beendet"
             },
-            "titleFormatted": {
-              "en": "[[property]] changed",
-              "ko": "[[property]] 값이 바뀜"
+            "hint": {
+              "en": "Someone is home again: the schedules resume.",
+              "fr": "Quelqu’un est de retour à la maison : les programmations reprennent.",
+              "nl": "Er is weer iemand thuis: de schema's worden hervat.",
+              "de": "Jemand ist wieder zu Hause: die Zeitpläne laufen weiter."
+            }
+          },
+          {
+            "id": "away_started",
+            "title": {
+              "en": "Away mode started",
+              "fr": "Le mode absence a commencé",
+              "nl": "Afwezigheidsmodus gestart",
+              "de": "Abwesenheitsmodus gestartet"
             },
-            "args": [
-              {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=il"
-              },
-              {
-                "type": "autocomplete",
-                "name": "property",
-                "title": {
-                  "en": "Property",
-                  "ko": "속성"
-                },
-                "placeholder": {
-                  "en": "Property",
-                  "ko": "속성"
-                }
-              }
-            ],
+            "hint": {
+              "en": "Nobody is home any more: every schedule is paused.",
+              "fr": "Plus personne n’est à la maison : toutes les programmations sont mises en pause.",
+              "nl": "Er is niemand meer thuis: alle schema's worden gepauzeerd.",
+              "de": "Niemand ist mehr zu Hause: alle Zeitpläne werden pausiert."
+            }
+          },
+          {
+            "id": "mode_changed",
+            "title": {
+              "en": "The mode changed",
+              "fr": "Le mode a changé",
+              "nl": "De modus is gewijzigd",
+              "de": "Der Modus hat sich geändert"
+            },
             "tokens": [
               {
-                "name": "value",
+                "name": "mode",
                 "type": "string",
                 "title": {
-                  "en": "Value",
-                  "ko": "값"
+                  "en": "Mode",
+                  "fr": "Mode",
+                  "nl": "Modus",
+                  "de": "Modus"
                 },
                 "example": {
-                  "en": "on"
+                  "en": "Automatic",
+                  "fr": "Automatique",
+                  "nl": "Automatisch",
+                  "de": "Automatisch"
                 }
               }
             ]
           },
           {
-            "id": "il_event",
+            "id": "outdoor_average_changed",
             "title": {
-              "en": "An event happened",
-              "ko": "이벤트가 발생함"
+              "en": "The average outdoor temperature changed",
+              "fr": "La température extérieure moyenne a changé",
+              "nl": "De gemiddelde buitentemperatuur is gewijzigd",
+              "de": "Die durchschnittliche Außentemperatur hat sich geändert"
+            },
+            "hint": {
+              "en": "Average over the period set in ThermoPlan, rounded to 0.5 °C. Requires an outdoor sensor.",
+              "fr": "Moyenne sur la durée réglée dans ThermoPlan, arrondie à 0,5 °C. Nécessite une sonde extérieure.",
+              "nl": "Gemiddelde over de in ThermoPlan ingestelde periode, afgerond op 0,5 °C. Vereist een buitensensor.",
+              "de": "Durchschnitt über den in ThermoPlan eingestellten Zeitraum, auf 0,5 °C gerundet. Erfordert einen Außensensor."
+            },
+            "tokens": [
+              {
+                "name": "average",
+                "type": "number",
+                "title": {
+                  "en": "Average",
+                  "fr": "Moyenne",
+                  "nl": "Gemiddelde",
+                  "de": "Durchschnitt"
+                },
+                "example": 18.5
+              },
+              {
+                "name": "previous",
+                "type": "number",
+                "title": {
+                  "en": "Previous average",
+                  "fr": "Moyenne précédente",
+                  "nl": "Vorig gemiddelde",
+                  "de": "Vorheriger Durchschnitt"
+                },
+                "example": 18
+              }
+            ]
+          },
+          {
+            "id": "plan_temperature_changed",
+            "title": {
+              "en": "The temperature of a schedule changed",
+              "fr": "La température d’un programme a changé",
+              "nl": "De temperatuur van een schema is veranderd",
+              "de": "Die Temperatur eines Zeitplans hat sich geändert"
             },
             "titleFormatted": {
-              "en": "[[event]]: [[kind]]",
-              "ko": "[[event]]: [[kind]]"
+              "en": "The temperature of [[plan]] changed",
+              "fr": "La température de [[plan]] a changé",
+              "nl": "De temperatuur van [[plan]] is veranderd",
+              "de": "Die Temperatur von [[plan]] hat sich geändert"
+            },
+            "hint": {
+              "en": "Room sensor of the schedule if one is chosen, otherwise the average of its devices. Checked every minute.",
+              "fr": "Sonde de la pièce du programme si elle est choisie, sinon moyenne de ses appareils. Vérifié chaque minute.",
+              "nl": "Kamersensor van het schema als die gekozen is, anders het gemiddelde van de apparaten. Elke minuut gecontroleerd.",
+              "de": "Raumsensor des Zeitplans, falls gewählt, sonst der Mittelwert seiner Geräte. Jede Minute geprüft."
             },
             "args": [
               {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=il"
-              },
-              {
                 "type": "autocomplete",
-                "name": "event",
+                "name": "plan",
                 "title": {
-                  "en": "Event",
-                  "ko": "이벤트"
+                  "en": "Schedule",
+                  "fr": "Programme",
+                  "nl": "Schema",
+                  "de": "Zeitplan"
                 },
                 "placeholder": {
-                  "en": "Event",
-                  "ko": "이벤트"
-                }
-              },
-              {
-                "type": "autocomplete",
-                "name": "kind",
-                "title": {
-                  "en": "Kind",
-                  "ko": "종류"
-                },
-                "placeholder": {
-                  "en": "Kind",
-                  "ko": "종류"
+                  "en": "Search for a schedule...",
+                  "fr": "Rechercher un programme...",
+                  "nl": "Zoek een schema...",
+                  "de": "Zeitplan suchen..."
                 }
               }
             ],
             "tokens": [
               {
-                "name": "kind",
-                "type": "string",
+                "name": "temperature",
+                "type": "number",
                 "title": {
-                  "en": "Kind",
-                  "ko": "종류"
+                  "en": "Temperature",
+                  "fr": "Température",
+                  "nl": "Temperatuur",
+                  "de": "Temperatur"
                 },
-                "example": {
-                  "en": "single"
-                }
+                "example": 20.5
               },
               {
-                "name": "data",
+                "name": "previous",
+                "type": "number",
+                "title": {
+                  "en": "Previous temperature",
+                  "fr": "Température précédente",
+                  "nl": "Vorige temperatuur",
+                  "de": "Vorherige Temperatur"
+                },
+                "example": 20.3
+              },
+              {
+                "name": "plan_name",
                 "type": "string",
                 "title": {
-                  "en": "Data",
-                  "ko": "데이터"
+                  "en": "Schedule",
+                  "fr": "Programme",
+                  "nl": "Schema",
+                  "de": "Zeitplan"
                 },
                 "example": {
-                  "en": "{\"method\":\"fingerprint\",\"user\":\"Mum\"}"
+                  "en": "Living room",
+                  "fr": "Salon",
+                  "nl": "Woonkamer",
+                  "de": "Wohnzimmer"
+                }
+              }
+            ]
+          },
+          {
+            "id": "season_changed",
+            "title": {
+              "en": "The season changed",
+              "fr": "La saison a changé",
+              "nl": "Het seizoen is gewijzigd",
+              "de": "Die Jahreszeit hat sich geändert"
+            },
+            "tokens": [
+              {
+                "name": "season",
+                "type": "string",
+                "title": {
+                  "en": "Season",
+                  "fr": "Saison",
+                  "nl": "Seizoen",
+                  "de": "Jahreszeit"
+                },
+                "example": {
+                  "en": "Summer (cooling & fans)",
+                  "fr": "Été (climatisation et ventilation)",
+                  "nl": "Zomer (koeling en ventilatie)",
+                  "de": "Sommer (Kühlung und Ventilatoren)"
+                }
+              }
+            ]
+          },
+          {
+            "id": "thermostat_override_changed",
+            "title": {
+              "en": "The thermostat mode changed",
+              "fr": "Le mode du thermostat a changé",
+              "nl": "De thermostaatmodus is gewijzigd",
+              "de": "Der Thermostatmodus hat sich geändert"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=virtual-thermostat"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "mode",
+                "type": "string",
+                "title": {
+                  "en": "Mode",
+                  "fr": "Mode",
+                  "nl": "Modus",
+                  "de": "Modus"
+                },
+                "example": {
+                  "en": "Manual until midnight",
+                  "fr": "Manuel jusqu’à minuit",
+                  "nl": "Handmatig tot middernacht",
+                  "de": "Manuell bis Mitternacht"
                 }
               }
             ]
@@ -778,157 +1084,902 @@
         ],
         "conditions": [
           {
-            "id": "il_is",
+            "id": "away_active",
             "title": {
-              "en": "A property !{{is|isn't}} a value",
-              "ko": "속성 값이 !{{같음|같지 않음}}"
+              "en": "Away mode !{{is|is not}} active",
+              "fr": "Le mode absence !{{est|n’est pas}} actif",
+              "nl": "Afwezigheidsmodus !{{is|is niet}} actief",
+              "de": "Abwesenheitsmodus !{{ist|ist nicht}} aktiv"
+            },
+            "hint": {
+              "en": "While away mode is active, every schedule is paused.",
+              "fr": "Tant que le mode absence est actif, toutes les programmations sont en pause.",
+              "nl": "Zolang de afwezigheidsmodus actief is, zijn alle schema's gepauzeerd.",
+              "de": "Solange der Abwesenheitsmodus aktiv ist, sind alle Zeitpläne pausiert."
+            }
+          },
+          {
+            "id": "mode_is",
+            "title": {
+              "en": "The mode !{{is|is not}}...",
+              "fr": "Le mode !{{est|n’est pas}}...",
+              "nl": "De modus !{{is|is niet}}...",
+              "de": "Der Modus !{{ist|ist nicht}}..."
             },
             "titleFormatted": {
-              "en": "[[property]] !{{is|isn't}} [[value]]",
-              "ko": "[[property]] 값이 [[value]]와 !{{같음|같지 않음}}"
+              "en": "The mode !{{is|is not}} [[mode]]",
+              "fr": "Le mode !{{est|n’est pas}} [[mode]]",
+              "nl": "De modus !{{is|is niet}} [[mode]]",
+              "de": "Der Modus !{{ist|ist nicht}} [[mode]]"
+            },
+            "args": [
+              {
+                "type": "dropdown",
+                "name": "mode",
+                "title": {
+                  "en": "Mode",
+                  "fr": "Mode",
+                  "nl": "Modus",
+                  "de": "Modus"
+                },
+                "values": [
+                  {
+                    "id": "0",
+                    "label": {
+                      "en": "Automatic",
+                      "fr": "Automatique",
+                      "nl": "Automatisch",
+                      "de": "Automatisch"
+                    }
+                  },
+                  {
+                    "id": "1",
+                    "label": {
+                      "en": "One day at home",
+                      "fr": "Journée à la maison",
+                      "nl": "Een dag thuis",
+                      "de": "Ein Tag zu Hause"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "label": {
+                      "en": "One day away from home",
+                      "fr": "Journée d’absence",
+                      "nl": "Een dag van huis",
+                      "de": "Ein Tag außer Haus"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "label": {
+                      "en": "Sleeping",
+                      "fr": "Nuit",
+                      "nl": "Nacht",
+                      "de": "Nacht"
+                    }
+                  },
+                  {
+                    "id": "4",
+                    "label": {
+                      "en": "Holiday",
+                      "fr": "Vacances",
+                      "nl": "Vakantie",
+                      "de": "Urlaub"
+                    }
+                  },
+                  {
+                    "id": "5",
+                    "label": {
+                      "en": "Out of season",
+                      "fr": "Hors saison",
+                      "nl": "Buiten seizoen",
+                      "de": "Außerhalb der Saison"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "plan_enabled",
+            "title": {
+              "en": "A schedule !{{is|is not}} enabled",
+              "fr": "Un programme !{{est|n’est pas}} activé",
+              "nl": "Een schema !{{is|is niet}} ingeschakeld",
+              "de": "Ein Zeitplan !{{ist|ist nicht}} aktiviert"
+            },
+            "titleFormatted": {
+              "en": "Schedule [[plan]] !{{is|is not}} enabled",
+              "fr": "Le programme [[plan]] !{{est|n’est pas}} activé",
+              "nl": "Schema [[plan]] !{{is|is niet}} ingeschakeld",
+              "de": "Zeitplan [[plan]] !{{ist|ist nicht}} aktiviert"
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "plan",
+                "title": {
+                  "en": "Schedule",
+                  "fr": "Programme",
+                  "nl": "Schema",
+                  "de": "Zeitplan"
+                },
+                "placeholder": {
+                  "en": "Search for a schedule...",
+                  "fr": "Rechercher un programme...",
+                  "nl": "Zoek een schema...",
+                  "de": "Zeitplan suchen..."
+                }
+              }
+            ]
+          },
+          {
+            "id": "plan_temperature_above",
+            "title": {
+              "en": "The temperature of a schedule !{{is|is not}} above...",
+              "fr": "La température d’un programme !{{est|n’est pas}} au-dessus de...",
+              "nl": "De temperatuur van een schema !{{is|is niet}} hoger dan...",
+              "de": "Die Temperatur eines Zeitplans !{{ist|ist nicht}} über..."
+            },
+            "titleFormatted": {
+              "en": "The temperature of [[plan]] !{{is|is not}} above [[temperature]] °C",
+              "fr": "La température de [[plan]] !{{est|n’est pas}} au-dessus de [[temperature]] °C",
+              "nl": "De temperatuur van [[plan]] !{{is|is niet}} hoger dan [[temperature]] °C",
+              "de": "Die Temperatur von [[plan]] !{{ist|ist nicht}} über [[temperature]] °C"
+            },
+            "hint": {
+              "en": "Room sensor of the schedule if one is chosen, otherwise the average of its devices. Use “is not” for “below or equal”.",
+              "fr": "Sonde de la pièce du programme si elle est choisie, sinon moyenne de ses appareils. « n’est pas » = en dessous ou égale.",
+              "nl": "Kamersensor van het schema als die gekozen is, anders het gemiddelde van de apparaten. Gebruik „is niet” voor „lager of gelijk”.",
+              "de": "Raumsensor des Zeitplans, falls gewählt, sonst der Mittelwert seiner Geräte. „Ist nicht“ bedeutet „darunter oder gleich“."
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "plan",
+                "title": {
+                  "en": "Schedule",
+                  "fr": "Programme",
+                  "nl": "Schema",
+                  "de": "Zeitplan"
+                },
+                "placeholder": {
+                  "en": "Search for a schedule...",
+                  "fr": "Rechercher un programme...",
+                  "nl": "Zoek een schema...",
+                  "de": "Zeitplan suchen..."
+                }
+              },
+              {
+                "type": "number",
+                "name": "temperature",
+                "title": {
+                  "en": "Temperature",
+                  "fr": "Température",
+                  "nl": "Temperatuur",
+                  "de": "Temperatur"
+                },
+                "placeholder": "20",
+                "min": -20,
+                "max": 50,
+                "step": 0.5
+              }
+            ]
+          },
+          {
+            "id": "season_is",
+            "title": {
+              "en": "The season !{{is|is not}}...",
+              "fr": "La saison !{{est|n’est pas}}...",
+              "nl": "Het seizoen !{{is|is niet}}...",
+              "de": "Die Jahreszeit !{{ist|ist nicht}}..."
+            },
+            "titleFormatted": {
+              "en": "The season !{{is|is not}} [[season]]",
+              "fr": "La saison !{{est|n’est pas}} [[season]]",
+              "nl": "Het seizoen !{{is|is niet}} [[season]]",
+              "de": "Die Jahreszeit !{{ist|ist nicht}} [[season]]"
+            },
+            "args": [
+              {
+                "type": "dropdown",
+                "name": "season",
+                "title": {
+                  "en": "Season",
+                  "fr": "Saison",
+                  "nl": "Seizoen",
+                  "de": "Jahreszeit"
+                },
+                "values": [
+                  {
+                    "id": "heating",
+                    "label": {
+                      "en": "Winter (heating)",
+                      "fr": "Hiver (chauffage)",
+                      "nl": "Winter (verwarming)",
+                      "de": "Winter (Heizung)"
+                    }
+                  },
+                  {
+                    "id": "cooling",
+                    "label": {
+                      "en": "Summer (cooling & fans)",
+                      "fr": "Été (climatisation et ventilation)",
+                      "nl": "Zomer (koeling en ventilatie)",
+                      "de": "Sommer (Kühlung und Ventilatoren)"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "label": {
+                      "en": "Mid-season",
+                      "fr": "Mi-saison",
+                      "nl": "Tussenseizoen",
+                      "de": "Übergangszeit"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "thermostat_override_is",
+            "title": {
+              "en": "Thermostat mode !{{is|is not}}...",
+              "fr": "Le mode du thermostat !{{est|n’est pas}}...",
+              "nl": "Thermostaatmodus !{{is|is niet}}...",
+              "de": "Thermostatmodus !{{ist|ist nicht}}..."
+            },
+            "titleFormatted": {
+              "en": "Thermostat mode !{{is|is not}} [[mode]]",
+              "fr": "Le mode du thermostat !{{est|n’est pas}} [[mode]]",
+              "nl": "Thermostaatmodus !{{is|is niet}} [[mode]]",
+              "de": "Thermostatmodus !{{ist|ist nicht}} [[mode]]"
             },
             "args": [
               {
                 "type": "device",
                 "name": "device",
-                "filter": "driver_id=il"
+                "filter": "driver_id=virtual-thermostat"
               },
               {
-                "type": "autocomplete",
-                "name": "property",
+                "type": "dropdown",
+                "name": "mode",
                 "title": {
-                  "en": "Property",
-                  "ko": "속성"
+                  "en": "Mode",
+                  "fr": "Mode",
+                  "nl": "Modus",
+                  "de": "Modus"
                 },
-                "placeholder": {
-                  "en": "Property",
-                  "ko": "속성"
-                }
-              },
-              {
-                "type": "text",
-                "name": "value",
-                "title": {
-                  "en": "Value",
-                  "ko": "값"
-                },
-                "placeholder": {
-                  "en": "Value",
-                  "ko": "값"
-                }
+                "values": [
+                  {
+                    "id": "0",
+                    "label": {
+                      "en": "Schedule (automatic)",
+                      "fr": "Programme (automatique)",
+                      "nl": "Schema (automatisch)",
+                      "de": "Zeitplan (automatisch)"
+                    }
+                  },
+                  {
+                    "id": "6",
+                    "label": {
+                      "en": "Manual until midnight",
+                      "fr": "Manuel jusqu’à minuit",
+                      "nl": "Handmatig tot middernacht",
+                      "de": "Manuell bis Mitternacht"
+                    }
+                  },
+                  {
+                    "id": "7",
+                    "label": {
+                      "en": "Fully manual",
+                      "fr": "Entièrement manuel",
+                      "nl": "Volledig handmatig",
+                      "de": "Vollständig manuell"
+                    }
+                  },
+                  {
+                    "id": "8",
+                    "label": {
+                      "en": "Disabled",
+                      "fr": "Désactivé",
+                      "nl": "Uitgeschakeld",
+                      "de": "Deaktiviert"
+                    }
+                  }
+                ]
               }
             ]
           }
         ],
         "actions": [
           {
-            "id": "il_set",
+            "id": "apply_all",
             "title": {
-              "en": "Set a property",
-              "ko": "속성 설정"
+              "en": "Apply all active schedules",
+              "fr": "Appliquer tous les programmes actifs",
+              "nl": "Alle actieve schema's toepassen",
+              "de": "Alle aktiven Zeitpläne anwenden"
+            },
+            "hint": {
+              "en": "Re-sends the current set points to all devices.",
+              "fr": "Renvoie les consignes en cours à tous les appareils.",
+              "nl": "Stuurt de huidige doeltemperaturen opnieuw naar alle apparaten.",
+              "de": "Sendet die aktuellen Solltemperaturen erneut an alle Geräte."
+            }
+          },
+          {
+            "id": "apply_plan",
+            "title": {
+              "en": "Apply a schedule",
+              "fr": "Appliquer un programme",
+              "nl": "Een schema toepassen",
+              "de": "Einen Zeitplan anwenden"
             },
             "titleFormatted": {
-              "en": "Set [[property]] to [[value]]",
-              "ko": "[[property]]을(를) [[value]](으)로 설정"
+              "en": "Apply schedule [[plan]]",
+              "fr": "Appliquer le programme [[plan]]",
+              "nl": "Schema [[plan]] toepassen",
+              "de": "Zeitplan [[plan]] anwenden"
             },
             "args": [
               {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=il"
-              },
-              {
                 "type": "autocomplete",
-                "name": "property",
+                "name": "plan",
                 "title": {
-                  "en": "Property",
-                  "ko": "속성"
+                  "en": "Schedule",
+                  "fr": "Programme",
+                  "nl": "Schema",
+                  "de": "Zeitplan"
                 },
                 "placeholder": {
-                  "en": "Property",
-                  "ko": "속성"
-                }
-              },
-              {
-                "type": "text",
-                "name": "value",
-                "title": {
-                  "en": "Value",
-                  "ko": "값"
-                },
-                "placeholder": {
-                  "en": "Value",
-                  "ko": "값"
+                  "en": "Search for a schedule...",
+                  "fr": "Rechercher un programme...",
+                  "nl": "Zoek een schema...",
+                  "de": "Zeitplan suchen..."
                 }
               }
             ]
           },
           {
-            "id": "il_press",
+            "id": "set_away",
             "title": {
-              "en": "Press a button",
-              "ko": "버튼 누르기"
+              "en": "Set the away mode",
+              "fr": "Régler le mode absence",
+              "nl": "Afwezigheidsmodus instellen",
+              "de": "Abwesenheitsmodus einstellen"
             },
             "titleFormatted": {
-              "en": "Press [[property]]",
-              "ko": "[[property]] 누르기"
+              "en": "Set away mode to [[state]]",
+              "fr": "Régler le mode absence sur [[state]]",
+              "nl": "Zet de afwezigheidsmodus op [[state]]",
+              "de": "Abwesenheitsmodus auf [[state]] setzen"
+            },
+            "hint": {
+              "en": "Nobody home pauses every schedule. “Automatic” follows the presence of Homey users.",
+              "fr": "Personne à la maison met toutes les programmations en pause. « Automatique » suit la présence des utilisateurs Homey.",
+              "nl": "Niemand thuis pauzeert elk schema. „Automatisch” volgt de aanwezigheid van Homey-gebruikers.",
+              "de": "Niemand zu Hause pausiert jeden Zeitplan. „Automatisch“ folgt der Anwesenheit der Homey-Benutzer."
+            },
+            "args": [
+              {
+                "type": "dropdown",
+                "name": "state",
+                "title": {
+                  "en": "State",
+                  "fr": "État",
+                  "nl": "Status",
+                  "de": "Zustand"
+                },
+                "values": [
+                  {
+                    "id": "auto",
+                    "label": {
+                      "en": "Automatic (Homey presence)",
+                      "fr": "Automatique (présence Homey)",
+                      "nl": "Automatisch (Homey-aanwezigheid)",
+                      "de": "Automatisch (Homey-Anwesenheit)"
+                    }
+                  },
+                  {
+                    "id": "away",
+                    "label": {
+                      "en": "Nobody home (pause)",
+                      "fr": "Personne à la maison (pause)",
+                      "nl": "Niemand thuis (pauze)",
+                      "de": "Niemand zu Hause (Pause)"
+                    }
+                  },
+                  {
+                    "id": "home",
+                    "label": {
+                      "en": "Someone is home",
+                      "fr": "Quelqu’un est à la maison",
+                      "nl": "Iemand is thuis",
+                      "de": "Jemand ist zu Hause"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_mode",
+            "title": {
+              "en": "Set the mode",
+              "fr": "Changer le mode",
+              "nl": "Modus instellen",
+              "de": "Modus einstellen"
+            },
+            "titleFormatted": {
+              "en": "Set the mode to [[mode]]",
+              "fr": "Passer en mode [[mode]]",
+              "nl": "Modus instellen op [[mode]]",
+              "de": "Modus auf [[mode]] setzen"
+            },
+            "args": [
+              {
+                "type": "dropdown",
+                "name": "mode",
+                "title": {
+                  "en": "Mode",
+                  "fr": "Mode",
+                  "nl": "Modus",
+                  "de": "Modus"
+                },
+                "values": [
+                  {
+                    "id": "0",
+                    "label": {
+                      "en": "Automatic",
+                      "fr": "Automatique",
+                      "nl": "Automatisch",
+                      "de": "Automatisch"
+                    }
+                  },
+                  {
+                    "id": "1",
+                    "label": {
+                      "en": "One day at home",
+                      "fr": "Journée à la maison",
+                      "nl": "Een dag thuis",
+                      "de": "Ein Tag zu Hause"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "label": {
+                      "en": "One day away from home",
+                      "fr": "Journée d’absence",
+                      "nl": "Een dag van huis",
+                      "de": "Ein Tag außer Haus"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "label": {
+                      "en": "Sleeping",
+                      "fr": "Nuit",
+                      "nl": "Nacht",
+                      "de": "Nacht"
+                    }
+                  },
+                  {
+                    "id": "4",
+                    "label": {
+                      "en": "Holiday",
+                      "fr": "Vacances",
+                      "nl": "Vakantie",
+                      "de": "Urlaub"
+                    }
+                  },
+                  {
+                    "id": "5",
+                    "label": {
+                      "en": "Out of season",
+                      "fr": "Hors saison",
+                      "nl": "Buiten seizoen",
+                      "de": "Außerhalb der Saison"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_plan_state",
+            "title": {
+              "en": "Enable or disable a schedule",
+              "fr": "Activer ou désactiver un programme",
+              "nl": "Een schema in- of uitschakelen",
+              "de": "Einen Zeitplan aktivieren oder deaktivieren"
+            },
+            "titleFormatted": {
+              "en": "Set schedule [[plan]] to [[state]]",
+              "fr": "Programme [[plan]] [[state]]",
+              "nl": "Schema [[plan]] op [[state]] zetten",
+              "de": "Zeitplan [[plan]] auf [[state]] setzen"
+            },
+            "args": [
+              {
+                "type": "autocomplete",
+                "name": "plan",
+                "title": {
+                  "en": "Schedule",
+                  "fr": "Programme",
+                  "nl": "Schema",
+                  "de": "Zeitplan"
+                },
+                "placeholder": {
+                  "en": "Search for a schedule...",
+                  "fr": "Rechercher un programme...",
+                  "nl": "Zoek een schema...",
+                  "de": "Zeitplan suchen..."
+                }
+              },
+              {
+                "type": "dropdown",
+                "name": "state",
+                "title": {
+                  "en": "State",
+                  "fr": "État",
+                  "nl": "Status",
+                  "de": "Zustand"
+                },
+                "values": [
+                  {
+                    "id": "true",
+                    "label": {
+                      "en": "enabled",
+                      "fr": "activé",
+                      "nl": "ingeschakeld",
+                      "de": "aktiviert"
+                    }
+                  },
+                  {
+                    "id": "false",
+                    "label": {
+                      "en": "disabled",
+                      "fr": "désactivé",
+                      "nl": "uitgeschakeld",
+                      "de": "deaktiviert"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_season",
+            "title": {
+              "en": "Set the season",
+              "fr": "Changer la saison",
+              "nl": "Seizoen instellen",
+              "de": "Jahreszeit einstellen"
+            },
+            "titleFormatted": {
+              "en": "Set the season to [[season]]",
+              "fr": "Régler la saison sur [[season]]",
+              "nl": "Seizoen instellen op [[season]]",
+              "de": "Jahreszeit auf [[season]] setzen"
+            },
+            "hint": {
+              "en": "Winter runs the heating schedules, summer the cooling and fan schedules.",
+              "fr": "L’hiver active les programmes de chauffage, l’été ceux de climatisation et de ventilation.",
+              "nl": "De winter voert de verwarmingsschema's uit, de zomer de koel- en ventilatieschema's.",
+              "de": "Im Winter laufen die Heizzeitpläne, im Sommer die Kühl- und Lüftungszeitpläne."
+            },
+            "args": [
+              {
+                "type": "dropdown",
+                "name": "season",
+                "title": {
+                  "en": "Season",
+                  "fr": "Saison",
+                  "nl": "Seizoen",
+                  "de": "Jahreszeit"
+                },
+                "values": [
+                  {
+                    "id": "auto",
+                    "label": {
+                      "en": "Automatic (by date)",
+                      "fr": "Automatique (selon les dates)",
+                      "nl": "Automatisch (op datum)",
+                      "de": "Automatisch (nach Datum)"
+                    }
+                  },
+                  {
+                    "id": "outdoor",
+                    "label": {
+                      "en": "By outdoor temperature",
+                      "fr": "Selon la température extérieure",
+                      "nl": "Volgens buitentemperatuur",
+                      "de": "Nach Außentemperatur"
+                    }
+                  },
+                  {
+                    "id": "heating",
+                    "label": {
+                      "en": "Winter (heating)",
+                      "fr": "Hiver (chauffage)",
+                      "nl": "Winter (verwarming)",
+                      "de": "Winter (Heizung)"
+                    }
+                  },
+                  {
+                    "id": "cooling",
+                    "label": {
+                      "en": "Summer (cooling & fans)",
+                      "fr": "Été (climatisation et ventilation)",
+                      "nl": "Zomer (koeling en ventilatie)",
+                      "de": "Sommer (Kühlung und Ventilatoren)"
+                    }
+                  },
+                  {
+                    "id": "off",
+                    "label": {
+                      "en": "Mid-season (nothing controlled)",
+                      "fr": "Mi-saison (aucun pilotage)",
+                      "nl": "Tussenseizoen (niets aangestuurd)",
+                      "de": "Übergangszeit (keine Steuerung)"
+                    }
+                  },
+                  {
+                    "id": "seasonplan",
+                    "label": {
+                      "en": "From the SeasonPlan app",
+                      "fr": "Selon l’application SeasonPlan",
+                      "nl": "Volgens de app SeasonPlan",
+                      "de": "Nach der App SeasonPlan"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_thermostat_override",
+            "title": {
+              "en": "Set the thermostat mode",
+              "fr": "Changer le mode du thermostat",
+              "nl": "Thermostaatmodus instellen",
+              "de": "Thermostatmodus einstellen"
+            },
+            "titleFormatted": {
+              "en": "Set the thermostat mode to [[mode]]",
+              "fr": "Passer le thermostat en [[mode]]",
+              "nl": "Thermostaatmodus instellen op [[mode]]",
+              "de": "Thermostatmodus auf [[mode]] setzen"
             },
             "args": [
               {
                 "type": "device",
                 "name": "device",
-                "filter": "driver_id=il"
+                "filter": "driver_id=virtual-thermostat"
               },
               {
-                "type": "autocomplete",
-                "name": "property",
+                "type": "dropdown",
+                "name": "mode",
                 "title": {
-                  "en": "Button",
-                  "ko": "버튼"
+                  "en": "Mode",
+                  "fr": "Mode",
+                  "nl": "Modus",
+                  "de": "Modus"
                 },
-                "placeholder": {
-                  "en": "Button",
-                  "ko": "버튼"
-                }
+                "values": [
+                  {
+                    "id": "0",
+                    "label": {
+                      "en": "Schedule (automatic)",
+                      "fr": "Programme (automatique)",
+                      "nl": "Schema (automatisch)",
+                      "de": "Zeitplan (automatisch)"
+                    }
+                  },
+                  {
+                    "id": "6",
+                    "label": {
+                      "en": "Manual until midnight",
+                      "fr": "Manuel jusqu’à minuit",
+                      "nl": "Handmatig tot middernacht",
+                      "de": "Manuell bis Mitternacht"
+                    }
+                  },
+                  {
+                    "id": "7",
+                    "label": {
+                      "en": "Fully manual",
+                      "fr": "Entièrement manuel",
+                      "nl": "Volledig handmatig",
+                      "de": "Vollständig manuell"
+                    }
+                  },
+                  {
+                    "id": "8",
+                    "label": {
+                      "en": "Disabled",
+                      "fr": "Désactivé",
+                      "nl": "Uitgeschakeld",
+                      "de": "Deaktiviert"
+                    }
+                  }
+                ]
               }
             ]
           }
         ]
       },
-      "widgets": null,
+      "widgets": {
+        "thermoplan": {
+          "name": {
+            "en": "ThermoPlan",
+            "fr": "ThermoPlan",
+            "nl": "ThermoPlan",
+            "de": "ThermoPlan"
+          },
+          "height": 320,
+          "settings": [
+            {
+              "id": "plan",
+              "type": "autocomplete",
+              "title": {
+                "en": "Schedule shown (empty = all)",
+                "fr": "Programme affiché (vide = tous)",
+                "nl": "Getoond schema (leeg = alle)",
+                "de": "Angezeigter Zeitplan (leer = alle)"
+              }
+            },
+            {
+              "id": "show_header",
+              "type": "checkbox",
+              "value": true,
+              "title": {
+                "en": "Show mode and season",
+                "fr": "Afficher le mode et la saison",
+                "nl": "Modus en seizoen tonen",
+                "de": "Modus und Jahreszeit anzeigen"
+              }
+            },
+            {
+              "id": "show_day",
+              "type": "checkbox",
+              "value": true,
+              "title": {
+                "en": "Show today's time slots",
+                "fr": "Afficher les plages du jour",
+                "nl": "Tijdvakken van vandaag tonen",
+                "de": "Heutige Zeitfenster anzeigen"
+              }
+            },
+            {
+              "id": "show_chart",
+              "type": "checkbox",
+              "value": true,
+              "title": {
+                "en": "Show the last 24 hours",
+                "fr": "Afficher les dernières 24 heures",
+                "nl": "Afgelopen 24 uur tonen",
+                "de": "Letzte 24 Stunden anzeigen"
+              }
+            },
+            {
+              "id": "show_disabled",
+              "type": "checkbox",
+              "value": true,
+              "title": {
+                "en": "Show disabled schedules",
+                "fr": "Afficher les programmes désactivés",
+                "nl": "Uitgeschakelde schema's tonen",
+                "de": "Deaktivierte Zeitpläne anzeigen"
+              }
+            }
+          ],
+          "api": {
+            "getState": {
+              "method": "GET",
+              "path": "/state"
+            },
+            "getHistory": {
+              "method": "GET",
+              "path": "/history"
+            },
+            "setMode": {
+              "method": "PUT",
+              "path": "/mode"
+            },
+            "setPlanEnabled": {
+              "method": "PUT",
+              "path": "/plans/:id/enabled"
+            },
+            "testPlan": {
+              "method": "POST",
+              "path": "/plans/:id/test"
+            },
+            "applyPlan": {
+              "method": "POST",
+              "path": "/plans/:id/apply"
+            },
+            "applyAll": {
+              "method": "POST",
+              "path": "/apply"
+            }
+          },
+          "id": "thermoplan",
+          "previewDark": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/widgets/thermoplan/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/widgets/thermoplan/preview-light.png"
+        }
+      },
       "screensavers": [],
       "homeyCommunityTopicId": null,
       "state": "live",
-      "stateChangedAt": "2026-12-22T08:45:58.629Z",
-      "bugs": "https://github.com/3735943886/ildevice/issues",
-      "homepage": "https://github.com/3735943886/ildevice",
-      "support": "https://github.com/3735943886/ildevice/issues",
-      "source": null,
-      "contributors": null,
+      "stateChangedAt": "2026-12-22T10:29:22.520Z",
+      "bugs": "https://github.com/chrisdecagnes/ThermoPlan/issues",
+      "homepage": null,
+      "support": "https://github.com/chrisdecagnes/ThermoPlan/issues",
+      "source": "https://github.com/chrisdecagnes/ThermoPlan",
+      "contributors": {
+        "developers": [
+          {
+            "name": "Markus Kling (application d’origine homey-heating, GPL-3.0)"
+          }
+        ],
+        "translators": []
+      },
       "contributing": null,
-      "permissions": [],
+      "permissions": [
+        "homey:manager:api"
+      ],
       "apiScopes": null,
       "changelog": {
-        "en": "Try it by hand: the settings page shows commands that play a demo lamp over MQTT. Pairing says what to set up when no device has arrived. New store images and text.",
-        "ko": "직접 해 보기: 설정 화면에 MQTT로 데모 조명을 흉내 내는 명령을 보여 줌. 기기가 없을 때 페어링 화면에서 무엇을 설정할지 안내. 스토어 이미지와 설명을 새로 바꿈."
+        "en": "Clearer Flow card titles for away mode, shorter app description and new images. No change in how the app works.",
+        "fr": "Titres des cartes Flow du mode absence plus clairs, description de l’app raccourcie et nouvelles images. Aucun changement de fonctionnement.",
+        "nl": "Duidelijkere titels voor de Flow-kaarten van de afwezigheidsmodus, kortere app-beschrijving en nieuwe afbeeldingen. Geen wijziging in de werking.",
+        "de": "Klarere Titel der Flow-Karten für den Abwesenheitsmodus, kürzere App-Beschreibung und neue Bilder. Keine Änderung der Funktionsweise."
       },
-      "compatibility": ">=12.0.0",
+      "compatibility": ">=12.3.0",
       "tags": {
         "en": [
-          "mqtt",
-          "ildevice",
-          "il",
-          "broker",
-          "descriptor",
-          "diy"
+          "heating",
+          "thermostat",
+          "schedule",
+          "air conditioning",
+          "cooling",
+          "fan",
+          "climate",
+          "outdoor temperature"
         ],
-        "ko": [
-          "mqtt",
-          "ildevice",
-          "il",
-          "브로커",
-          "기기",
-          "diy"
+        "fr": [
+          "chauffage",
+          "thermostat",
+          "programmation",
+          "climatisation",
+          "ventilateur",
+          "clim",
+          "planning",
+          "température extérieure"
+        ],
+        "nl": [
+          "verwarming",
+          "thermostaat",
+          "schema",
+          "airconditioning",
+          "koeling",
+          "ventilator",
+          "airco",
+          "buitentemperatuur"
+        ],
+        "de": [
+          "Heizung",
+          "Thermostat",
+          "Zeitplan",
+          "Klimaanlage",
+          "Kühlung",
+          "Ventilator",
+          "Klima",
+          "Außentemperatur"
         ]
       },
       "platforms": [
@@ -939,16 +1990,479 @@
       "platformLocalOptionalFeatures": [],
       "runtime": "nodejs"
     },
-    "liveVersion": "0.0.7",
+    "liveVersion": "3.1.2",
     "testBuild": null,
     "testVersion": null,
     "private": false,
     "sponsoredUrl": {},
     "author": {
-      "id": "6b1e0c73b7eda7879d0c6069",
-      "type": "org",
-      "userId": null,
-      "name": "3735943886",
+      "id": "6af970c60f89e422d5f65196",
+      "type": "user",
+      "userId": "5d825a83a47fd90c341337a4",
+      "name": "Christophe Pistre",
+      "verified": false
+    },
+    "communityTopicId": null
+  },
+  {
+    "id": "com.msd.graph",
+    "rating": null,
+    "liveBuild": {
+      "id": 4,
+      "name": {
+        "en": "Graph Widgets",
+        "cs": "Graph Widgets"
+      },
+      "version": "1.0.3",
+      "readme": {
+        "en": "Add compact bar-chart widgets to your Homey dashboard for any metric recorded in Homey Insights, such as energy consumption, water usage, distance, or outdoor temperature. Counters like kWh or liters are automatically converted into consumption per hour, day, month, or year, making it easy to track daily usage and spot unusual spikes over time.\r\n\r\nCustomize each widget with its own color, title, height, and default time range, or enable a quick period switcher directly on the dashboard. All chart data stays completely local on your Homey, with read-only access to your Insights history and device names.\r\n",
+        "cs": "Přidejte si na Homey dashboard přehledné widgety se sloupcovými grafy pro libovolnou veličinu z Homey Insights, jako je spotřeba energie, vody, ujetá vzdálenost nebo venkovní teplota. Průběžné čítače v kWh či litrech se automaticky přepočítají na spotřebu za hodinu, den, měsíc nebo rok, takže snadno odhalíte trendy i nečekané výkyvy.\r\n\r\nKaždý widget si můžete přizpůsobit vlastní barvou, názvem, výškou i výchozím obdobím, případně zapnout rychlé přepínání rozsahů přímo na dashboardu. Všechna data zůstávají výhradně lokálně ve vašem Homey pouze s přístupem pro čtení historie Insights a názvů zařízení.\r\n"
+      },
+      "description": {
+        "en": "Turn your smart home data into clear visual trends.",
+        "cs": "Proměňte data své chytré domácnosti v přehledné vizuální trendy."
+      },
+      "category": "tools",
+      "brandColor": "#b3122d",
+      "icon": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/assets/images/large.png",
+      "drivers": null,
+      "flow": {
+        "triggers": null,
+        "conditions": null,
+        "actions": null
+      },
+      "widgets": {
+        "graph": {
+          "id": "graph",
+          "name": {
+            "en": "Graph",
+            "cs": "Graf"
+          },
+          "description": {
+            "en": "Display metric or energy history graph with day, month, year and all views.",
+            "cs": "Zobrazení grafu historie metrik a energií po dnech, měsících, letech a celkově."
+          },
+          "height": 109,
+          "template": "public/index.html",
+          "images": {
+            "dark": "preview-dark.png",
+            "light": "preview-light.png"
+          },
+          "settings": [
+            {
+              "id": "insight",
+              "type": "autocomplete",
+              "title": {
+                "en": "Insight metric",
+                "cs": "Metrika z Insights"
+              },
+              "placeholder": {
+                "en": "Search device, app or metric...",
+                "cs": "Hledat zařízení, aplikaci nebo metriku..."
+              }
+            },
+            {
+              "id": "chart_title",
+              "type": "text",
+              "title": {
+                "en": "Chart title",
+                "cs": "Název v grafu"
+              },
+              "placeholder": {
+                "en": "Leave empty to use the metric name",
+                "cs": "Prázdné = název metriky"
+              },
+              "value": ""
+            },
+            {
+              "id": "tile_height",
+              "type": "dropdown",
+              "title": {
+                "en": "Widget height",
+                "cs": "Výška widgetu"
+              },
+              "value": "1",
+              "values": [
+                {
+                  "id": "1",
+                  "title": {
+                    "en": "1 tile (default)",
+                    "cs": "1 dlaždice (výchozí)"
+                  }
+                },
+                {
+                  "id": "2",
+                  "title": {
+                    "en": "2 tiles",
+                    "cs": "2 dlaždice"
+                  }
+                },
+                {
+                  "id": "3",
+                  "title": {
+                    "en": "3 tiles",
+                    "cs": "3 dlaždice"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "show_tabs",
+              "type": "checkbox",
+              "title": {
+                "en": "Show period switcher",
+                "cs": "Zobrazit přepínač období"
+              },
+              "value": false
+            },
+            {
+              "id": "view",
+              "type": "dropdown",
+              "title": {
+                "en": "Default view",
+                "cs": "Výchozí rozsah"
+              },
+              "value": "day",
+              "values": [
+                {
+                  "id": "day",
+                  "title": {
+                    "en": "Day by hour",
+                    "cs": "Den po hodinách"
+                  }
+                },
+                {
+                  "id": "last7",
+                  "title": {
+                    "en": "Last 7 days by day",
+                    "cs": "Posledních 7 dní po dnech"
+                  }
+                },
+                {
+                  "id": "month",
+                  "title": {
+                    "en": "Month by day",
+                    "cs": "Měsíc po dnech"
+                  }
+                },
+                {
+                  "id": "last31",
+                  "title": {
+                    "en": "Last 31 days by day",
+                    "cs": "Posledních 31 dní po dnech"
+                  }
+                },
+                {
+                  "id": "year",
+                  "title": {
+                    "en": "Year by month",
+                    "cs": "Rok po měsících"
+                  }
+                },
+                {
+                  "id": "years",
+                  "title": {
+                    "en": "All by year",
+                    "cs": "Vše po letech"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "color",
+              "type": "dropdown",
+              "title": {
+                "en": "Graph color",
+                "cs": "Barva grafu"
+              },
+              "value": "blue",
+              "values": [
+                {
+                  "id": "electric_red",
+                  "title": {
+                    "en": "🟥 Electric Red",
+                    "cs": "🟥 Electric Red (Červená)"
+                  }
+                },
+                {
+                  "id": "coral_red",
+                  "title": {
+                    "en": "🟥 Coral Red",
+                    "cs": "🟥 Coral Red (Korálová)"
+                  }
+                },
+                {
+                  "id": "warm_orange",
+                  "title": {
+                    "en": "🟧 Warm Orange",
+                    "cs": "🟧 Warm Orange (Teplá oranžová)"
+                  }
+                },
+                {
+                  "id": "vivid_orange",
+                  "title": {
+                    "en": "🟧 Vivid Orange",
+                    "cs": "🟧 Vivid Orange (Zářivá oranžová)"
+                  }
+                },
+                {
+                  "id": "amber",
+                  "title": {
+                    "en": "🟧 Amber",
+                    "cs": "🟧 Amber (Jantarová)"
+                  }
+                },
+                {
+                  "id": "golden_yellow",
+                  "title": {
+                    "en": "🟨 Golden Yellow",
+                    "cs": "🟨 Golden Yellow (Zlatavá žlutá)"
+                  }
+                },
+                {
+                  "id": "bright_yellow",
+                  "title": {
+                    "en": "🟨 Bright Yellow",
+                    "cs": "🟨 Bright Yellow (Jasná žlutá)"
+                  }
+                },
+                {
+                  "id": "lime",
+                  "title": {
+                    "en": "🟩 Lime",
+                    "cs": "🟩 Lime (Limetková)"
+                  }
+                },
+                {
+                  "id": "vivid_green",
+                  "title": {
+                    "en": "🟩 Vivid Green",
+                    "cs": "🟩 Vivid Green (Zářivá zelená)"
+                  }
+                },
+                {
+                  "id": "emerald",
+                  "title": {
+                    "en": "🟩 Emerald",
+                    "cs": "🟩 Emerald (Smaragdová)"
+                  }
+                },
+                {
+                  "id": "green",
+                  "title": {
+                    "en": "🟩 Green",
+                    "cs": "🟩 Green (Zelená)"
+                  }
+                },
+                {
+                  "id": "teal",
+                  "title": {
+                    "en": "🟩 Teal",
+                    "cs": "🟩 Teal (Modrozelená)"
+                  }
+                },
+                {
+                  "id": "aqua",
+                  "title": {
+                    "en": "🟦 Aqua",
+                    "cs": "🟦 Aqua (Akvamarínová)"
+                  }
+                },
+                {
+                  "id": "cyan",
+                  "title": {
+                    "en": "🟦 Cyan",
+                    "cs": "🟦 Cyan (Azurová)"
+                  }
+                },
+                {
+                  "id": "sky_blue",
+                  "title": {
+                    "en": "🟦 Sky Blue",
+                    "cs": "🟦 Sky Blue (Nebeská modrá)"
+                  }
+                },
+                {
+                  "id": "blue",
+                  "title": {
+                    "en": "🟦 Blue",
+                    "cs": "🟦 Blue (Modrá)"
+                  }
+                },
+                {
+                  "id": "cobalt",
+                  "title": {
+                    "en": "🟦 Cobalt",
+                    "cs": "🟦 Cobalt (Kobaltová)"
+                  }
+                },
+                {
+                  "id": "indigo",
+                  "title": {
+                    "en": "🟪 Indigo",
+                    "cs": "🟪 Indigo (Indigová)"
+                  }
+                },
+                {
+                  "id": "violet",
+                  "title": {
+                    "en": "🟪 Violet",
+                    "cs": "🟪 Violet (Fialová)"
+                  }
+                },
+                {
+                  "id": "purple",
+                  "title": {
+                    "en": "🟪 Purple",
+                    "cs": "🟪 Purple (Purpurová)"
+                  }
+                },
+                {
+                  "id": "lavender",
+                  "title": {
+                    "en": "🟪 Lavender",
+                    "cs": "🟪 Lavender (Levandulová)"
+                  }
+                },
+                {
+                  "id": "magenta",
+                  "title": {
+                    "en": "🟪 Magenta",
+                    "cs": "🟪 Magenta"
+                  }
+                },
+                {
+                  "id": "hot_pink",
+                  "title": {
+                    "en": "🟥 Hot Pink",
+                    "cs": "🟥 Hot Pink (Výrazná růžová)"
+                  }
+                },
+                {
+                  "id": "rose",
+                  "title": {
+                    "en": "🟥 Rose",
+                    "cs": "🟥 Rose (Růžová)"
+                  }
+                },
+                {
+                  "id": "pink",
+                  "title": {
+                    "en": "🟥 Pink",
+                    "cs": "🟥 Pink (Světlá růžová)"
+                  }
+                },
+                {
+                  "id": "orange",
+                  "title": {
+                    "en": "🟧 Orange (Legacy)",
+                    "cs": "🟧 Oranžová (Původní)"
+                  }
+                },
+                {
+                  "id": "yellow",
+                  "title": {
+                    "en": "🟨 Yellow (Legacy)",
+                    "cs": "🟨 Žlutá (Původní)"
+                  }
+                },
+                {
+                  "id": "red",
+                  "title": {
+                    "en": "🟥 Red (Legacy)",
+                    "cs": "🟥 Červená (Původní)"
+                  }
+                },
+                {
+                  "id": "white",
+                  "title": {
+                    "en": "⬜ White (Legacy)",
+                    "cs": "⬜ Bílá (Původní)"
+                  }
+                }
+              ]
+            }
+          ],
+          "api": {
+            "getHistory": {
+              "method": "GET",
+              "path": "/history"
+            }
+          },
+          "previewDark": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/widgets/graph/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/widgets/graph/preview-light.png"
+        }
+      },
+      "screensavers": [],
+      "homeyCommunityTopicId": null,
+      "state": "live",
+      "stateChangedAt": "2026-12-22T14:16:28.321Z",
+      "bugs": null,
+      "homepage": null,
+      "support": "https://community.homey.app/t/app-pro-graph-widgets-small-simple-bar-charts-for-homey-insights/161938",
+      "source": null,
+      "contributors": null,
+      "contributing": {
+        "donate": {
+          "paypal": {
+            "username": "michalstranik"
+          }
+        }
+      },
+      "permissions": [
+        "homey:manager:api"
+      ],
+      "apiScopes": [
+        "homey.insights.readonly",
+        "homey.device.readonly",
+        "homey.app.readonly"
+      ],
+      "changelog": {
+        "en": "App improvements."
+      },
+      "compatibility": ">=12.3.0",
+      "tags": {
+        "en": [
+          "graph",
+          "chart",
+          "widget",
+          "history",
+          "insights",
+          "energy",
+          "water",
+          "temperature"
+        ],
+        "cs": [
+          "graf",
+          "grafy",
+          "widget",
+          "historie",
+          "insights",
+          "energie",
+          "voda",
+          "teplota"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "1.0.3",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "62cfe4f7d13d04b0df74848f",
+      "type": "user",
+      "userId": "6105f5e66a83290bb5128561",
+      "name": "Michal Stráník",
       "verified": false
     },
     "communityTopicId": null
