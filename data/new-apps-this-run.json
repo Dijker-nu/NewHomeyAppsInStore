@@ -1,2032 +1,27 @@
 [
   {
-    "id": "fr.cpistre.globalscheduler",
+    "id": "com.nielsvanbrakel.aquarium",
     "rating": null,
     "liveBuild": {
-      "id": 3,
+      "id": 2,
       "name": {
-        "en": "Global Scheduler",
-        "fr": "Global Scheduler"
+        "en": "Pocket Aquarium",
+        "nl": "Pocket Aquarium"
       },
-      "version": "2.2.0",
+      "version": "1.0.0",
       "readme": {
-        "en": "Global Scheduler runs weekly time schedules for your devices: on/off sockets (water heater, fragrance diffuser, mosquito killer...), dimmable lights, blinds and roller shutters, whatever their brand or protocol.\n\nCreate several named schedules per device, each with a period of validity (all year, a season — dates are adjustable — or custom dates). For each time slot choose the days, start and end time, and the action: on/off, light intensity in %, or for blinds up, down, opening % or slats %.\n\nWith the free UserPlan and SeasonPlan apps, a schedule can take the occupants into account (teleworking, home, asleep, on holiday), as well as the real season, heatwaves and weather alerts (raise the blinds before strong wind). When several schedules control the same device, priority is clear: weather alert, then heatwave, then occupants, then the normal schedule.\n\nA device changed by hand is detected: you choose to respect that change, to let the schedule take over again after a delay in minutes, or to restore the planned state. New in 2.2: timers. An on/off device (for example a bathroom heater) switches itself off after the chosen time every time it is switched on, with a « Timer » widget and Flow cards.\n\nA weekly timeline, test buttons, a command log, a dashboard widget, a holiday mode and Flow cards help you keep track of everything.\n",
-        "fr": "Global Scheduler programme vos appareils selon un calendrier jour / heure : prises ON/OFF (chauffe-eau, diffuseur de parfum, anti-moustique…), lumières à variateur, stores et volets roulants, quels que soient leur marque et leur protocole.\n\nCréez plusieurs programmes nommés par appareil, chacun avec une période de validité (toute l'année, une saison — dates réglables — ou dates au choix). Pour chaque plage horaire, choisissez les jours, l'heure de début et de fin, et l'action : ON/OFF, intensité en %, ou pour les stores haut, bas, ouverture % ou lames %.\n\nAvec les apps gratuites UserPlan et SeasonPlan, un programme peut tenir compte des habitants (télétravail, présence, sommeil, congés), de la saison réelle, de la canicule et des alertes météo (remonter les stores avant un coup de vent). Quand plusieurs programmes commandent le même appareil, la priorité est claire : alerte météo, puis canicule, puis habitants, puis programme normal.\n\nUn appareil changé à la main est repéré : vous choisissez de respecter ce choix, de laisser le programme reprendre la main après un délai en minutes, ou de remettre l'état prévu. Nouveau en 2.2 : des minuteries. Un appareil ON/OFF (par exemple le radiateur de la salle de bain) s'éteint tout seul après la durée choisie chaque fois qu'il est allumé, avec un widget « Minuterie » et des cartes Flow.\n\nUne frise hebdomadaire, des boutons de test, un journal des commandes, un widget de tableau de bord, un mode vacances et des cartes Flow permettent de tout suivre.\n"
+        "en": "A little aquarium that lives on your Homey dashboard, right between your lights and sensors. Tap to feed your fish, scrub away algae and pick up the coins they earn. Spend them on new fish, plants and gear, and every level brings something new: start in a quiet garden pond and work your way to an Amazon river, a coral reef and the glowing deep sea.\n\nBreed your fish to hatch rare colours for your fish book, finish daily goals, win trophies and shape the tank to fit any spot on your dashboard. It is made for a quick look once or twice a day: your fish keep earning while you are away, and nothing ever dies, it just gets a little messy.\n",
+        "nl": "Een klein aquarium dat op je Homey-dashboard woont, gewoon tussen je lampen en sensoren. Tik om je vissen te voeren, algen weg te poetsen en de munten op te rapen die ze verdienen. Koop er nieuwe vissen, planten en apparatuur van, en elk level brengt iets nieuws: begin in een rustige tuinvijver en werk je op naar een Amazonerivier, een koraalrif en de lichtgevende diepzee.\n\nKweek je vissen om zeldzame kleuren uit te broeden voor je Visboek, haal dagdoelen, win trofeeën en geef de bak de vorm die past op je dashboard. Het is gemaakt om een of twee keer per dag even te kijken: je vissen blijven verdienen terwijl je weg bent en er gaat nooit iets dood, het wordt alleen een beetje rommelig.\n"
       },
       "description": {
-        "en": "Your home follows your rhythm, automatically",
-        "fr": "Votre maison suit votre rythme, automatiquement"
+        "en": "Grow a cozy aquarium from garden pond to deep sea, right on your dashboard",
+        "nl": "Laat een gezellig aquarium groeien, van tuinvijver tot diepzee, gewoon op je dashboard"
       },
       "category": "tools",
-      "brandColor": "#2E7D5B",
-      "icon": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/assets/icon.svg",
-      "imageSmall": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/assets/images/small.png",
-      "imageLarge": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/assets/images/large.png",
-      "drivers": null,
-      "flow": {
-        "triggers": [
-          {
-            "id": "plan_switched",
-            "title": {
-              "en": "A schedule controlled a device",
-              "fr": "Un programme a commandé un appareil"
-            },
-            "hint": {
-              "en": "Starts a Flow each time a schedule switches or moves a device (start or end of a time slot, return from holiday mode, re-apply).",
-              "fr": "Démarre un Flow chaque fois qu'un programme allume, éteint ou déplace un appareil (début ou fin de plage, fin du mode vacances, réapplication)."
-            },
-            "tokens": [
-              {
-                "name": "plan",
-                "type": "string",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme"
-                },
-                "example": {
-                  "en": "Water heater",
-                  "fr": "Chauffe-eau"
-                }
-              },
-              {
-                "name": "device",
-                "type": "string",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "example": {
-                  "en": "Socket",
-                  "fr": "Prise"
-                }
-              },
-              {
-                "name": "state",
-                "type": "boolean",
-                "title": {
-                  "en": "On",
-                  "fr": "Allumé"
-                },
-                "example": true
-              },
-              {
-                "name": "action",
-                "type": "string",
-                "title": {
-                  "en": "Action",
-                  "fr": "Action"
-                },
-                "example": {
-                  "en": "ON 60 %",
-                  "fr": "Ouverture 40 %"
-                }
-              }
-            ]
-          },
-          {
-            "id": "timer_started",
-            "title": {
-              "en": "A timer started",
-              "fr": "Une minuterie a démarré"
-            },
-            "titleFormatted": {
-              "en": "The timer of [[device]] started",
-              "fr": "La minuterie de [[device]] a démarré"
-            },
-            "hint": {
-              "en": "Fires when the device is switched on with timer mode enabled, or by the card « Turn on for a set time ».",
-              "fr": "Se déclenche quand l'appareil est allumé avec le mode minuterie actif, ou par la carte « Allumer pendant une durée »."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "device",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "placeholder": {
-                  "en": "Device with a timer",
-                  "fr": "Appareil avec minuterie"
-                }
-              }
-            ],
-            "tokens": [
-              {
-                "name": "device",
-                "type": "string",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "example": {
-                  "en": "Bathroom heater",
-                  "fr": "Radiateur salle de bain"
-                }
-              },
-              {
-                "name": "duration",
-                "type": "number",
-                "title": {
-                  "en": "Duration (min)",
-                  "fr": "Durée (min)"
-                },
-                "example": 30
-              }
-            ]
-          },
-          {
-            "id": "timer_finished",
-            "title": {
-              "en": "A timer finished",
-              "fr": "Une minuterie est terminée"
-            },
-            "titleFormatted": {
-              "en": "The timer of [[device]] finished",
-              "fr": "La minuterie de [[device]] est terminée"
-            },
-            "hint": {
-              "en": "Fires when the device was switched off automatically at the end of its timer.",
-              "fr": "Se déclenche quand l'appareil a été éteint automatiquement à la fin de sa minuterie."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "device",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "placeholder": {
-                  "en": "Device with a timer",
-                  "fr": "Appareil avec minuterie"
-                }
-              }
-            ],
-            "tokens": [
-              {
-                "name": "device",
-                "type": "string",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "example": {
-                  "en": "Bathroom heater",
-                  "fr": "Radiateur salle de bain"
-                }
-              }
-            ]
-          }
-        ],
-        "conditions": [
-          {
-            "id": "plan_enabled",
-            "title": {
-              "en": "Schedule !{{is|is not}} enabled",
-              "fr": "Le programme !{{est|n'est pas}} actif"
-            },
-            "titleFormatted": {
-              "en": "Schedule [[plan]] !{{is|is not}} enabled",
-              "fr": "Le programme [[plan]] !{{est|n'est pas}} actif"
-            },
-            "hint": {
-              "en": "Checks the ON/OFF switch of the schedule. An enabled schedule controls its devices during its period of validity.",
-              "fr": "Vérifie l'interrupteur ON/OFF du programme. Un programme actif commande ses appareils pendant sa période de validité."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "plan",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme"
-                },
-                "placeholder": {
-                  "en": "Schedule",
-                  "fr": "Programme"
-                }
-              }
-            ]
-          },
-          {
-            "id": "scheduler_paused",
-            "title": {
-              "en": "Holiday mode !{{is|is not}} active",
-              "fr": "Le mode vacances !{{est|n'est pas}} actif"
-            },
-            "hint": {
-              "en": "While holiday mode is active, no schedule controls any device.",
-              "fr": "Tant que le mode vacances est actif, aucun programme ne commande d'appareil."
-            }
-          },
-          {
-            "id": "somebody_home",
-            "title": {
-              "en": "Somebody !{{is|is not}} home",
-              "fr": "Quelqu'un !{{est|n'est pas}} à la maison"
-            },
-            "hint": {
-              "en": "Uses the presence mode of Global Scheduler: in Automatic mode, somebody is home when at least one Homey user with location enabled is home; the Home and Away modes force the answer.",
-              "fr": "Suit le mode de présence de Global Scheduler : en mode Automatique, quelqu'un est à la maison quand au moins un utilisateur Homey dont la localisation est activée est présent ; les modes Présent et Absent imposent la réponse."
-            }
-          },
-          {
-            "id": "timer_mode_is_on",
-            "title": {
-              "en": "Timer mode !{{is|is not}} enabled",
-              "fr": "Le mode minuterie !{{est|n'est pas}} activé"
-            },
-            "titleFormatted": {
-              "en": "Timer mode of [[device]] !{{is|is not}} enabled",
-              "fr": "Le mode minuterie de [[device]] !{{est|n'est pas}} activé"
-            },
-            "hint": {
-              "en": "With timer mode on, the device switches itself off after its duration each time it is switched on.",
-              "fr": "Mode minuterie actif : l'appareil s'éteint tout seul après sa durée chaque fois qu'il est allumé."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "device",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "placeholder": {
-                  "en": "Device with a timer",
-                  "fr": "Appareil avec minuterie"
-                }
-              }
-            ]
-          },
-          {
-            "id": "timer_is_running",
-            "title": {
-              "en": "A timer !{{is|is not}} running",
-              "fr": "Une minuterie !{{est|n'est pas}} en cours"
-            },
-            "titleFormatted": {
-              "en": "The timer of [[device]] !{{is|is not}} running",
-              "fr": "La minuterie de [[device]] !{{est|n'est pas}} en cours"
-            },
-            "hint": {
-              "en": "True while the device is on and its countdown has not finished.",
-              "fr": "Vrai tant que l'appareil est allumé et que son décompte n'est pas terminé."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "device",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "placeholder": {
-                  "en": "Device with a timer",
-                  "fr": "Appareil avec minuterie"
-                }
-              }
-            ]
-          }
-        ],
-        "actions": [
-          {
-            "id": "enable_plan",
-            "title": {
-              "en": "Enable a schedule",
-              "fr": "Activer un programme"
-            },
-            "titleFormatted": {
-              "en": "Enable schedule [[plan]]",
-              "fr": "Activer le programme [[plan]]"
-            },
-            "hint": {
-              "en": "Switches the schedule on: it immediately puts its devices in the planned state.",
-              "fr": "Active le programme : il met aussitôt ses appareils dans l'état prévu."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "plan",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme"
-                },
-                "placeholder": {
-                  "en": "Schedule",
-                  "fr": "Programme"
-                }
-              }
-            ]
-          },
-          {
-            "id": "disable_plan",
-            "title": {
-              "en": "Disable a schedule",
-              "fr": "Désactiver un programme"
-            },
-            "titleFormatted": {
-              "en": "Disable schedule [[plan]]",
-              "fr": "Désactiver le programme [[plan]]"
-            },
-            "hint": {
-              "en": "Switches the schedule off: its devices are left as they are and no longer controlled by it.",
-              "fr": "Désactive le programme : ses appareils restent dans leur état actuel et ne sont plus commandés par lui."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "plan",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme"
-                },
-                "placeholder": {
-                  "en": "Schedule",
-                  "fr": "Programme"
-                }
-              }
-            ]
-          },
-          {
-            "id": "apply_plans",
-            "title": {
-              "en": "Re-apply all schedules now",
-              "fr": "Réappliquer tous les programmes maintenant"
-            },
-            "hint": {
-              "en": "Sends the planned state to every device of the enabled schedules, and ends any manual takeover in progress.",
-              "fr": "Envoie l'état prévu à tous les appareils des programmes actifs, et met fin aux prises en main manuelles en cours."
-            }
-          },
-          {
-            "id": "pause_scheduler",
-            "title": {
-              "en": "Start holiday mode",
-              "fr": "Activer le mode vacances"
-            },
-            "hint": {
-              "en": "Stops all schedules until holiday mode is stopped. Devices stay as they are. Timers keep working.",
-              "fr": "Arrête tous les programmes jusqu'à l'arrêt du mode vacances. Les appareils restent dans leur état actuel. Les minuteries continuent de fonctionner."
-            }
-          },
-          {
-            "id": "pause_scheduler_days",
-            "title": {
-              "en": "Start holiday mode for a number of days",
-              "fr": "Activer le mode vacances pendant un nombre de jours"
-            },
-            "titleFormatted": {
-              "en": "Start holiday mode for [[days]] days",
-              "fr": "Activer le mode vacances pendant [[days]] jours"
-            },
-            "hint": {
-              "en": "Stops all schedules for this number of days. At the end, every device gets back the state planned by its schedule.",
-              "fr": "Arrête tous les programmes pendant ce nombre de jours. À la fin, chaque appareil retrouve l'état prévu par son programme."
-            },
-            "args": [
-              {
-                "type": "number",
-                "name": "days",
-                "min": 1,
-                "max": 365,
-                "step": 1,
-                "placeholder": {
-                  "en": "Days",
-                  "fr": "Jours"
-                }
-              }
-            ]
-          },
-          {
-            "id": "resume_scheduler",
-            "title": {
-              "en": "Stop holiday mode",
-              "fr": "Arrêter le mode vacances"
-            },
-            "hint": {
-              "en": "Ends holiday mode: every device immediately gets back the state planned by its schedule.",
-              "fr": "Met fin au mode vacances : chaque appareil retrouve aussitôt l'état prévu par son programme."
-            }
-          },
-          {
-            "id": "set_mode",
-            "title": {
-              "en": "Set the presence mode",
-              "fr": "Choisir le mode de présence"
-            },
-            "titleFormatted": {
-              "en": "Set the presence mode to [[mode]]",
-              "fr": "Passer en mode [[mode]]"
-            },
-            "hint": {
-              "en": "Automatic: the home is empty when every Homey user with location enabled is away. Home / Away force the presence. Schedules with the « Nobody home » option are suspended while nobody is home.",
-              "fr": "Automatique : la maison est vide quand tous les utilisateurs Homey dont la localisation est activée sont absents. Présent / Absent imposent la présence. Les programmes avec l'option « Personne à la maison » sont suspendus tant que personne n'est là."
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "mode",
-                "values": [
-                  {
-                    "id": "auto",
-                    "label": {
-                      "en": "Automatic",
-                      "fr": "Automatique"
-                    }
-                  },
-                  {
-                    "id": "home",
-                    "label": {
-                      "en": "Somebody home",
-                      "fr": "Présent"
-                    }
-                  },
-                  {
-                    "id": "away",
-                    "label": {
-                      "en": "Nobody home",
-                      "fr": "Absent"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "turn_on_for",
-            "title": {
-              "en": "Turn on for a set time",
-              "fr": "Allumer pendant une durée"
-            },
-            "titleFormatted": {
-              "en": "Turn on [[device]] for [[duration]] minutes",
-              "fr": "Allumer [[device]] pendant [[duration]] minutes"
-            },
-            "hint": {
-              "en": "Switches the device on and off again after this time, even if timer mode is disabled. The saved duration is not changed.",
-              "fr": "Allume l'appareil et l'éteint après cette durée, même si le mode minuterie est désactivé. La durée enregistrée n'est pas modifiée."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "device",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "placeholder": {
-                  "en": "Device with a timer",
-                  "fr": "Appareil avec minuterie"
-                }
-              },
-              {
-                "name": "duration",
-                "type": "number",
-                "min": 1,
-                "max": 720,
-                "step": 1,
-                "placeholder": {
-                  "en": "30",
-                  "fr": "30"
-                },
-                "title": {
-                  "en": "Minutes",
-                  "fr": "Minutes"
-                }
-              }
-            ]
-          },
-          {
-            "id": "set_timer_duration",
-            "title": {
-              "en": "Set timer duration",
-              "fr": "Régler la durée de la minuterie"
-            },
-            "titleFormatted": {
-              "en": "Set the timer of [[device]] to [[duration]] minutes",
-              "fr": "Régler la minuterie de [[device]] sur [[duration]] minutes"
-            },
-            "hint": {
-              "en": "Saves the duration used each time the device is switched on. A running countdown restarts from now with this duration.",
-              "fr": "Enregistre la durée utilisée à chaque allumage. Un décompte en cours repart de maintenant avec cette durée."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "device",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "placeholder": {
-                  "en": "Device with a timer",
-                  "fr": "Appareil avec minuterie"
-                }
-              },
-              {
-                "name": "duration",
-                "type": "number",
-                "min": 5,
-                "max": 180,
-                "step": 5,
-                "placeholder": {
-                  "en": "30",
-                  "fr": "30"
-                },
-                "title": {
-                  "en": "Minutes",
-                  "fr": "Minutes"
-                }
-              }
-            ]
-          },
-          {
-            "id": "set_timer_mode",
-            "title": {
-              "en": "Enable or disable timer mode",
-              "fr": "Activer ou désactiver le mode minuterie"
-            },
-            "titleFormatted": {
-              "en": "[[mode]] the timer mode of [[device]]",
-              "fr": "[[mode]] le mode minuterie de [[device]]"
-            },
-            "hint": {
-              "en": "When disabled, the device is no longer switched off automatically (a running countdown is stopped, the device stays on).",
-              "fr": "Désactivé, l'appareil n'est plus éteint automatiquement (un décompte en cours est arrêté, l'appareil reste allumé)."
-            },
-            "args": [
-              {
-                "name": "mode",
-                "type": "dropdown",
-                "title": {
-                  "en": "Mode",
-                  "fr": "Mode"
-                },
-                "values": [
-                  {
-                    "id": "on",
-                    "label": {
-                      "en": "Enable",
-                      "fr": "Activer"
-                    }
-                  },
-                  {
-                    "id": "off",
-                    "label": {
-                      "en": "Disable",
-                      "fr": "Désactiver"
-                    }
-                  }
-                ]
-              },
-              {
-                "type": "autocomplete",
-                "name": "device",
-                "title": {
-                  "en": "Device",
-                  "fr": "Appareil"
-                },
-                "placeholder": {
-                  "en": "Device with a timer",
-                  "fr": "Appareil avec minuterie"
-                }
-              }
-            ]
-          }
-        ]
-      },
-      "widgets": {
-        "programmes": {
-          "id": "programmes",
-          "name": {
-            "en": "Schedules",
-            "fr": "Programmes"
-          },
-          "height": 220,
-          "settings": [
-            {
-              "id": "filter",
-              "type": "dropdown",
-              "title": {
-                "en": "Show",
-                "fr": "Afficher"
-              },
-              "value": "all",
-              "values": [
-                {
-                  "id": "all",
-                  "title": {
-                    "en": "All schedules",
-                    "fr": "Tous les programmes"
-                  }
-                },
-                {
-                  "id": "active",
-                  "title": {
-                    "en": "Only enabled and in-season schedules",
-                    "fr": "Seulement les programmes actifs et en période"
-                  }
-                }
-              ]
-            },
-            {
-              "id": "device",
-              "type": "autocomplete",
-              "title": {
-                "en": "Device shown (empty = all)",
-                "fr": "Appareil affiché (vide = tous)"
-              }
-            },
-            {
-              "id": "showDeviceFilter",
-              "type": "checkbox",
-              "title": {
-                "en": "Show the device filter menu in the widget",
-                "fr": "Afficher le menu de filtre par appareil dans le widget"
-              },
-              "value": true
-            },
-            {
-              "id": "showActions",
-              "type": "checkbox",
-              "title": {
-                "en": "Show the holiday and re-apply buttons",
-                "fr": "Afficher les boutons vacances et réappliquer"
-              },
-              "value": true
-            }
-          ],
-          "api": {
-            "getStatus": {
-              "method": "GET",
-              "path": "/status"
-            },
-            "setEnabled": {
-              "method": "POST",
-              "path": "/plans/:id/enabled"
-            },
-            "setPause": {
-              "method": "POST",
-              "path": "/pause"
-            },
-            "apply": {
-              "method": "POST",
-              "path": "/apply"
-            }
-          },
-          "previewDark": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/widgets/programmes/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/widgets/programmes/preview-light.png"
-        },
-        "minuterie": {
-          "id": "minuterie",
-          "name": {
-            "en": "Timer",
-            "fr": "Minuterie"
-          },
-          "height": 232,
-          "transparent": false,
-          "deprecated": false,
-          "settings": [
-            {
-              "id": "device",
-              "type": "autocomplete",
-              "title": {
-                "en": "Device (socket, heater…)",
-                "fr": "Appareil (prise, radiateur…)"
-              }
-            }
-          ],
-          "api": {
-            "getState": {
-              "method": "GET",
-              "path": "/state"
-            },
-            "setState": {
-              "method": "PUT",
-              "path": "/state"
-            }
-          },
-          "previewDark": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/widgets/minuterie/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/widgets/minuterie/preview-light.png"
-        }
-      },
-      "screensavers": [],
-      "homeyCommunityTopicId": null,
-      "state": "live",
-      "stateChangedAt": "2026-12-22T13:00:57.747Z",
-      "bugs": "https://github.com/chrisdecagnes/homey-global-schleduler/issues",
-      "homepage": null,
-      "support": null,
-      "source": "https://github.com/chrisdecagnes/homey-global-schleduler",
-      "contributors": null,
-      "contributing": null,
-      "permissions": [
-        "homey:manager:api",
-        "homey:app:fr.cpistre.seasonplan"
-      ],
-      "apiScopes": null,
-      "changelog": {
-        "en": "New: timers (taken over from the HeatingSdb app). Give a timer to any on/off device, e.g. a bathroom heater: every time it is switched on (wall switch, Homey app, widget, Flow or schedule) it switches itself off after the chosen time (5 to 180 min). Timer mode can be turned off. The timer comes before schedules. New « Timer » dashboard widget (on/off, countdown, duration, timer mode), « Timers » tab in the app settings page, and Flow cards: timer started / finished, timer mode enabled, timer running, turn on for X minutes, set duration, enable or disable timer mode. A running timer survives a restart of Homey.",
-        "fr": "Nouveau : minuteries (reprise de l'app HeatingSdb). Donnez une minuterie à n'importe quel appareil ON/OFF, par exemple le radiateur de la salle de bain : chaque fois qu'il est allumé (interrupteur, appli Homey, widget, Flow ou programme), il s'éteint tout seul après la durée choisie (5 à 180 min). Le mode minuterie peut être désactivé. La minuterie passe avant les programmes. Nouveau widget « Minuterie » (marche/arrêt, compte à rebours, durée, mode minuterie), onglet « Minuteries » dans la page de l'app et cartes Flow : minuterie démarrée / terminée, mode minuterie activé, minuterie en cours, allumer pendant X minutes, régler la durée, activer ou désactiver le mode minuterie. Un décompte en cours survit à un redémarrage de Homey."
-      },
-      "compatibility": ">=12.3.0",
-      "tags": {
-        "en": [
-          "scheduler",
-          "schedule",
-          "timer",
-          "blinds",
-          "water heater",
-          "heater",
-          "bathroom"
-        ],
-        "fr": [
-          "planificateur",
-          "programmation",
-          "minuterie",
-          "store",
-          "chauffe-eau",
-          "radiateur",
-          "salle de bain"
-        ]
-      },
-      "platforms": [
-        "local"
-      ],
-      "sdk": 3,
-      "platformLocalRequiredFeatures": [],
-      "platformLocalOptionalFeatures": [],
-      "runtime": "nodejs"
-    },
-    "liveVersion": "2.2.0",
-    "testBuild": null,
-    "testVersion": null,
-    "private": false,
-    "sponsoredUrl": {},
-    "author": {
-      "id": "6af970c60f89e422d5f65196",
-      "type": "user",
-      "userId": "5d825a83a47fd90c341337a4",
-      "name": "Christophe Pistre",
-      "verified": false
-    },
-    "communityTopicId": null
-  },
-  {
-    "id": "fr.cpistre.thermoplan",
-    "rating": null,
-    "liveBuild": {
-      "id": 3,
-      "name": {
-        "en": "ThermoPlan",
-        "fr": "ThermoPlan",
-        "nl": "ThermoPlan",
-        "de": "ThermoPlan"
-      },
-      "version": "3.1.2",
-      "readme": {
-        "en": "ThermoPlan runs your heating, air conditioning and fans from weekly schedules, without building a single Flow. Choose the rooms and devices of a schedule, set the times and temperatures, and ThermoPlan adjusts your thermostats, radiator valves, heaters, air conditioners and fans by itself, using the room temperature to decide when to heat or cool.\n\nThe app follows the seasons: heating in winter, cooling and fans in summer, based on dates or on the outdoor temperature. It adapts to your daily life with modes such as a day at home, holidays or sleeping, pauses when a window is open or when nobody is home, and lets you adjust a schedule by hand from its virtual thermostat or from the dashboard widget.\n",
-        "de": "ThermoPlan steuert deine Heizung, Klimaanlage und Ventilatoren mit Wochenzeitplänen, ganz ohne einen einzigen Flow zu erstellen. Wähle die Räume und Geräte eines Zeitplans, lege Zeiten und Temperaturen fest, und ThermoPlan stellt deine Thermostate, Heizkörperventile, Heizgeräte, Klimaanlagen und Ventilatoren selbst ein und entscheidet anhand der Raumtemperatur, wann geheizt oder gekühlt wird.\n\nDie App folgt den Jahreszeiten: Heizen im Winter, Kühlen und Lüften im Sommer, nach festen Daten oder nach der Außentemperatur. Sie passt sich deinem Alltag mit Modi wie einem Tag zu Hause, Urlaub oder Schlafen an, pausiert bei offenem Fenster oder wenn niemand zu Hause ist, und lässt dich einen Zeitplan jederzeit über seinen virtuellen Thermostat oder das Dashboard-Widget von Hand anpassen.\n",
-        "fr": "ThermoPlan pilote votre chauffage, votre climatisation et vos ventilateurs à partir de programmes hebdomadaires, sans créer un seul Flow. Choisissez les pièces et les appareils d'un programme, réglez les horaires et les températures, et ThermoPlan ajuste lui-même vos thermostats, têtes thermostatiques, radiateurs, climatiseurs et ventilateurs, en s'appuyant sur la température de la pièce pour décider quand chauffer ou rafraîchir.\n\nL'application suit les saisons : chauffage en hiver, climatisation et ventilation en été, selon des dates ou selon la température extérieure. Elle s'adapte à votre quotidien avec des modes comme une journée à la maison, les vacances ou la nuit, se met en pause quand une fenêtre est ouverte ou quand personne n'est à la maison, et vous permet d'ajuster un programme à la main depuis son thermostat virtuel ou depuis le widget du tableau de bord.\n",
-        "nl": "ThermoPlan regelt je verwarming, airconditioning en ventilatoren met weekschema's, zonder dat je één Flow hoeft te maken. Kies de ruimtes en apparaten van een schema, stel de tijden en temperaturen in, en ThermoPlan past zelf je thermostaten, radiatorkranen, kachels, airco's en ventilatoren aan, op basis van de kamertemperatuur om te bepalen wanneer er verwarmd of gekoeld moet worden.\n\nDe app volgt de seizoenen: verwarmen in de winter, koelen en ventileren in de zomer, op basis van data of van de buitentemperatuur. Hij past zich aan je dagelijks leven aan met modi zoals een dag thuis, vakantie of slapen, pauzeert als er een raam openstaat of als er niemand thuis is, en laat je een schema met de hand bijstellen via de virtuele thermostaat of de dashboardwidget.\n"
-      },
-      "description": {
-        "en": "Heating, air conditioning and fans, season by season",
-        "fr": "Chauffage, climatisation et ventilation, au fil des saisons",
-        "nl": "Verwarming, airconditioning en ventilatie, seizoen na seizoen",
-        "de": "Heizung, Klimaanlage und Ventilatoren, Jahreszeit für Jahreszeit"
-      },
-      "category": "climate",
-      "brandColor": "#E8590C",
-      "icon": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/assets/icon.svg",
-      "imageSmall": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/assets/images/small.png",
-      "imageLarge": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/assets/images/large.png",
-      "drivers": [
-        {
-          "id": "virtual-thermostat",
-          "name": {
-            "en": "Virtual thermostat",
-            "fr": "Thermostat virtuel",
-            "nl": "Virtuele thermostaat",
-            "de": "Virtueller Thermostat"
-          },
-          "class": "thermostat",
-          "capabilities": [
-            "onoff",
-            "target_temperature",
-            "measure_temperature",
-            "thermostat_override"
-          ],
-          "capabilitiesOptions": {
-            "onoff": {
-              "title": {
-                "en": "Schedule enabled",
-                "fr": "Programme actif",
-                "nl": "Schema actief",
-                "de": "Zeitplan aktiv"
-              }
-            },
-            "target_temperature": {
-              "min": 4,
-              "max": 35,
-              "step": 0.5
-            }
-          },
-          "imageSmall": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/drivers/virtual-thermostat/assets/images/small.png",
-          "imageLarge": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/drivers/virtual-thermostat/assets/images/large.png",
-          "platforms": [
-            "local"
-          ],
-          "connectivity": [],
-          "icon": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/drivers/virtual-thermostat/assets/icon.svg"
-        }
-      ],
-      "flow": {
-        "triggers": [
-          {
-            "id": "away_ended",
-            "title": {
-              "en": "Away mode ended",
-              "fr": "Le mode absence est terminé",
-              "nl": "Afwezigheidsmodus beëindigd",
-              "de": "Abwesenheitsmodus beendet"
-            },
-            "hint": {
-              "en": "Someone is home again: the schedules resume.",
-              "fr": "Quelqu’un est de retour à la maison : les programmations reprennent.",
-              "nl": "Er is weer iemand thuis: de schema's worden hervat.",
-              "de": "Jemand ist wieder zu Hause: die Zeitpläne laufen weiter."
-            }
-          },
-          {
-            "id": "away_started",
-            "title": {
-              "en": "Away mode started",
-              "fr": "Le mode absence a commencé",
-              "nl": "Afwezigheidsmodus gestart",
-              "de": "Abwesenheitsmodus gestartet"
-            },
-            "hint": {
-              "en": "Nobody is home any more: every schedule is paused.",
-              "fr": "Plus personne n’est à la maison : toutes les programmations sont mises en pause.",
-              "nl": "Er is niemand meer thuis: alle schema's worden gepauzeerd.",
-              "de": "Niemand ist mehr zu Hause: alle Zeitpläne werden pausiert."
-            }
-          },
-          {
-            "id": "mode_changed",
-            "title": {
-              "en": "The mode changed",
-              "fr": "Le mode a changé",
-              "nl": "De modus is gewijzigd",
-              "de": "Der Modus hat sich geändert"
-            },
-            "tokens": [
-              {
-                "name": "mode",
-                "type": "string",
-                "title": {
-                  "en": "Mode",
-                  "fr": "Mode",
-                  "nl": "Modus",
-                  "de": "Modus"
-                },
-                "example": {
-                  "en": "Automatic",
-                  "fr": "Automatique",
-                  "nl": "Automatisch",
-                  "de": "Automatisch"
-                }
-              }
-            ]
-          },
-          {
-            "id": "outdoor_average_changed",
-            "title": {
-              "en": "The average outdoor temperature changed",
-              "fr": "La température extérieure moyenne a changé",
-              "nl": "De gemiddelde buitentemperatuur is gewijzigd",
-              "de": "Die durchschnittliche Außentemperatur hat sich geändert"
-            },
-            "hint": {
-              "en": "Average over the period set in ThermoPlan, rounded to 0.5 °C. Requires an outdoor sensor.",
-              "fr": "Moyenne sur la durée réglée dans ThermoPlan, arrondie à 0,5 °C. Nécessite une sonde extérieure.",
-              "nl": "Gemiddelde over de in ThermoPlan ingestelde periode, afgerond op 0,5 °C. Vereist een buitensensor.",
-              "de": "Durchschnitt über den in ThermoPlan eingestellten Zeitraum, auf 0,5 °C gerundet. Erfordert einen Außensensor."
-            },
-            "tokens": [
-              {
-                "name": "average",
-                "type": "number",
-                "title": {
-                  "en": "Average",
-                  "fr": "Moyenne",
-                  "nl": "Gemiddelde",
-                  "de": "Durchschnitt"
-                },
-                "example": 18.5
-              },
-              {
-                "name": "previous",
-                "type": "number",
-                "title": {
-                  "en": "Previous average",
-                  "fr": "Moyenne précédente",
-                  "nl": "Vorig gemiddelde",
-                  "de": "Vorheriger Durchschnitt"
-                },
-                "example": 18
-              }
-            ]
-          },
-          {
-            "id": "plan_temperature_changed",
-            "title": {
-              "en": "The temperature of a schedule changed",
-              "fr": "La température d’un programme a changé",
-              "nl": "De temperatuur van een schema is veranderd",
-              "de": "Die Temperatur eines Zeitplans hat sich geändert"
-            },
-            "titleFormatted": {
-              "en": "The temperature of [[plan]] changed",
-              "fr": "La température de [[plan]] a changé",
-              "nl": "De temperatuur van [[plan]] is veranderd",
-              "de": "Die Temperatur von [[plan]] hat sich geändert"
-            },
-            "hint": {
-              "en": "Room sensor of the schedule if one is chosen, otherwise the average of its devices. Checked every minute.",
-              "fr": "Sonde de la pièce du programme si elle est choisie, sinon moyenne de ses appareils. Vérifié chaque minute.",
-              "nl": "Kamersensor van het schema als die gekozen is, anders het gemiddelde van de apparaten. Elke minuut gecontroleerd.",
-              "de": "Raumsensor des Zeitplans, falls gewählt, sonst der Mittelwert seiner Geräte. Jede Minute geprüft."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "plan",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme",
-                  "nl": "Schema",
-                  "de": "Zeitplan"
-                },
-                "placeholder": {
-                  "en": "Search for a schedule...",
-                  "fr": "Rechercher un programme...",
-                  "nl": "Zoek een schema...",
-                  "de": "Zeitplan suchen..."
-                }
-              }
-            ],
-            "tokens": [
-              {
-                "name": "temperature",
-                "type": "number",
-                "title": {
-                  "en": "Temperature",
-                  "fr": "Température",
-                  "nl": "Temperatuur",
-                  "de": "Temperatur"
-                },
-                "example": 20.5
-              },
-              {
-                "name": "previous",
-                "type": "number",
-                "title": {
-                  "en": "Previous temperature",
-                  "fr": "Température précédente",
-                  "nl": "Vorige temperatuur",
-                  "de": "Vorherige Temperatur"
-                },
-                "example": 20.3
-              },
-              {
-                "name": "plan_name",
-                "type": "string",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme",
-                  "nl": "Schema",
-                  "de": "Zeitplan"
-                },
-                "example": {
-                  "en": "Living room",
-                  "fr": "Salon",
-                  "nl": "Woonkamer",
-                  "de": "Wohnzimmer"
-                }
-              }
-            ]
-          },
-          {
-            "id": "season_changed",
-            "title": {
-              "en": "The season changed",
-              "fr": "La saison a changé",
-              "nl": "Het seizoen is gewijzigd",
-              "de": "Die Jahreszeit hat sich geändert"
-            },
-            "tokens": [
-              {
-                "name": "season",
-                "type": "string",
-                "title": {
-                  "en": "Season",
-                  "fr": "Saison",
-                  "nl": "Seizoen",
-                  "de": "Jahreszeit"
-                },
-                "example": {
-                  "en": "Summer (cooling & fans)",
-                  "fr": "Été (climatisation et ventilation)",
-                  "nl": "Zomer (koeling en ventilatie)",
-                  "de": "Sommer (Kühlung und Ventilatoren)"
-                }
-              }
-            ]
-          },
-          {
-            "id": "thermostat_override_changed",
-            "title": {
-              "en": "The thermostat mode changed",
-              "fr": "Le mode du thermostat a changé",
-              "nl": "De thermostaatmodus is gewijzigd",
-              "de": "Der Thermostatmodus hat sich geändert"
-            },
-            "args": [
-              {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=virtual-thermostat"
-              }
-            ],
-            "tokens": [
-              {
-                "name": "mode",
-                "type": "string",
-                "title": {
-                  "en": "Mode",
-                  "fr": "Mode",
-                  "nl": "Modus",
-                  "de": "Modus"
-                },
-                "example": {
-                  "en": "Manual until midnight",
-                  "fr": "Manuel jusqu’à minuit",
-                  "nl": "Handmatig tot middernacht",
-                  "de": "Manuell bis Mitternacht"
-                }
-              }
-            ]
-          }
-        ],
-        "conditions": [
-          {
-            "id": "away_active",
-            "title": {
-              "en": "Away mode !{{is|is not}} active",
-              "fr": "Le mode absence !{{est|n’est pas}} actif",
-              "nl": "Afwezigheidsmodus !{{is|is niet}} actief",
-              "de": "Abwesenheitsmodus !{{ist|ist nicht}} aktiv"
-            },
-            "hint": {
-              "en": "While away mode is active, every schedule is paused.",
-              "fr": "Tant que le mode absence est actif, toutes les programmations sont en pause.",
-              "nl": "Zolang de afwezigheidsmodus actief is, zijn alle schema's gepauzeerd.",
-              "de": "Solange der Abwesenheitsmodus aktiv ist, sind alle Zeitpläne pausiert."
-            }
-          },
-          {
-            "id": "mode_is",
-            "title": {
-              "en": "The mode !{{is|is not}}...",
-              "fr": "Le mode !{{est|n’est pas}}...",
-              "nl": "De modus !{{is|is niet}}...",
-              "de": "Der Modus !{{ist|ist nicht}}..."
-            },
-            "titleFormatted": {
-              "en": "The mode !{{is|is not}} [[mode]]",
-              "fr": "Le mode !{{est|n’est pas}} [[mode]]",
-              "nl": "De modus !{{is|is niet}} [[mode]]",
-              "de": "Der Modus !{{ist|ist nicht}} [[mode]]"
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "mode",
-                "title": {
-                  "en": "Mode",
-                  "fr": "Mode",
-                  "nl": "Modus",
-                  "de": "Modus"
-                },
-                "values": [
-                  {
-                    "id": "0",
-                    "label": {
-                      "en": "Automatic",
-                      "fr": "Automatique",
-                      "nl": "Automatisch",
-                      "de": "Automatisch"
-                    }
-                  },
-                  {
-                    "id": "1",
-                    "label": {
-                      "en": "One day at home",
-                      "fr": "Journée à la maison",
-                      "nl": "Een dag thuis",
-                      "de": "Ein Tag zu Hause"
-                    }
-                  },
-                  {
-                    "id": "2",
-                    "label": {
-                      "en": "One day away from home",
-                      "fr": "Journée d’absence",
-                      "nl": "Een dag van huis",
-                      "de": "Ein Tag außer Haus"
-                    }
-                  },
-                  {
-                    "id": "3",
-                    "label": {
-                      "en": "Sleeping",
-                      "fr": "Nuit",
-                      "nl": "Nacht",
-                      "de": "Nacht"
-                    }
-                  },
-                  {
-                    "id": "4",
-                    "label": {
-                      "en": "Holiday",
-                      "fr": "Vacances",
-                      "nl": "Vakantie",
-                      "de": "Urlaub"
-                    }
-                  },
-                  {
-                    "id": "5",
-                    "label": {
-                      "en": "Out of season",
-                      "fr": "Hors saison",
-                      "nl": "Buiten seizoen",
-                      "de": "Außerhalb der Saison"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "plan_enabled",
-            "title": {
-              "en": "A schedule !{{is|is not}} enabled",
-              "fr": "Un programme !{{est|n’est pas}} activé",
-              "nl": "Een schema !{{is|is niet}} ingeschakeld",
-              "de": "Ein Zeitplan !{{ist|ist nicht}} aktiviert"
-            },
-            "titleFormatted": {
-              "en": "Schedule [[plan]] !{{is|is not}} enabled",
-              "fr": "Le programme [[plan]] !{{est|n’est pas}} activé",
-              "nl": "Schema [[plan]] !{{is|is niet}} ingeschakeld",
-              "de": "Zeitplan [[plan]] !{{ist|ist nicht}} aktiviert"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "plan",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme",
-                  "nl": "Schema",
-                  "de": "Zeitplan"
-                },
-                "placeholder": {
-                  "en": "Search for a schedule...",
-                  "fr": "Rechercher un programme...",
-                  "nl": "Zoek een schema...",
-                  "de": "Zeitplan suchen..."
-                }
-              }
-            ]
-          },
-          {
-            "id": "plan_temperature_above",
-            "title": {
-              "en": "The temperature of a schedule !{{is|is not}} above...",
-              "fr": "La température d’un programme !{{est|n’est pas}} au-dessus de...",
-              "nl": "De temperatuur van een schema !{{is|is niet}} hoger dan...",
-              "de": "Die Temperatur eines Zeitplans !{{ist|ist nicht}} über..."
-            },
-            "titleFormatted": {
-              "en": "The temperature of [[plan]] !{{is|is not}} above [[temperature]] °C",
-              "fr": "La température de [[plan]] !{{est|n’est pas}} au-dessus de [[temperature]] °C",
-              "nl": "De temperatuur van [[plan]] !{{is|is niet}} hoger dan [[temperature]] °C",
-              "de": "Die Temperatur von [[plan]] !{{ist|ist nicht}} über [[temperature]] °C"
-            },
-            "hint": {
-              "en": "Room sensor of the schedule if one is chosen, otherwise the average of its devices. Use “is not” for “below or equal”.",
-              "fr": "Sonde de la pièce du programme si elle est choisie, sinon moyenne de ses appareils. « n’est pas » = en dessous ou égale.",
-              "nl": "Kamersensor van het schema als die gekozen is, anders het gemiddelde van de apparaten. Gebruik „is niet” voor „lager of gelijk”.",
-              "de": "Raumsensor des Zeitplans, falls gewählt, sonst der Mittelwert seiner Geräte. „Ist nicht“ bedeutet „darunter oder gleich“."
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "plan",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme",
-                  "nl": "Schema",
-                  "de": "Zeitplan"
-                },
-                "placeholder": {
-                  "en": "Search for a schedule...",
-                  "fr": "Rechercher un programme...",
-                  "nl": "Zoek een schema...",
-                  "de": "Zeitplan suchen..."
-                }
-              },
-              {
-                "type": "number",
-                "name": "temperature",
-                "title": {
-                  "en": "Temperature",
-                  "fr": "Température",
-                  "nl": "Temperatuur",
-                  "de": "Temperatur"
-                },
-                "placeholder": "20",
-                "min": -20,
-                "max": 50,
-                "step": 0.5
-              }
-            ]
-          },
-          {
-            "id": "season_is",
-            "title": {
-              "en": "The season !{{is|is not}}...",
-              "fr": "La saison !{{est|n’est pas}}...",
-              "nl": "Het seizoen !{{is|is niet}}...",
-              "de": "Die Jahreszeit !{{ist|ist nicht}}..."
-            },
-            "titleFormatted": {
-              "en": "The season !{{is|is not}} [[season]]",
-              "fr": "La saison !{{est|n’est pas}} [[season]]",
-              "nl": "Het seizoen !{{is|is niet}} [[season]]",
-              "de": "Die Jahreszeit !{{ist|ist nicht}} [[season]]"
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "season",
-                "title": {
-                  "en": "Season",
-                  "fr": "Saison",
-                  "nl": "Seizoen",
-                  "de": "Jahreszeit"
-                },
-                "values": [
-                  {
-                    "id": "heating",
-                    "label": {
-                      "en": "Winter (heating)",
-                      "fr": "Hiver (chauffage)",
-                      "nl": "Winter (verwarming)",
-                      "de": "Winter (Heizung)"
-                    }
-                  },
-                  {
-                    "id": "cooling",
-                    "label": {
-                      "en": "Summer (cooling & fans)",
-                      "fr": "Été (climatisation et ventilation)",
-                      "nl": "Zomer (koeling en ventilatie)",
-                      "de": "Sommer (Kühlung und Ventilatoren)"
-                    }
-                  },
-                  {
-                    "id": "off",
-                    "label": {
-                      "en": "Mid-season",
-                      "fr": "Mi-saison",
-                      "nl": "Tussenseizoen",
-                      "de": "Übergangszeit"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "thermostat_override_is",
-            "title": {
-              "en": "Thermostat mode !{{is|is not}}...",
-              "fr": "Le mode du thermostat !{{est|n’est pas}}...",
-              "nl": "Thermostaatmodus !{{is|is niet}}...",
-              "de": "Thermostatmodus !{{ist|ist nicht}}..."
-            },
-            "titleFormatted": {
-              "en": "Thermostat mode !{{is|is not}} [[mode]]",
-              "fr": "Le mode du thermostat !{{est|n’est pas}} [[mode]]",
-              "nl": "Thermostaatmodus !{{is|is niet}} [[mode]]",
-              "de": "Thermostatmodus !{{ist|ist nicht}} [[mode]]"
-            },
-            "args": [
-              {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=virtual-thermostat"
-              },
-              {
-                "type": "dropdown",
-                "name": "mode",
-                "title": {
-                  "en": "Mode",
-                  "fr": "Mode",
-                  "nl": "Modus",
-                  "de": "Modus"
-                },
-                "values": [
-                  {
-                    "id": "0",
-                    "label": {
-                      "en": "Schedule (automatic)",
-                      "fr": "Programme (automatique)",
-                      "nl": "Schema (automatisch)",
-                      "de": "Zeitplan (automatisch)"
-                    }
-                  },
-                  {
-                    "id": "6",
-                    "label": {
-                      "en": "Manual until midnight",
-                      "fr": "Manuel jusqu’à minuit",
-                      "nl": "Handmatig tot middernacht",
-                      "de": "Manuell bis Mitternacht"
-                    }
-                  },
-                  {
-                    "id": "7",
-                    "label": {
-                      "en": "Fully manual",
-                      "fr": "Entièrement manuel",
-                      "nl": "Volledig handmatig",
-                      "de": "Vollständig manuell"
-                    }
-                  },
-                  {
-                    "id": "8",
-                    "label": {
-                      "en": "Disabled",
-                      "fr": "Désactivé",
-                      "nl": "Uitgeschakeld",
-                      "de": "Deaktiviert"
-                    }
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "actions": [
-          {
-            "id": "apply_all",
-            "title": {
-              "en": "Apply all active schedules",
-              "fr": "Appliquer tous les programmes actifs",
-              "nl": "Alle actieve schema's toepassen",
-              "de": "Alle aktiven Zeitpläne anwenden"
-            },
-            "hint": {
-              "en": "Re-sends the current set points to all devices.",
-              "fr": "Renvoie les consignes en cours à tous les appareils.",
-              "nl": "Stuurt de huidige doeltemperaturen opnieuw naar alle apparaten.",
-              "de": "Sendet die aktuellen Solltemperaturen erneut an alle Geräte."
-            }
-          },
-          {
-            "id": "apply_plan",
-            "title": {
-              "en": "Apply a schedule",
-              "fr": "Appliquer un programme",
-              "nl": "Een schema toepassen",
-              "de": "Einen Zeitplan anwenden"
-            },
-            "titleFormatted": {
-              "en": "Apply schedule [[plan]]",
-              "fr": "Appliquer le programme [[plan]]",
-              "nl": "Schema [[plan]] toepassen",
-              "de": "Zeitplan [[plan]] anwenden"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "plan",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme",
-                  "nl": "Schema",
-                  "de": "Zeitplan"
-                },
-                "placeholder": {
-                  "en": "Search for a schedule...",
-                  "fr": "Rechercher un programme...",
-                  "nl": "Zoek een schema...",
-                  "de": "Zeitplan suchen..."
-                }
-              }
-            ]
-          },
-          {
-            "id": "set_away",
-            "title": {
-              "en": "Set the away mode",
-              "fr": "Régler le mode absence",
-              "nl": "Afwezigheidsmodus instellen",
-              "de": "Abwesenheitsmodus einstellen"
-            },
-            "titleFormatted": {
-              "en": "Set away mode to [[state]]",
-              "fr": "Régler le mode absence sur [[state]]",
-              "nl": "Zet de afwezigheidsmodus op [[state]]",
-              "de": "Abwesenheitsmodus auf [[state]] setzen"
-            },
-            "hint": {
-              "en": "Nobody home pauses every schedule. “Automatic” follows the presence of Homey users.",
-              "fr": "Personne à la maison met toutes les programmations en pause. « Automatique » suit la présence des utilisateurs Homey.",
-              "nl": "Niemand thuis pauzeert elk schema. „Automatisch” volgt de aanwezigheid van Homey-gebruikers.",
-              "de": "Niemand zu Hause pausiert jeden Zeitplan. „Automatisch“ folgt der Anwesenheit der Homey-Benutzer."
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "state",
-                "title": {
-                  "en": "State",
-                  "fr": "État",
-                  "nl": "Status",
-                  "de": "Zustand"
-                },
-                "values": [
-                  {
-                    "id": "auto",
-                    "label": {
-                      "en": "Automatic (Homey presence)",
-                      "fr": "Automatique (présence Homey)",
-                      "nl": "Automatisch (Homey-aanwezigheid)",
-                      "de": "Automatisch (Homey-Anwesenheit)"
-                    }
-                  },
-                  {
-                    "id": "away",
-                    "label": {
-                      "en": "Nobody home (pause)",
-                      "fr": "Personne à la maison (pause)",
-                      "nl": "Niemand thuis (pauze)",
-                      "de": "Niemand zu Hause (Pause)"
-                    }
-                  },
-                  {
-                    "id": "home",
-                    "label": {
-                      "en": "Someone is home",
-                      "fr": "Quelqu’un est à la maison",
-                      "nl": "Iemand is thuis",
-                      "de": "Jemand ist zu Hause"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "set_mode",
-            "title": {
-              "en": "Set the mode",
-              "fr": "Changer le mode",
-              "nl": "Modus instellen",
-              "de": "Modus einstellen"
-            },
-            "titleFormatted": {
-              "en": "Set the mode to [[mode]]",
-              "fr": "Passer en mode [[mode]]",
-              "nl": "Modus instellen op [[mode]]",
-              "de": "Modus auf [[mode]] setzen"
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "mode",
-                "title": {
-                  "en": "Mode",
-                  "fr": "Mode",
-                  "nl": "Modus",
-                  "de": "Modus"
-                },
-                "values": [
-                  {
-                    "id": "0",
-                    "label": {
-                      "en": "Automatic",
-                      "fr": "Automatique",
-                      "nl": "Automatisch",
-                      "de": "Automatisch"
-                    }
-                  },
-                  {
-                    "id": "1",
-                    "label": {
-                      "en": "One day at home",
-                      "fr": "Journée à la maison",
-                      "nl": "Een dag thuis",
-                      "de": "Ein Tag zu Hause"
-                    }
-                  },
-                  {
-                    "id": "2",
-                    "label": {
-                      "en": "One day away from home",
-                      "fr": "Journée d’absence",
-                      "nl": "Een dag van huis",
-                      "de": "Ein Tag außer Haus"
-                    }
-                  },
-                  {
-                    "id": "3",
-                    "label": {
-                      "en": "Sleeping",
-                      "fr": "Nuit",
-                      "nl": "Nacht",
-                      "de": "Nacht"
-                    }
-                  },
-                  {
-                    "id": "4",
-                    "label": {
-                      "en": "Holiday",
-                      "fr": "Vacances",
-                      "nl": "Vakantie",
-                      "de": "Urlaub"
-                    }
-                  },
-                  {
-                    "id": "5",
-                    "label": {
-                      "en": "Out of season",
-                      "fr": "Hors saison",
-                      "nl": "Buiten seizoen",
-                      "de": "Außerhalb der Saison"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "set_plan_state",
-            "title": {
-              "en": "Enable or disable a schedule",
-              "fr": "Activer ou désactiver un programme",
-              "nl": "Een schema in- of uitschakelen",
-              "de": "Einen Zeitplan aktivieren oder deaktivieren"
-            },
-            "titleFormatted": {
-              "en": "Set schedule [[plan]] to [[state]]",
-              "fr": "Programme [[plan]] [[state]]",
-              "nl": "Schema [[plan]] op [[state]] zetten",
-              "de": "Zeitplan [[plan]] auf [[state]] setzen"
-            },
-            "args": [
-              {
-                "type": "autocomplete",
-                "name": "plan",
-                "title": {
-                  "en": "Schedule",
-                  "fr": "Programme",
-                  "nl": "Schema",
-                  "de": "Zeitplan"
-                },
-                "placeholder": {
-                  "en": "Search for a schedule...",
-                  "fr": "Rechercher un programme...",
-                  "nl": "Zoek een schema...",
-                  "de": "Zeitplan suchen..."
-                }
-              },
-              {
-                "type": "dropdown",
-                "name": "state",
-                "title": {
-                  "en": "State",
-                  "fr": "État",
-                  "nl": "Status",
-                  "de": "Zustand"
-                },
-                "values": [
-                  {
-                    "id": "true",
-                    "label": {
-                      "en": "enabled",
-                      "fr": "activé",
-                      "nl": "ingeschakeld",
-                      "de": "aktiviert"
-                    }
-                  },
-                  {
-                    "id": "false",
-                    "label": {
-                      "en": "disabled",
-                      "fr": "désactivé",
-                      "nl": "uitgeschakeld",
-                      "de": "deaktiviert"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "set_season",
-            "title": {
-              "en": "Set the season",
-              "fr": "Changer la saison",
-              "nl": "Seizoen instellen",
-              "de": "Jahreszeit einstellen"
-            },
-            "titleFormatted": {
-              "en": "Set the season to [[season]]",
-              "fr": "Régler la saison sur [[season]]",
-              "nl": "Seizoen instellen op [[season]]",
-              "de": "Jahreszeit auf [[season]] setzen"
-            },
-            "hint": {
-              "en": "Winter runs the heating schedules, summer the cooling and fan schedules.",
-              "fr": "L’hiver active les programmes de chauffage, l’été ceux de climatisation et de ventilation.",
-              "nl": "De winter voert de verwarmingsschema's uit, de zomer de koel- en ventilatieschema's.",
-              "de": "Im Winter laufen die Heizzeitpläne, im Sommer die Kühl- und Lüftungszeitpläne."
-            },
-            "args": [
-              {
-                "type": "dropdown",
-                "name": "season",
-                "title": {
-                  "en": "Season",
-                  "fr": "Saison",
-                  "nl": "Seizoen",
-                  "de": "Jahreszeit"
-                },
-                "values": [
-                  {
-                    "id": "auto",
-                    "label": {
-                      "en": "Automatic (by date)",
-                      "fr": "Automatique (selon les dates)",
-                      "nl": "Automatisch (op datum)",
-                      "de": "Automatisch (nach Datum)"
-                    }
-                  },
-                  {
-                    "id": "outdoor",
-                    "label": {
-                      "en": "By outdoor temperature",
-                      "fr": "Selon la température extérieure",
-                      "nl": "Volgens buitentemperatuur",
-                      "de": "Nach Außentemperatur"
-                    }
-                  },
-                  {
-                    "id": "heating",
-                    "label": {
-                      "en": "Winter (heating)",
-                      "fr": "Hiver (chauffage)",
-                      "nl": "Winter (verwarming)",
-                      "de": "Winter (Heizung)"
-                    }
-                  },
-                  {
-                    "id": "cooling",
-                    "label": {
-                      "en": "Summer (cooling & fans)",
-                      "fr": "Été (climatisation et ventilation)",
-                      "nl": "Zomer (koeling en ventilatie)",
-                      "de": "Sommer (Kühlung und Ventilatoren)"
-                    }
-                  },
-                  {
-                    "id": "off",
-                    "label": {
-                      "en": "Mid-season (nothing controlled)",
-                      "fr": "Mi-saison (aucun pilotage)",
-                      "nl": "Tussenseizoen (niets aangestuurd)",
-                      "de": "Übergangszeit (keine Steuerung)"
-                    }
-                  },
-                  {
-                    "id": "seasonplan",
-                    "label": {
-                      "en": "From the SeasonPlan app",
-                      "fr": "Selon l’application SeasonPlan",
-                      "nl": "Volgens de app SeasonPlan",
-                      "de": "Nach der App SeasonPlan"
-                    }
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "set_thermostat_override",
-            "title": {
-              "en": "Set the thermostat mode",
-              "fr": "Changer le mode du thermostat",
-              "nl": "Thermostaatmodus instellen",
-              "de": "Thermostatmodus einstellen"
-            },
-            "titleFormatted": {
-              "en": "Set the thermostat mode to [[mode]]",
-              "fr": "Passer le thermostat en [[mode]]",
-              "nl": "Thermostaatmodus instellen op [[mode]]",
-              "de": "Thermostatmodus auf [[mode]] setzen"
-            },
-            "args": [
-              {
-                "type": "device",
-                "name": "device",
-                "filter": "driver_id=virtual-thermostat"
-              },
-              {
-                "type": "dropdown",
-                "name": "mode",
-                "title": {
-                  "en": "Mode",
-                  "fr": "Mode",
-                  "nl": "Modus",
-                  "de": "Modus"
-                },
-                "values": [
-                  {
-                    "id": "0",
-                    "label": {
-                      "en": "Schedule (automatic)",
-                      "fr": "Programme (automatique)",
-                      "nl": "Schema (automatisch)",
-                      "de": "Zeitplan (automatisch)"
-                    }
-                  },
-                  {
-                    "id": "6",
-                    "label": {
-                      "en": "Manual until midnight",
-                      "fr": "Manuel jusqu’à minuit",
-                      "nl": "Handmatig tot middernacht",
-                      "de": "Manuell bis Mitternacht"
-                    }
-                  },
-                  {
-                    "id": "7",
-                    "label": {
-                      "en": "Fully manual",
-                      "fr": "Entièrement manuel",
-                      "nl": "Volledig handmatig",
-                      "de": "Vollständig manuell"
-                    }
-                  },
-                  {
-                    "id": "8",
-                    "label": {
-                      "en": "Disabled",
-                      "fr": "Désactivé",
-                      "nl": "Uitgeschakeld",
-                      "de": "Deaktiviert"
-                    }
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      "widgets": {
-        "thermoplan": {
-          "name": {
-            "en": "ThermoPlan",
-            "fr": "ThermoPlan",
-            "nl": "ThermoPlan",
-            "de": "ThermoPlan"
-          },
-          "height": 320,
-          "settings": [
-            {
-              "id": "plan",
-              "type": "autocomplete",
-              "title": {
-                "en": "Schedule shown (empty = all)",
-                "fr": "Programme affiché (vide = tous)",
-                "nl": "Getoond schema (leeg = alle)",
-                "de": "Angezeigter Zeitplan (leer = alle)"
-              }
-            },
-            {
-              "id": "show_header",
-              "type": "checkbox",
-              "value": true,
-              "title": {
-                "en": "Show mode and season",
-                "fr": "Afficher le mode et la saison",
-                "nl": "Modus en seizoen tonen",
-                "de": "Modus und Jahreszeit anzeigen"
-              }
-            },
-            {
-              "id": "show_day",
-              "type": "checkbox",
-              "value": true,
-              "title": {
-                "en": "Show today's time slots",
-                "fr": "Afficher les plages du jour",
-                "nl": "Tijdvakken van vandaag tonen",
-                "de": "Heutige Zeitfenster anzeigen"
-              }
-            },
-            {
-              "id": "show_chart",
-              "type": "checkbox",
-              "value": true,
-              "title": {
-                "en": "Show the last 24 hours",
-                "fr": "Afficher les dernières 24 heures",
-                "nl": "Afgelopen 24 uur tonen",
-                "de": "Letzte 24 Stunden anzeigen"
-              }
-            },
-            {
-              "id": "show_disabled",
-              "type": "checkbox",
-              "value": true,
-              "title": {
-                "en": "Show disabled schedules",
-                "fr": "Afficher les programmes désactivés",
-                "nl": "Uitgeschakelde schema's tonen",
-                "de": "Deaktivierte Zeitpläne anzeigen"
-              }
-            }
-          ],
-          "api": {
-            "getState": {
-              "method": "GET",
-              "path": "/state"
-            },
-            "getHistory": {
-              "method": "GET",
-              "path": "/history"
-            },
-            "setMode": {
-              "method": "PUT",
-              "path": "/mode"
-            },
-            "setPlanEnabled": {
-              "method": "PUT",
-              "path": "/plans/:id/enabled"
-            },
-            "testPlan": {
-              "method": "POST",
-              "path": "/plans/:id/test"
-            },
-            "applyPlan": {
-              "method": "POST",
-              "path": "/plans/:id/apply"
-            },
-            "applyAll": {
-              "method": "POST",
-              "path": "/apply"
-            }
-          },
-          "id": "thermoplan",
-          "previewDark": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/widgets/thermoplan/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/widgets/thermoplan/preview-light.png"
-        }
-      },
-      "screensavers": [],
-      "homeyCommunityTopicId": null,
-      "state": "live",
-      "stateChangedAt": "2026-12-22T10:29:22.520Z",
-      "bugs": "https://github.com/chrisdecagnes/ThermoPlan/issues",
-      "homepage": null,
-      "support": "https://github.com/chrisdecagnes/ThermoPlan/issues",
-      "source": "https://github.com/chrisdecagnes/ThermoPlan",
-      "contributors": {
-        "developers": [
-          {
-            "name": "Markus Kling (application d’origine homey-heating, GPL-3.0)"
-          }
-        ],
-        "translators": []
-      },
-      "contributing": null,
-      "permissions": [
-        "homey:manager:api"
-      ],
-      "apiScopes": null,
-      "changelog": {
-        "en": "Clearer Flow card titles for away mode, shorter app description and new images. No change in how the app works.",
-        "fr": "Titres des cartes Flow du mode absence plus clairs, description de l’app raccourcie et nouvelles images. Aucun changement de fonctionnement.",
-        "nl": "Duidelijkere titels voor de Flow-kaarten van de afwezigheidsmodus, kortere app-beschrijving en nieuwe afbeeldingen. Geen wijziging in de werking.",
-        "de": "Klarere Titel der Flow-Karten für den Abwesenheitsmodus, kürzere App-Beschreibung und neue Bilder. Keine Änderung der Funktionsweise."
-      },
-      "compatibility": ">=12.3.0",
-      "tags": {
-        "en": [
-          "heating",
-          "thermostat",
-          "schedule",
-          "air conditioning",
-          "cooling",
-          "fan",
-          "climate",
-          "outdoor temperature"
-        ],
-        "fr": [
-          "chauffage",
-          "thermostat",
-          "programmation",
-          "climatisation",
-          "ventilateur",
-          "clim",
-          "planning",
-          "température extérieure"
-        ],
-        "nl": [
-          "verwarming",
-          "thermostaat",
-          "schema",
-          "airconditioning",
-          "koeling",
-          "ventilator",
-          "airco",
-          "buitentemperatuur"
-        ],
-        "de": [
-          "Heizung",
-          "Thermostat",
-          "Zeitplan",
-          "Klimaanlage",
-          "Kühlung",
-          "Ventilator",
-          "Klima",
-          "Außentemperatur"
-        ]
-      },
-      "platforms": [
-        "local"
-      ],
-      "sdk": 3,
-      "platformLocalRequiredFeatures": [],
-      "platformLocalOptionalFeatures": [],
-      "runtime": "nodejs"
-    },
-    "liveVersion": "3.1.2",
-    "testBuild": null,
-    "testVersion": null,
-    "private": false,
-    "sponsoredUrl": {},
-    "author": {
-      "id": "6af970c60f89e422d5f65196",
-      "type": "user",
-      "userId": "5d825a83a47fd90c341337a4",
-      "name": "Christophe Pistre",
-      "verified": false
-    },
-    "communityTopicId": null
-  },
-  {
-    "id": "com.msd.graph",
-    "rating": null,
-    "liveBuild": {
-      "id": 4,
-      "name": {
-        "en": "Graph Widgets",
-        "cs": "Graph Widgets"
-      },
-      "version": "1.0.3",
-      "readme": {
-        "en": "Add compact bar-chart widgets to your Homey dashboard for any metric recorded in Homey Insights, such as energy consumption, water usage, distance, or outdoor temperature. Counters like kWh or liters are automatically converted into consumption per hour, day, month, or year, making it easy to track daily usage and spot unusual spikes over time.\r\n\r\nCustomize each widget with its own color, title, height, and default time range, or enable a quick period switcher directly on the dashboard. All chart data stays completely local on your Homey, with read-only access to your Insights history and device names.\r\n",
-        "cs": "Přidejte si na Homey dashboard přehledné widgety se sloupcovými grafy pro libovolnou veličinu z Homey Insights, jako je spotřeba energie, vody, ujetá vzdálenost nebo venkovní teplota. Průběžné čítače v kWh či litrech se automaticky přepočítají na spotřebu za hodinu, den, měsíc nebo rok, takže snadno odhalíte trendy i nečekané výkyvy.\r\n\r\nKaždý widget si můžete přizpůsobit vlastní barvou, názvem, výškou i výchozím obdobím, případně zapnout rychlé přepínání rozsahů přímo na dashboardu. Všechna data zůstávají výhradně lokálně ve vašem Homey pouze s přístupem pro čtení historie Insights a názvů zařízení.\r\n"
-      },
-      "description": {
-        "en": "Turn your smart home data into clear visual trends.",
-        "cs": "Proměňte data své chytré domácnosti v přehledné vizuální trendy."
-      },
-      "category": "tools",
-      "brandColor": "#b3122d",
-      "icon": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/assets/icon.svg",
-      "imageSmall": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/assets/images/small.png",
-      "imageLarge": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/assets/images/large.png",
+      "brandColor": "#2456C2",
+      "icon": "https://apps.homeycdn.net/app/com.nielsvanbrakel.aquarium/2/7e91cd26-da55-434c-a044-701cb274092c/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.nielsvanbrakel.aquarium/2/7e91cd26-da55-434c-a044-701cb274092c/assets/images/small.jpg",
+      "imageLarge": "https://apps.homeycdn.net/app/com.nielsvanbrakel.aquarium/2/7e91cd26-da55-434c-a044-701cb274092c/assets/images/large.jpg",
       "drivers": null,
       "flow": {
         "triggers": null,
@@ -2034,415 +29,83 @@
         "actions": null
       },
       "widgets": {
-        "graph": {
-          "id": "graph",
+        "aquarium": {
           "name": {
-            "en": "Graph",
-            "cs": "Graf"
+            "en": "Aquarium",
+            "nl": "Aquarium"
           },
           "description": {
-            "en": "Display metric or energy history graph with day, month, year and all views.",
-            "cs": "Zobrazení grafu historie metrik a energií po dnech, měsících, letech a celkově."
+            "en": "A cozy aquarium to keep on your dashboard: feed, clean, breed and collect fish with simple taps",
+            "nl": "Een gezellig aquarium op je dashboard: voer, poets, kweek en verzamel vissen met simpele tikken"
           },
-          "height": 109,
-          "template": "public/index.html",
-          "images": {
-            "dark": "preview-dark.png",
-            "light": "preview-light.png"
-          },
-          "settings": [
-            {
-              "id": "insight",
-              "type": "autocomplete",
-              "title": {
-                "en": "Insight metric",
-                "cs": "Metrika z Insights"
-              },
-              "placeholder": {
-                "en": "Search device, app or metric...",
-                "cs": "Hledat zařízení, aplikaci nebo metriku..."
-              }
-            },
-            {
-              "id": "chart_title",
-              "type": "text",
-              "title": {
-                "en": "Chart title",
-                "cs": "Název v grafu"
-              },
-              "placeholder": {
-                "en": "Leave empty to use the metric name",
-                "cs": "Prázdné = název metriky"
-              },
-              "value": ""
-            },
-            {
-              "id": "tile_height",
-              "type": "dropdown",
-              "title": {
-                "en": "Widget height",
-                "cs": "Výška widgetu"
-              },
-              "value": "1",
-              "values": [
-                {
-                  "id": "1",
-                  "title": {
-                    "en": "1 tile (default)",
-                    "cs": "1 dlaždice (výchozí)"
-                  }
-                },
-                {
-                  "id": "2",
-                  "title": {
-                    "en": "2 tiles",
-                    "cs": "2 dlaždice"
-                  }
-                },
-                {
-                  "id": "3",
-                  "title": {
-                    "en": "3 tiles",
-                    "cs": "3 dlaždice"
-                  }
-                }
-              ]
-            },
-            {
-              "id": "show_tabs",
-              "type": "checkbox",
-              "title": {
-                "en": "Show period switcher",
-                "cs": "Zobrazit přepínač období"
-              },
-              "value": false
-            },
-            {
-              "id": "view",
-              "type": "dropdown",
-              "title": {
-                "en": "Default view",
-                "cs": "Výchozí rozsah"
-              },
-              "value": "day",
-              "values": [
-                {
-                  "id": "day",
-                  "title": {
-                    "en": "Day by hour",
-                    "cs": "Den po hodinách"
-                  }
-                },
-                {
-                  "id": "last7",
-                  "title": {
-                    "en": "Last 7 days by day",
-                    "cs": "Posledních 7 dní po dnech"
-                  }
-                },
-                {
-                  "id": "month",
-                  "title": {
-                    "en": "Month by day",
-                    "cs": "Měsíc po dnech"
-                  }
-                },
-                {
-                  "id": "last31",
-                  "title": {
-                    "en": "Last 31 days by day",
-                    "cs": "Posledních 31 dní po dnech"
-                  }
-                },
-                {
-                  "id": "year",
-                  "title": {
-                    "en": "Year by month",
-                    "cs": "Rok po měsících"
-                  }
-                },
-                {
-                  "id": "years",
-                  "title": {
-                    "en": "All by year",
-                    "cs": "Vše po letech"
-                  }
-                }
-              ]
-            },
-            {
-              "id": "color",
-              "type": "dropdown",
-              "title": {
-                "en": "Graph color",
-                "cs": "Barva grafu"
-              },
-              "value": "blue",
-              "values": [
-                {
-                  "id": "electric_red",
-                  "title": {
-                    "en": "🟥 Electric Red",
-                    "cs": "🟥 Electric Red (Červená)"
-                  }
-                },
-                {
-                  "id": "coral_red",
-                  "title": {
-                    "en": "🟥 Coral Red",
-                    "cs": "🟥 Coral Red (Korálová)"
-                  }
-                },
-                {
-                  "id": "warm_orange",
-                  "title": {
-                    "en": "🟧 Warm Orange",
-                    "cs": "🟧 Warm Orange (Teplá oranžová)"
-                  }
-                },
-                {
-                  "id": "vivid_orange",
-                  "title": {
-                    "en": "🟧 Vivid Orange",
-                    "cs": "🟧 Vivid Orange (Zářivá oranžová)"
-                  }
-                },
-                {
-                  "id": "amber",
-                  "title": {
-                    "en": "🟧 Amber",
-                    "cs": "🟧 Amber (Jantarová)"
-                  }
-                },
-                {
-                  "id": "golden_yellow",
-                  "title": {
-                    "en": "🟨 Golden Yellow",
-                    "cs": "🟨 Golden Yellow (Zlatavá žlutá)"
-                  }
-                },
-                {
-                  "id": "bright_yellow",
-                  "title": {
-                    "en": "🟨 Bright Yellow",
-                    "cs": "🟨 Bright Yellow (Jasná žlutá)"
-                  }
-                },
-                {
-                  "id": "lime",
-                  "title": {
-                    "en": "🟩 Lime",
-                    "cs": "🟩 Lime (Limetková)"
-                  }
-                },
-                {
-                  "id": "vivid_green",
-                  "title": {
-                    "en": "🟩 Vivid Green",
-                    "cs": "🟩 Vivid Green (Zářivá zelená)"
-                  }
-                },
-                {
-                  "id": "emerald",
-                  "title": {
-                    "en": "🟩 Emerald",
-                    "cs": "🟩 Emerald (Smaragdová)"
-                  }
-                },
-                {
-                  "id": "green",
-                  "title": {
-                    "en": "🟩 Green",
-                    "cs": "🟩 Green (Zelená)"
-                  }
-                },
-                {
-                  "id": "teal",
-                  "title": {
-                    "en": "🟩 Teal",
-                    "cs": "🟩 Teal (Modrozelená)"
-                  }
-                },
-                {
-                  "id": "aqua",
-                  "title": {
-                    "en": "🟦 Aqua",
-                    "cs": "🟦 Aqua (Akvamarínová)"
-                  }
-                },
-                {
-                  "id": "cyan",
-                  "title": {
-                    "en": "🟦 Cyan",
-                    "cs": "🟦 Cyan (Azurová)"
-                  }
-                },
-                {
-                  "id": "sky_blue",
-                  "title": {
-                    "en": "🟦 Sky Blue",
-                    "cs": "🟦 Sky Blue (Nebeská modrá)"
-                  }
-                },
-                {
-                  "id": "blue",
-                  "title": {
-                    "en": "🟦 Blue",
-                    "cs": "🟦 Blue (Modrá)"
-                  }
-                },
-                {
-                  "id": "cobalt",
-                  "title": {
-                    "en": "🟦 Cobalt",
-                    "cs": "🟦 Cobalt (Kobaltová)"
-                  }
-                },
-                {
-                  "id": "indigo",
-                  "title": {
-                    "en": "🟪 Indigo",
-                    "cs": "🟪 Indigo (Indigová)"
-                  }
-                },
-                {
-                  "id": "violet",
-                  "title": {
-                    "en": "🟪 Violet",
-                    "cs": "🟪 Violet (Fialová)"
-                  }
-                },
-                {
-                  "id": "purple",
-                  "title": {
-                    "en": "🟪 Purple",
-                    "cs": "🟪 Purple (Purpurová)"
-                  }
-                },
-                {
-                  "id": "lavender",
-                  "title": {
-                    "en": "🟪 Lavender",
-                    "cs": "🟪 Lavender (Levandulová)"
-                  }
-                },
-                {
-                  "id": "magenta",
-                  "title": {
-                    "en": "🟪 Magenta",
-                    "cs": "🟪 Magenta"
-                  }
-                },
-                {
-                  "id": "hot_pink",
-                  "title": {
-                    "en": "🟥 Hot Pink",
-                    "cs": "🟥 Hot Pink (Výrazná růžová)"
-                  }
-                },
-                {
-                  "id": "rose",
-                  "title": {
-                    "en": "🟥 Rose",
-                    "cs": "🟥 Rose (Růžová)"
-                  }
-                },
-                {
-                  "id": "pink",
-                  "title": {
-                    "en": "🟥 Pink",
-                    "cs": "🟥 Pink (Světlá růžová)"
-                  }
-                },
-                {
-                  "id": "orange",
-                  "title": {
-                    "en": "🟧 Orange (Legacy)",
-                    "cs": "🟧 Oranžová (Původní)"
-                  }
-                },
-                {
-                  "id": "yellow",
-                  "title": {
-                    "en": "🟨 Yellow (Legacy)",
-                    "cs": "🟨 Žlutá (Původní)"
-                  }
-                },
-                {
-                  "id": "red",
-                  "title": {
-                    "en": "🟥 Red (Legacy)",
-                    "cs": "🟥 Červená (Původní)"
-                  }
-                },
-                {
-                  "id": "white",
-                  "title": {
-                    "en": "⬜ White (Legacy)",
-                    "cs": "⬜ Bílá (Původní)"
-                  }
-                }
-              ]
-            }
-          ],
+          "height": "75%",
+          "transparent": false,
           "api": {
-            "getHistory": {
+            "getState": {
               "method": "GET",
-              "path": "/history"
+              "path": "/"
+            },
+            "doAction": {
+              "method": "POST",
+              "path": "/"
             }
           },
-          "previewDark": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/widgets/graph/preview-dark.png",
-          "previewLight": "https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/widgets/graph/preview-light.png"
+          "id": "aquarium",
+          "settings": [],
+          "previewDark": "https://apps.homeycdn.net/app/com.nielsvanbrakel.aquarium/2/7e91cd26-da55-434c-a044-701cb274092c/widgets/aquarium/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/com.nielsvanbrakel.aquarium/2/7e91cd26-da55-434c-a044-701cb274092c/widgets/aquarium/preview-light.png"
         }
       },
       "screensavers": [],
-      "homeyCommunityTopicId": null,
+      "homeyCommunityTopicId": 152111,
       "state": "live",
-      "stateChangedAt": "2026-12-22T14:16:28.321Z",
-      "bugs": null,
-      "homepage": null,
-      "support": "https://community.homey.app/t/app-pro-graph-widgets-small-simple-bar-charts-for-homey-insights/161938",
-      "source": null,
+      "stateChangedAt": "2026-12-22T15:32:58.940Z",
+      "bugs": "https://github.com/nielsbrakel/WidgetBox/issues",
+      "homepage": "https://nielsvanbrakel.com",
+      "support": "mailto:info@nielsvanbrakel.com",
+      "source": "https://github.com/nielsbrakel/WidgetBox",
       "contributors": null,
-      "contributing": {
-        "donate": {
-          "paypal": {
-            "username": "michalstranik"
-          }
-        }
-      },
-      "permissions": [
-        "homey:manager:api"
-      ],
-      "apiScopes": [
-        "homey.insights.readonly",
-        "homey.device.readonly",
-        "homey.app.readonly"
-      ],
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
       "changelog": {
-        "en": "App improvements."
+        "en": "First release: a cozy aquarium game for your dashboard. Feed your fish, keep the water clean and grow from a garden pond to the deep sea, with rare colours, goals, trophies and a few secrets. Back up your aquarium in the app's settings.",
+        "nl": "Eerste versie: een gezellig aquariumspel voor je dashboard. Voer je vissen, houd het water schoon en groei van tuinvijver tot diepzee, met zeldzame kleuren, doelen, trofeeën en een paar geheimen. Maak een back-up van je aquarium in de instellingen van de app."
       },
       "compatibility": ">=12.3.0",
       "tags": {
         "en": [
-          "graph",
-          "chart",
+          "game",
+          "games",
+          "aquarium",
+          "fish",
+          "idle game",
+          "fish tank",
+          "casual",
+          "cozy",
+          "relaxing",
+          "virtual pet",
+          "fun",
+          "kids",
+          "dashboard",
           "widget",
-          "history",
-          "insights",
-          "energy",
-          "water",
-          "temperature"
+          "pocket aquarium"
         ],
-        "cs": [
-          "graf",
-          "grafy",
+        "nl": [
+          "spel",
+          "spellen",
+          "spelletjes",
+          "aquarium",
+          "vissen",
+          "vissenkom",
+          "idle game",
+          "ontspanning",
+          "gezellig",
+          "virtueel huisdier",
+          "kinderen",
+          "dashboard",
           "widget",
-          "historie",
-          "insights",
-          "energie",
-          "voda",
-          "teplota"
+          "pocket aquarium"
         ]
       },
       "platforms": [
@@ -2453,18 +116,1549 @@
       "platformLocalOptionalFeatures": [],
       "runtime": "nodejs"
     },
-    "liveVersion": "1.0.3",
+    "liveVersion": "1.0.0",
     "testBuild": null,
     "testVersion": null,
     "private": false,
     "sponsoredUrl": {},
     "author": {
-      "id": "62cfe4f7d13d04b0df74848f",
+      "id": "697fb0251aed127334dfa228",
       "type": "user",
-      "userId": "6105f5e66a83290bb5128561",
-      "name": "Michal Stráník",
+      "userId": "674073b21971df7080d722b1",
+      "name": "Niels van Brakel",
       "verified": false
     },
-    "communityTopicId": null
+    "communityTopicId": 152111
+  },
+  {
+    "id": "com.dezware.zendure",
+    "rating": null,
+    "liveBuild": {
+      "id": 28,
+      "name": {
+        "en": "Zendure LAN",
+        "nl": "Zendure LAN",
+        "de": "Zendure LAN",
+        "fr": "Zendure LAN",
+        "es": "Zendure LAN"
+      },
+      "version": "0.7.3",
+      "readme": {
+        "en": "ZENDURE LAN – Geen internetverbinding nodig!\n\nZENDURE LAN communiceert rechtstreeks met je Zendure-apparaten via je eigen thuisnetwerk (LAN), zonder afhankelijk te zijn van een internetverbinding of de clouddiensten van Zendure. Verbind en bedien je Zendure-thuisbatterij, P1-meter en/of 3CT-S-meter rechtstreeks via Homey en krijg direct toegang tot je energiegegevens, zonder de Zendure-app te gebruiken.\n\nMonitor je volledige Zendure-systeem in realtime, beheer je energiestromen en batterijinstellingen en creëer slimme Homey-automatiseringen die reageren op de status van je energiesysteem. Zo benut je opgeslagen energie optimaal, houd je zelf de controle en haal je meer uit je Zendure-installatie.\n\nSupported models\n- P1 Meter\n- 3CT-S Meter\n- SolarFlow 800\n- SolarFlow 800 Pro\n- SolarFlow 800 Plus\n- SolarFlow 800 Pro 2\n- SolarFlow 1600 AC+\n- SolarFlow 2400 AC\n- SolarFlow 2400 Pro\n- SolarFlow 2400 AC+\n- SolarFlow 3000 Mix AC+\n- SolarFlow 4000 Mix Pro\n- SolarFlow 4000 Mix AC+"
+      },
+      "description": {
+        "en": "Zendure – Controlled via LAN, no internet needed !",
+        "nl": "Zendure – Bediening via LAN, geen internet nodig !",
+        "de": "Zendure – Steuerung über LAN, kein Internet erforderlich!",
+        "fr": "Zendure – Contrôle via LAN, sans connexion Internet !",
+        "es": "Zendure – Control mediante LAN, ¡sin necesidad de internet!"
+      },
+      "category": "energy",
+      "brandColor": "#00A17F",
+      "icon": "https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/assets/images/large.png",
+      "drivers": [
+        {
+          "id": "battery",
+          "name": {
+            "en": "Battery",
+            "nl": "Accu",
+            "de": "Batterie",
+            "fr": "Batterie",
+            "es": "Batería"
+          },
+          "class": "battery",
+          "capabilities": [
+            "measure_battery",
+            "measure_power",
+            "PBTH_target_power",
+            "measure_power.charge",
+            "measure_power.discharge",
+            "measure_power.solar",
+            "measure_power.solarPower1",
+            "measure_power.solarPower2",
+            "measure_power.solarPower3",
+            "measure_power.solarPower4",
+            "status_summary_solar",
+            "status_summary_power",
+            "status_summary_power_solar",
+            "measure_power.offgrid",
+            "measure_temperature",
+            "status_last_message_received",
+            "meter_power.charged",
+            "meter_power.discharged",
+            "efficiency",
+            "meter_energy_solar_total",
+            "meter_energy_solar_mppt1",
+            "meter_energy_solar_mppt2",
+            "meter_energy_solar_mppt3",
+            "meter_energy_solar_mppt4"
+          ],
+          "capabilitiesOptions": {
+            "measure_temperature": {
+              "title": {
+                "en": "Device temperature",
+                "nl": "Apparaattemperatuur",
+                "de": "Gerätetemperatur",
+                "fr": "Température de l’appareil",
+                "es": "Temperatura del dispositivo",
+                "it": "Temperatura del dispositivo"
+              },
+              "insights": true
+            },
+            "measure_power.charge": {
+              "title": {
+                "en": "Charge power",
+                "nl": "Laadvermogen",
+                "de": "Ladeleistung",
+                "fr": "Puissance de charge",
+                "es": "Potencia de carga"
+              },
+              "insights": true
+            },
+            "measure_power.discharge": {
+              "title": {
+                "en": "Discharge power",
+                "nl": "Ontlaadvermogen",
+                "de": "Entladeleistung",
+                "fr": "Puissance de décharge",
+                "es": "Potencia de descarga"
+              },
+              "insights": true
+            },
+            "measure_power.solar": {
+              "title": {
+                "en": "Solar input power Total",
+                "nl": "Zon-invoervermogen Totaal",
+                "de": "Solar-Eingangsleistung Gesamt",
+                "fr": "Puissance d’entrée solaire totale",
+                "es": "Potencia de entrada solar total"
+              },
+              "insights": true
+            },
+            "measure_power.solarPower1": {
+              "title": {
+                "en": "Solar input power MPPT1",
+                "nl": "Zon-invoervermogen MPPT1",
+                "de": "Solar-Eingangsleistung MPPT1",
+                "fr": "Puissance d’entrée solaire MPPT1",
+                "es": "Potencia de entrada solar MPPT1"
+              },
+              "insights": true
+            },
+            "measure_power.solarPower2": {
+              "title": {
+                "en": "Solar input power MPPT2",
+                "nl": "Zon-invoervermogen MPPT2",
+                "de": "Solar-Eingangsleistung MPPT2",
+                "fr": "Puissance d’entrée solaire MPPT2",
+                "es": "Potencia de entrada solar MPPT2"
+              },
+              "insights": true
+            },
+            "measure_power.solarPower3": {
+              "title": {
+                "en": "Solar input power MPPT3",
+                "nl": "Zon-invoervermogen MPPT3",
+                "de": "Solar-Eingangsleistung MPPT3",
+                "fr": "Puissance d’entrée solaire MPPT3",
+                "es": "Potencia de entrada solar MPPT3"
+              },
+              "insights": true
+            },
+            "measure_power.solarPower4": {
+              "title": {
+                "en": "Solar input power MPP4T",
+                "nl": "Zon-invoervermogen MPP4T",
+                "de": "Solar-Eingangsleistung MPPT4",
+                "fr": "Puissance d’entrée solaire MPPT4",
+                "es": "Potencia de entrada solar MPPT4"
+              },
+              "insights": true
+            },
+            "measure_power.offgrid": {
+              "title": {
+                "en": "Off-grid output power",
+                "nl": "Off-grid uitgangsvermogen",
+                "de": "Off-Grid-Ausgangsleistung",
+                "fr": "Puissance de sortie hors réseau",
+                "es": "Potencia de salida fuera de la red"
+              },
+              "insights": true
+            },
+            "meter_power.charged": {
+              "title": {
+                "en": "Total charged",
+                "nl": "Totaal opgeladen",
+                "de": "Gesamt geladen",
+                "fr": "Énergie totale chargée",
+                "es": "Total cargado"
+              },
+              "insights": true
+            },
+            "meter_power.discharged": {
+              "title": {
+                "en": "Total discharged",
+                "nl": "Totaal ontladen",
+                "de": "Gesamt entladen",
+                "fr": "Énergie totale déchargée",
+                "es": "Total descargado"
+              },
+              "insights": true
+            },
+            "efficiency": {
+              "title": {
+                "en": "RTE",
+                "nl": "RTE",
+                "de": "RTE",
+                "fr": "RTE",
+                "es": "RTE"
+              },
+              "insights": true
+            }
+          },
+          "energy": {
+            "homeBattery": true,
+            "meterPowerImportedCapability": "meter_power.charged",
+            "meterPowerExportedCapability": "meter_power.discharged"
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/drivers/battery/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/drivers/battery/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/drivers/battery/assets/icon.svg"
+        },
+        {
+          "id": "meter",
+          "name": {
+            "en": "Energy Meter",
+            "nl": "Energiemeter",
+            "de": "Energiezähler",
+            "fr": "Compteur d'énergie",
+            "es": "Medidor de energía"
+          },
+          "class": "sensor",
+          "capabilities": [
+            "measure_power.p1",
+            "measure_power.p2",
+            "measure_power.p3",
+            "measure_power",
+            "meter_energy_import_l1",
+            "meter_energy_import_l2",
+            "meter_energy_import_l3",
+            "meter_energy_import_total",
+            "meter_energy_export_l1",
+            "meter_energy_export_l2",
+            "meter_energy_export_l3",
+            "meter_energy_export_total",
+            "status_last_message_received"
+          ],
+          "capabilitiesOptions": {
+            "measure_power": {
+              "title": {
+                "en": "Total Power",
+                "nl": "Totaal vermogen",
+                "de": "Gesamtleistung",
+                "fr": "Puissance totale",
+                "es": "Potencia total"
+              }
+            },
+            "measure_power.p1": {
+              "title": {
+                "en": "Phase 1 Power",
+                "nl": "Fase 1 vermogen",
+                "de": "Leistung Phase 1",
+                "fr": "Puissance phase 1",
+                "es": "Potencia de la fase 1"
+              }
+            },
+            "measure_power.p2": {
+              "title": {
+                "en": "Phase 2 Power",
+                "nl": "Fase 2 vermogen",
+                "de": "Leistung Phase 2",
+                "fr": "Puissance phase 2",
+                "es": "Potencia de la fase 2"
+              }
+            },
+            "measure_power.p3": {
+              "title": {
+                "en": "Phase 3 Power",
+                "nl": "Fase 3 vermogen",
+                "de": "Leistung Phase 3",
+                "fr": "Puissance phase 3",
+                "es": "Potencia de la fase 3"
+              }
+            }
+          },
+          "energy": {
+            "cumulative": true
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/drivers/meter/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/drivers/meter/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/drivers/meter/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "measure_power.solar_changed",
+            "title": {
+              "en": "Solar input power changed",
+              "nl": "Vermogen van zon-invoer veranderd",
+              "de": "Solar-Eingangsleistung geändert",
+              "fr": "Puissance d’entrée solaire modifiée",
+              "es": "La potencia de entrada solar ha cambiado"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "battery_above",
+            "title": {
+              "en": "Battery is above SoC",
+              "nl": "Accu heeft meer dan deze SoC",
+              "de": "Batterie liegt über diesem SoC",
+              "fr": "La batterie est au-dessus de ce niveau de SoC",
+              "es": "La batería está por encima de este nivel de SoC"
+            },
+            "titleFormatted": {
+              "en": "Battery [[device]] is above [[min_soc]]% SoC",
+              "nl": "Accu [[device]] heeft meer dan [[min_soc]]% SoC",
+              "de": "Batterie [[device]] liegt über [[min_soc]]% SoC",
+              "fr": "La batterie [[device]] est au-dessus de [[min_soc]]% de SoC",
+              "es": "La batería [[device]] está por encima del [[min_soc]]% de SoC"
+            },
+            "hint": {
+              "en": "Checks if the battery is above this charge percentage",
+              "nl": "Controleert of de accu boven dit laadpercentage zit",
+              "de": "Prüft, ob die Batterie über diesem Ladezustand liegt",
+              "fr": "Vérifie si la batterie dépasse ce pourcentage de charge",
+              "es": "Comprueba si la batería está por encima de este porcentaje de carga"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "title": {
+                  "en": "Battery",
+                  "nl": "Accu",
+                  "de": "Batterie",
+                  "fr": "Batterie",
+                  "es": "Batería"
+                },
+                "filter": "capabilities=measure_battery"
+              },
+              {
+                "name": "min_soc",
+                "type": "number",
+                "title": {
+                  "en": "Number",
+                  "nl": "Nummer",
+                  "de": "Nummer",
+                  "fr": "Numéro",
+                  "es": "Número"
+                },
+                "placeholder": {
+                  "en": "20"
+                }
+              }
+            ]
+          },
+          {
+            "id": "battery_below",
+            "title": {
+              "en": "Battery is below SoC",
+              "nl": "Accu heeft minder dan deze SoC",
+              "de": "Batterie liegt unter diesem SoC",
+              "fr": "La batterie est en dessous de ce niveau de SoC",
+              "es": "La batería está por debajo de este nivel de SoC"
+            },
+            "titleFormatted": {
+              "en": "Battery [[device]] is below [[max_soc]]% SoC",
+              "nl": "Accu [[device]] heeft minder dan [[max_soc]]% SoC",
+              "de": "Batterie [[device]] liegt unter [[max_soc]]% SoC",
+              "fr": "La batterie [[device]] est en dessous de [[max_soc]]% de SoC",
+              "es": "La batería [[device]] está por debajo del [[max_soc]]% de SoC"
+            },
+            "hint": {
+              "en": "Checks if the battery is below this charge percentage",
+              "nl": "Controleert of de accu onder dit laadpercentage zit",
+              "de": "Prüft, ob die Batterie unter diesem Ladezustand liegt",
+              "fr": "Vérifie si la batterie est en dessous de ce pourcentage de charge",
+              "es": "Comprueba si la batería está por debajo de este porcentaje de carga"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "title": {
+                  "en": "Battery",
+                  "nl": "Accu",
+                  "de": "Batterie",
+                  "fr": "Batterie",
+                  "es": "Batería"
+                },
+                "filter": "capabilities=measure_battery"
+              },
+              {
+                "name": "max_soc",
+                "type": "number",
+                "title": {
+                  "en": "Number",
+                  "nl": "Nummer",
+                  "de": "Nummer",
+                  "fr": "Numéro",
+                  "es": "Número"
+                },
+                "placeholder": {
+                  "en": "80"
+                }
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "reset_energy_counters",
+            "title": {
+              "en": "Reset all energy counters",
+              "nl": "Reset alle energietellers",
+              "de": "Alle Energiezähler zurücksetzen",
+              "fr": "Réinitialiser tous les compteurs d'énergie",
+              "es": "Restablecer todos los contadores de energía"
+            },
+            "titleFormatted": {
+              "en": "Reset all energy counters",
+              "nl": "Reset alle energietellers",
+              "de": "Alle Energiezähler zurücksetzen",
+              "fr": "Réinitialiser tous les compteurs d'énergie",
+              "es": "Restablecer todos los contadores de energía"
+            },
+            "hint": {
+              "en": "This resets all eight energy counters to 0 kWh.",
+              "nl": "Hiermee worden alle acht energietellers op 0 kWh gezet.",
+              "de": "Damit werden alle acht Energiezähler auf 0 kWh zurückgesetzt.",
+              "fr": "Cette option remet les huit compteurs d’énergie à 0 kWh.",
+              "es": "Esto pone a cero los ocho contadores de energía (0 kWh)."
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=meter"
+              }
+            ],
+            "platforms": [
+              "local"
+            ]
+          },
+          {
+            "id": "set-AC-charge-power",
+            "title": {
+              "en": "Set AC charge power",
+              "nl": "Stel AC-laadvermogen in",
+              "de": "AC-Ladeleistung einstellen",
+              "fr": "Définir la puissance de charge AC",
+              "es": "Establecer la potencia de carga AC"
+            },
+            "titleFormatted": {
+              "en": "Set AC charge power to [[power]] W",
+              "nl": "Stel AC-laadvermogen in op [[power]] W",
+              "de": "AC-Ladeleistung auf [[power]] W einstellen",
+              "fr": "Définir la puissance de charge AC à [[power]] W",
+              "es": "Establecer la potencia de carga AC en [[power]] W"
+            },
+            "hint": {
+              "en": "This only works if the device is not in Home Energy Management. Power settings above 800 W should only be used if your electrical installation is suitable for the higher power!",
+              "nl": "Dit werkt alleen als het apparaat niet in Home Energy Management staat. Vermogensinstellingen boven 800 W mogen alleen worden gebruikt als de elektrische installatie hiervoor geschikt is!",
+              "de": "Dies funktioniert nur, wenn das Gerät nicht in Home Energy Management eingebunden ist. Leistungseinstellungen über 800 W dürfen nur verwendet werden, wenn die Elektroinstallation dafür geeignet ist!",
+              "fr": "Cela ne fonctionne que si l’appareil n’est pas intégré à Home Energy Management. Les réglages de puissance supérieurs à 800 W ne doivent être utilisés que si l’installation électrique est adaptée à cette puissance!",
+              "es": "Esto solo funciona si el dispositivo no está en Home Energy Management. ¡Los ajustes de potencia superiores a 800 W solo deben utilizarse si la instalación eléctrica está preparada para ello!"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "number",
+                "name": "power",
+                "title": {
+                  "en": "Power (W)",
+                  "nl": "Vermogen (W)",
+                  "de": "Leistung (W)",
+                  "fr": "Puissance (W)",
+                  "es": "Potencia (W)"
+                },
+                "placeholder": {
+                  "en": "800",
+                  "nl": "800",
+                  "de": "800",
+                  "fr": "800",
+                  "es": "800"
+                },
+                "min": 0,
+                "max": 4000,
+                "step": 1
+              }
+            ]
+          },
+          {
+            "id": "set-AC-discharge-power",
+            "title": {
+              "en": "Set AC discharge power",
+              "nl": "Stel AC-ontlaadvermogen in",
+              "de": "AC-Entladeleistung einstellen",
+              "fr": "Définir la puissance de décharge AC",
+              "es": "Establecer la potencia de descarga AC"
+            },
+            "titleFormatted": {
+              "en": "Set AC discharge power to [[power]] W",
+              "nl": "Stel AC-ontlaadvermogen in op [[power]] W",
+              "de": "AC-Entladeleistung auf [[power]] W einstellen",
+              "fr": "Définir la puissance de décharge AC à [[power]] W",
+              "es": "Establecer la potencia de descarga AC en [[power]] W"
+            },
+            "hint": {
+              "en": "This only works if the device is not in Home Energy Management. Power settings above 800 W should only be used if your electrical installation is suitable for the higher power!",
+              "nl": "Dit werkt alleen als het apparaat niet in een Thuisenergiesysteem zit. Vermogensinstellingen boven 800 W mogen alleen worden gebruikt als de elektrische installatie hiervoor geschikt is!",
+              "de": "Dies funktioniert nur, wenn sich das Gerät nicht im Home-Energy-Management befindet. Leistungseinstellungen über 800 W dürfen nur verwendet werden, wenn die Elektroinstallation dafür geeignet ist!",
+              "fr": "Cela fonctionne uniquement si l'appareil n'est pas en mode de gestion de l'énergie Homey. Les réglages de puissance supérieurs à 800 W ne doivent être utilisés que si l’installation électrique est adaptée à cette puissance!",
+              "es": "Esto solo funciona si el dispositivo no está en el modo de gestión de energía de Homey. ¡Los ajustes de potencia superiores a 800 W solo deben utilizarse si la instalación eléctrica está preparada para ello!"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "number",
+                "name": "power",
+                "title": {
+                  "en": "Power (W)",
+                  "nl": "Vermogen (W)",
+                  "de": "Leistung (W)",
+                  "fr": "Puissance (W)",
+                  "es": "Potencia (W)"
+                },
+                "placeholder": {
+                  "en": "800",
+                  "nl": "800",
+                  "de": "800",
+                  "fr": "800",
+                  "es": "800"
+                },
+                "min": 0,
+                "max": 4000,
+                "step": 1
+              }
+            ]
+          },
+          {
+            "id": "set-max-soc",
+            "title": {
+              "en": "Set maximum SoC",
+              "nl": "Maximale SoC instellen",
+              "de": "Maximale SoC einstellen",
+              "fr": "Définir le SoC maximum",
+              "es": "Establecer SoC máximo"
+            },
+            "titleFormatted": {
+              "en": "Set maximum SoC to [[percent]]%",
+              "nl": "Stel maximale SoC in op [[percent]]%",
+              "de": "Maximale SoC auf [[percent]]% setzen",
+              "fr": "Définir le SoC maximum à [[percent]]%",
+              "es": "Establecer SoC máximo en [[percent]]%"
+            },
+            "hint": {
+              "en": "This only works if the device is not in Home Energy Management!",
+              "nl": "Dit werkt alleen als het apparaat niet in Home Energy Management staat!",
+              "de": "Dies funktioniert nur, wenn das Gerät nicht in Home Energy Management eingebunden ist!",
+              "fr": "Cela ne fonctionne que si l’appareil n’est pas intégré à Home Energy Management !",
+              "es": "Esto solo funciona si el dispositivo no está en Home Energy Management !"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "title": {
+                  "en": "Zendure battery",
+                  "nl": "Zendure-batterij",
+                  "de": "Zendure-Batterie",
+                  "fr": "Batterie Zendure",
+                  "es": "Batería Zendure"
+                },
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "range",
+                "name": "percent",
+                "title": {
+                  "en": "Number",
+                  "nl": "Nummer",
+                  "de": "Nummer",
+                  "fr": "Numéro",
+                  "es": "Número"
+                },
+                "min": 70,
+                "max": 100,
+                "step": 1,
+                "placeholder": {
+                  "en": "80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "set-min-soc",
+            "title": {
+              "en": "Set minimum SoC",
+              "nl": "Minimale SoC instellen",
+              "de": "Minimale SoC einstellen",
+              "fr": "Définir le SoC minimum",
+              "es": "Establecer SoC mínimo"
+            },
+            "titleFormatted": {
+              "en": "Set minimum SoC to [[percent]]%",
+              "nl": "Stel minimale SoC in op [[percent]]%",
+              "de": "Minimale SoC auf [[percent]]% setzen",
+              "fr": "Définir le SoC minimum à [[percent]]%",
+              "es": "Establecer SoC mínimo en [[percent]]%"
+            },
+            "hint": {
+              "en": "This only works if the device is not in Home Energy Management!",
+              "nl": "Dit werkt alleen als het apparaat niet in Home Energy Management staat!",
+              "de": "Dies funktioniert nur, wenn das Gerät nicht in Home Energy Management eingebunden ist!",
+              "fr": "Cela ne fonctionne que si l’appareil n’est pas intégré à Home Energy Management !",
+              "es": "Esto solo funciona si el dispositivo no está en Home Energy Management !"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "title": {
+                  "en": "Zendure battery",
+                  "nl": "Zendure-batterij",
+                  "de": "Zendure-Batterie",
+                  "fr": "Batterie Zendure",
+                  "es": "Batería Zendure"
+                },
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "range",
+                "name": "percent",
+                "title": {
+                  "en": "Number",
+                  "nl": "Nummer",
+                  "de": "Nummer",
+                  "fr": "Numéro",
+                  "es": "Número"
+                },
+                "min": 5,
+                "max": 50,
+                "step": 1,
+                "placeholder": {
+                  "en": "20"
+                }
+              }
+            ]
+          },
+          {
+            "id": "set-power",
+            "title": {
+              "en": "Set power",
+              "nl": "Vermogen instellen",
+              "de": "Leistung einstellen",
+              "fr": "Régler la puissance",
+              "es": "Establecer potencia"
+            },
+            "titleFormatted": {
+              "en": "Set AC power to [[power]] watts",
+              "nl": "AC-vermogen instellen op [[power]] watt",
+              "de": "AC-Leistung auf [[power]] Watt einstellen",
+              "fr": "Régler la puissance AC à [[power]] watts",
+              "es": "Establecer la potencia de CA en [[power]] vatios"
+            },
+            "hint": {
+              "en": "Positive power = charging; negative power = discharging. Power settings above 800 W should only be used if your electrical installation is suitable for the higher power!",
+              "nl": "Positief vermogen = opladen; negatief vermogen = ontladen. Vermogensinstellingen boven 800 W mogen alleen worden gebruikt als de elektrische installatie hiervoor geschikt is!",
+              "de": "Positive Leistung = Laden; negative Leistung = Entladen. Leistungseinstellungen über 800 W dürfen nur verwendet werden, wenn die Elektroinstallation dafür geeignet ist!",
+              "fr": "Puissance positive = charge ; puissance négative = décharge. Les réglages de puissance supérieurs à 800 W ne doivent être utilisés que si l’installation électrique est adaptée à cette puissance!",
+              "es": "Potencia positiva = cargar; potencia negativa = descargar. ¡Los ajustes de potencia superiores a 800 W solo deben utilizarse si la instalación eléctrica está preparada para ello!"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "number",
+                "name": "power",
+                "title": {
+                  "en": "Power (W)",
+                  "nl": "Vermogen (W)",
+                  "de": "Leistung (W)",
+                  "fr": "Puissance (W)",
+                  "es": "Potencia (W)"
+                },
+                "placeholder": {
+                  "en": "800",
+                  "nl": "800",
+                  "de": "800",
+                  "fr": "800",
+                  "es": "800"
+                },
+                "min": -4000,
+                "max": 4000,
+                "step": 1
+              }
+            ]
+          },
+          {
+            "id": "reset-meters",
+            "title": {
+              "en": "Reset energy meters",
+              "nl": "Meterstanden op 0 zetten",
+              "de": "Energiezähler zurücksetzen",
+              "fr": "Réinitialiser les compteurs d’énergie",
+              "es": "Restablecer los contadores a cero"
+            },
+            "hint": {
+              "en": "Resets the battery charge/discharge counters and all available solar-energy counters.",
+              "nl": "Zet de laad-/ontlaadtellers van de accu en alle beschikbare zonne-energietellers op nul.",
+              "de": "Setzt die Lade-/Entladezähler der Batterie und alle verfügbaren Solarenergiezähler zurück.",
+              "fr": "Remet à zéro les compteurs de charge/décharge de la batterie et tous les compteurs d’énergie solaire disponibles.",
+              "es": "Restablece los contadores de carga/descarga de la batería y todos los contadores de energía solar disponibles."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": 161433,
+      "state": "live",
+      "stateChangedAt": "2026-12-22T15:27:49.084Z",
+      "bugs": "https://community.homey.app/t/161433",
+      "homepage": "https://www.dezso.nl/contribute.html",
+      "support": "https://community.homey.app/t/161433",
+      "source": null,
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "Solar energy counter & PBTH_Target_Power capability bug fixes, capability order rebuild forced, improved text and updated capability icons.",
+        "nl": "Probleemoplossingen voor de zonne-energietellers & PBTH_Target_Power capability, volgorde van capabilities geforceerd opnieuw opgebouwd, tekstverbeteringen en bijgewerkte capability-iconen."
+      },
+      "compatibility": ">=12.4.0",
+      "tags": null,
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "0.7.3",
+    "testBuild": {
+      "id": 30,
+      "name": {
+        "en": "Zendure LAN",
+        "nl": "Zendure LAN",
+        "de": "Zendure LAN",
+        "fr": "Zendure LAN",
+        "es": "Zendure LAN"
+      },
+      "version": "1.0.0",
+      "readme": {
+        "en": "ZENDURE LAN - Smart Energy Control – No Internet Required, LAN Only !\n\nZENDURE LAN communicates directly with your Zendure devices through your own home network (LAN), without relying on an internet connection or Zendure's cloud services. Connect and control your Zendure home battery, P1 meter and/or 3CT-S meter directly via Homey and get instant access to your energy data, without having to use the Zendure app.\n\nMonitor your entire Zendure system in real time, manage your energy flows and battery settings, and create smart Homey automations that respond to the status of your energy system. This allows you to make the most of your stored energy, stay in control and get more out of your Zendure installation.\n\nSupported models\n- P1 Meter\n- 3CT-S Meter\n- SolarFlow 800\n- SolarFlow 800 Pro\n- SolarFlow 800 Plus\n- SolarFlow 800 Pro 2\n- SolarFlow 1600 AC+\n- SolarFlow 2400 AC\n- SolarFlow 2400 Pro\n- SolarFlow 2400 AC+\n- SolarFlow 3000 Mix AC+\n- SolarFlow 4000 Mix Pro\n- SolarFlow 4000 Mix AC+",
+        "nl": "ZENDURE LAN – Slimme energiecontrole – Geen internet nodig, alleen LAN !\n\nZENDURE LAN communiceert rechtstreeks met je Zendure-apparaten via je eigen thuisnetwerk (LAN), zonder afhankelijk te zijn van een internetverbinding of de clouddiensten van Zendure. Verbind en bedien je Zendure-thuisbatterij, P1-meter en/of 3CT-S-meter rechtstreeks via Homey en krijg direct toegang tot je energiegegevens, zonder de Zendure-app te gebruiken.\n\nMonitor je volledige Zendure-systeem in realtime, beheer je energiestromen en batterijinstellingen en creëer slimme Homey-automatiseringen die reageren op de status van je energiesysteem. Zo benut je opgeslagen energie optimaal, houd je zelf de controle en haal je meer uit je Zendure-installatie.\n\nSupported models\n- P1 Meter\n- 3CT-S Meter\n- SolarFlow 800\n- SolarFlow 800 Pro\n- SolarFlow 800 Plus\n- SolarFlow 800 Pro 2\n- SolarFlow 1600 AC+\n- SolarFlow 2400 AC\n- SolarFlow 2400 Pro\n- SolarFlow 2400 AC+\n- SolarFlow 3000 Mix AC+\n- SolarFlow 4000 Mix Pro\n- SolarFlow 4000 Mix AC+"
+      },
+      "description": {
+        "en": "Smart Energy Control – No Internet Required, LAN Only !",
+        "nl": "Slimme energiecontrole – Geen internet nodig, alleen LAN !",
+        "de": "Intelligente Energiesteuerung – Kein Internet erforderlich, nur LAN !",
+        "fr": "Contrôle intelligent de l’énergie – Pas besoin d’Internet, LAN uniquement !",
+        "es": "Control inteligente de la energía – ¡Sin Internet, solo LAN !"
+      },
+      "category": "energy",
+      "brandColor": "#00A17F",
+      "icon": "https://apps.homeycdn.net/app/com.dezware.zendure/30/c1facc7c-851b-455c-a99d-12d9727f59a0/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.dezware.zendure/30/c1facc7c-851b-455c-a99d-12d9727f59a0/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.dezware.zendure/30/c1facc7c-851b-455c-a99d-12d9727f59a0/assets/images/large.png",
+      "drivers": [
+        {
+          "id": "battery",
+          "name": {
+            "en": "Battery",
+            "nl": "Accu",
+            "de": "Batterie",
+            "fr": "Batterie",
+            "es": "Batería"
+          },
+          "class": "battery",
+          "capabilities": [
+            "measure_battery",
+            "measure_power",
+            "PBTH_target_power",
+            "measure_power.charge",
+            "measure_power.discharge",
+            "measure_power.solar",
+            "measure_power.solarPower1",
+            "measure_power.solarPower2",
+            "measure_power.solarPower3",
+            "measure_power.solarPower4",
+            "status_summary_solar",
+            "status_summary_power",
+            "status_summary_power_solar",
+            "measure_power.offgrid",
+            "measure_temperature",
+            "status_last_message_received",
+            "meter_power.charged",
+            "meter_power.discharged",
+            "efficiency",
+            "meter_energy_solar_total",
+            "meter_energy_solar_mppt1",
+            "meter_energy_solar_mppt2",
+            "meter_energy_solar_mppt3",
+            "meter_energy_solar_mppt4"
+          ],
+          "capabilitiesOptions": {
+            "measure_temperature": {
+              "title": {
+                "en": "Device temperature",
+                "nl": "Apparaattemperatuur",
+                "de": "Gerätetemperatur",
+                "fr": "Température de l’appareil",
+                "es": "Temperatura del dispositivo",
+                "it": "Temperatura del dispositivo"
+              },
+              "insights": true
+            },
+            "measure_power.charge": {
+              "title": {
+                "en": "Charge power",
+                "nl": "Laadvermogen",
+                "de": "Ladeleistung",
+                "fr": "Puissance de charge",
+                "es": "Potencia de carga"
+              },
+              "insights": true
+            },
+            "measure_power.discharge": {
+              "title": {
+                "en": "Discharge power",
+                "nl": "Ontlaadvermogen",
+                "de": "Entladeleistung",
+                "fr": "Puissance de décharge",
+                "es": "Potencia de descarga"
+              },
+              "insights": true
+            },
+            "measure_power.solar": {
+              "title": {
+                "en": "Solar input power Total",
+                "nl": "Zon-invoervermogen Totaal",
+                "de": "Solar-Eingangsleistung Gesamt",
+                "fr": "Puissance d’entrée solaire totale",
+                "es": "Potencia de entrada solar total"
+              },
+              "insights": true
+            },
+            "measure_power.solarPower1": {
+              "title": {
+                "en": "Solar input power MPPT1",
+                "nl": "Zon-invoervermogen MPPT1",
+                "de": "Solar-Eingangsleistung MPPT1",
+                "fr": "Puissance d’entrée solaire MPPT1",
+                "es": "Potencia de entrada solar MPPT1"
+              },
+              "insights": true
+            },
+            "measure_power.solarPower2": {
+              "title": {
+                "en": "Solar input power MPPT2",
+                "nl": "Zon-invoervermogen MPPT2",
+                "de": "Solar-Eingangsleistung MPPT2",
+                "fr": "Puissance d’entrée solaire MPPT2",
+                "es": "Potencia de entrada solar MPPT2"
+              },
+              "insights": true
+            },
+            "measure_power.solarPower3": {
+              "title": {
+                "en": "Solar input power MPPT3",
+                "nl": "Zon-invoervermogen MPPT3",
+                "de": "Solar-Eingangsleistung MPPT3",
+                "fr": "Puissance d’entrée solaire MPPT3",
+                "es": "Potencia de entrada solar MPPT3"
+              },
+              "insights": true
+            },
+            "measure_power.solarPower4": {
+              "title": {
+                "en": "Solar input power MPP4T",
+                "nl": "Zon-invoervermogen MPP4T",
+                "de": "Solar-Eingangsleistung MPPT4",
+                "fr": "Puissance d’entrée solaire MPPT4",
+                "es": "Potencia de entrada solar MPPT4"
+              },
+              "insights": true
+            },
+            "measure_power.offgrid": {
+              "title": {
+                "en": "Off-grid output power",
+                "nl": "Off-grid uitgangsvermogen",
+                "de": "Off-Grid-Ausgangsleistung",
+                "fr": "Puissance de sortie hors réseau",
+                "es": "Potencia de salida fuera de la red"
+              },
+              "insights": true
+            },
+            "meter_power.charged": {
+              "title": {
+                "en": "Total charged",
+                "nl": "Totaal opgeladen",
+                "de": "Gesamt geladen",
+                "fr": "Énergie totale chargée",
+                "es": "Total cargado"
+              },
+              "insights": true
+            },
+            "meter_power.discharged": {
+              "title": {
+                "en": "Total discharged",
+                "nl": "Totaal ontladen",
+                "de": "Gesamt entladen",
+                "fr": "Énergie totale déchargée",
+                "es": "Total descargado"
+              },
+              "insights": true
+            },
+            "efficiency": {
+              "title": {
+                "en": "RTE",
+                "nl": "RTE",
+                "de": "RTE",
+                "fr": "RTE",
+                "es": "RTE"
+              },
+              "insights": true
+            }
+          },
+          "energy": {
+            "homeBattery": true,
+            "meterPowerImportedCapability": "meter_power.charged",
+            "meterPowerExportedCapability": "meter_power.discharged"
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.dezware.zendure/30/c1facc7c-851b-455c-a99d-12d9727f59a0/drivers/battery/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.dezware.zendure/30/c1facc7c-851b-455c-a99d-12d9727f59a0/drivers/battery/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.dezware.zendure/30/c1facc7c-851b-455c-a99d-12d9727f59a0/drivers/battery/assets/icon.svg"
+        },
+        {
+          "id": "meter",
+          "name": {
+            "en": "Energy Meter",
+            "nl": "Energiemeter",
+            "de": "Energiezähler",
+            "fr": "Compteur d'énergie",
+            "es": "Medidor de energía"
+          },
+          "class": "sensor",
+          "capabilities": [
+            "measure_power.p1",
+            "measure_power.p2",
+            "measure_power.p3",
+            "measure_power",
+            "meter_energy_import_l1",
+            "meter_energy_import_l2",
+            "meter_energy_import_l3",
+            "meter_energy_import_total",
+            "meter_energy_export_l1",
+            "meter_energy_export_l2",
+            "meter_energy_export_l3",
+            "meter_energy_export_total",
+            "status_last_message_received"
+          ],
+          "capabilitiesOptions": {
+            "measure_power": {
+              "title": {
+                "en": "Total Power",
+                "nl": "Totaal vermogen",
+                "de": "Gesamtleistung",
+                "fr": "Puissance totale",
+                "es": "Potencia total"
+              }
+            },
+            "measure_power.p1": {
+              "title": {
+                "en": "Phase 1 Power",
+                "nl": "Fase 1 vermogen",
+                "de": "Leistung Phase 1",
+                "fr": "Puissance phase 1",
+                "es": "Potencia de la fase 1"
+              }
+            },
+            "measure_power.p2": {
+              "title": {
+                "en": "Phase 2 Power",
+                "nl": "Fase 2 vermogen",
+                "de": "Leistung Phase 2",
+                "fr": "Puissance phase 2",
+                "es": "Potencia de la fase 2"
+              }
+            },
+            "measure_power.p3": {
+              "title": {
+                "en": "Phase 3 Power",
+                "nl": "Fase 3 vermogen",
+                "de": "Leistung Phase 3",
+                "fr": "Puissance phase 3",
+                "es": "Potencia de la fase 3"
+              }
+            }
+          },
+          "energy": {
+            "cumulative": true
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.dezware.zendure/30/c1facc7c-851b-455c-a99d-12d9727f59a0/drivers/meter/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.dezware.zendure/30/c1facc7c-851b-455c-a99d-12d9727f59a0/drivers/meter/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.dezware.zendure/30/c1facc7c-851b-455c-a99d-12d9727f59a0/drivers/meter/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "measure_power.solar_changed",
+            "title": {
+              "en": "Solar input power changed",
+              "nl": "Vermogen van zon-invoer veranderd",
+              "de": "Solar-Eingangsleistung geändert",
+              "fr": "Puissance d’entrée solaire modifiée",
+              "es": "La potencia de entrada solar ha cambiado"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "battery_above",
+            "title": {
+              "en": "Battery is above SoC",
+              "nl": "Accu heeft meer dan deze SoC",
+              "de": "Batterie liegt über diesem SoC",
+              "fr": "La batterie est au-dessus de ce niveau de SoC",
+              "es": "La batería está por encima de este nivel de SoC"
+            },
+            "titleFormatted": {
+              "en": "Battery [[device]] is above [[min_soc]]% SoC",
+              "nl": "Accu [[device]] heeft meer dan [[min_soc]]% SoC",
+              "de": "Batterie [[device]] liegt über [[min_soc]]% SoC",
+              "fr": "La batterie [[device]] est au-dessus de [[min_soc]]% de SoC",
+              "es": "La batería [[device]] está por encima del [[min_soc]]% de SoC"
+            },
+            "hint": {
+              "en": "Checks if the battery is above this charge percentage",
+              "nl": "Controleert of de accu boven dit laadpercentage zit",
+              "de": "Prüft, ob die Batterie über diesem Ladezustand liegt",
+              "fr": "Vérifie si la batterie dépasse ce pourcentage de charge",
+              "es": "Comprueba si la batería está por encima de este porcentaje de carga"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "title": {
+                  "en": "Battery",
+                  "nl": "Accu",
+                  "de": "Batterie",
+                  "fr": "Batterie",
+                  "es": "Batería"
+                },
+                "filter": "capabilities=measure_battery"
+              },
+              {
+                "name": "min_soc",
+                "type": "number",
+                "title": {
+                  "en": "Number",
+                  "nl": "Nummer",
+                  "de": "Nummer",
+                  "fr": "Numéro",
+                  "es": "Número"
+                },
+                "placeholder": {
+                  "en": "20"
+                }
+              }
+            ]
+          },
+          {
+            "id": "battery_below",
+            "title": {
+              "en": "Battery is below SoC",
+              "nl": "Accu heeft minder dan deze SoC",
+              "de": "Batterie liegt unter diesem SoC",
+              "fr": "La batterie est en dessous de ce niveau de SoC",
+              "es": "La batería está por debajo de este nivel de SoC"
+            },
+            "titleFormatted": {
+              "en": "Battery [[device]] is below [[max_soc]]% SoC",
+              "nl": "Accu [[device]] heeft minder dan [[max_soc]]% SoC",
+              "de": "Batterie [[device]] liegt unter [[max_soc]]% SoC",
+              "fr": "La batterie [[device]] est en dessous de [[max_soc]]% de SoC",
+              "es": "La batería [[device]] está por debajo del [[max_soc]]% de SoC"
+            },
+            "hint": {
+              "en": "Checks if the battery is below this charge percentage",
+              "nl": "Controleert of de accu onder dit laadpercentage zit",
+              "de": "Prüft, ob die Batterie unter diesem Ladezustand liegt",
+              "fr": "Vérifie si la batterie est en dessous de ce pourcentage de charge",
+              "es": "Comprueba si la batería está por debajo de este porcentaje de carga"
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "title": {
+                  "en": "Battery",
+                  "nl": "Accu",
+                  "de": "Batterie",
+                  "fr": "Batterie",
+                  "es": "Batería"
+                },
+                "filter": "capabilities=measure_battery"
+              },
+              {
+                "name": "max_soc",
+                "type": "number",
+                "title": {
+                  "en": "Number",
+                  "nl": "Nummer",
+                  "de": "Nummer",
+                  "fr": "Numéro",
+                  "es": "Número"
+                },
+                "placeholder": {
+                  "en": "80"
+                }
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "reset_energy_counters",
+            "title": {
+              "en": "Reset all energy counters",
+              "nl": "Reset alle energietellers",
+              "de": "Alle Energiezähler zurücksetzen",
+              "fr": "Réinitialiser tous les compteurs d'énergie",
+              "es": "Restablecer todos los contadores de energía"
+            },
+            "titleFormatted": {
+              "en": "Reset all energy counters",
+              "nl": "Reset alle energietellers",
+              "de": "Alle Energiezähler zurücksetzen",
+              "fr": "Réinitialiser tous les compteurs d'énergie",
+              "es": "Restablecer todos los contadores de energía"
+            },
+            "hint": {
+              "en": "This resets all eight energy counters to 0 kWh.",
+              "nl": "Hiermee worden alle acht energietellers op 0 kWh gezet.",
+              "de": "Damit werden alle acht Energiezähler auf 0 kWh zurückgesetzt.",
+              "fr": "Cette option remet les huit compteurs d’énergie à 0 kWh.",
+              "es": "Esto pone a cero los ocho contadores de energía (0 kWh)."
+            },
+            "args": [
+              {
+                "name": "device",
+                "type": "device",
+                "filter": "driver_id=meter"
+              }
+            ],
+            "platforms": [
+              "local"
+            ]
+          },
+          {
+            "id": "set-AC-charge-power",
+            "title": {
+              "en": "Set AC charge power",
+              "nl": "Stel AC-laadvermogen in",
+              "de": "AC-Ladeleistung einstellen",
+              "fr": "Définir la puissance de charge AC",
+              "es": "Establecer la potencia de carga AC"
+            },
+            "titleFormatted": {
+              "en": "Set AC charge power to [[power]] W",
+              "nl": "Stel AC-laadvermogen in op [[power]] W",
+              "de": "AC-Ladeleistung auf [[power]] W einstellen",
+              "fr": "Définir la puissance de charge AC à [[power]] W",
+              "es": "Establecer la potencia de carga AC en [[power]] W"
+            },
+            "hint": {
+              "en": "This only works if the device is not in Home Energy Management. Power settings above 800 W should only be used if your electrical installation is suitable for the higher power!",
+              "nl": "Dit werkt alleen als het apparaat niet in Home Energy Management staat. Vermogensinstellingen boven 800 W mogen alleen worden gebruikt als de elektrische installatie hiervoor geschikt is!",
+              "de": "Dies funktioniert nur, wenn das Gerät nicht in Home Energy Management eingebunden ist. Leistungseinstellungen über 800 W dürfen nur verwendet werden, wenn die Elektroinstallation dafür geeignet ist!",
+              "fr": "Cela ne fonctionne que si l’appareil n’est pas intégré à Home Energy Management. Les réglages de puissance supérieurs à 800 W ne doivent être utilisés que si l’installation électrique est adaptée à cette puissance!",
+              "es": "Esto solo funciona si el dispositivo no está en Home Energy Management. ¡Los ajustes de potencia superiores a 800 W solo deben utilizarse si la instalación eléctrica está preparada para ello!"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "number",
+                "name": "power",
+                "title": {
+                  "en": "Power (W)",
+                  "nl": "Vermogen (W)",
+                  "de": "Leistung (W)",
+                  "fr": "Puissance (W)",
+                  "es": "Potencia (W)"
+                },
+                "placeholder": {
+                  "en": "800",
+                  "nl": "800",
+                  "de": "800",
+                  "fr": "800",
+                  "es": "800"
+                },
+                "min": 0,
+                "max": 4000,
+                "step": 1
+              }
+            ]
+          },
+          {
+            "id": "set-AC-discharge-power",
+            "title": {
+              "en": "Set AC discharge power",
+              "nl": "Stel AC-ontlaadvermogen in",
+              "de": "AC-Entladeleistung einstellen",
+              "fr": "Définir la puissance de décharge AC",
+              "es": "Establecer la potencia de descarga AC"
+            },
+            "titleFormatted": {
+              "en": "Set AC discharge power to [[power]] W",
+              "nl": "Stel AC-ontlaadvermogen in op [[power]] W",
+              "de": "AC-Entladeleistung auf [[power]] W einstellen",
+              "fr": "Définir la puissance de décharge AC à [[power]] W",
+              "es": "Establecer la potencia de descarga AC en [[power]] W"
+            },
+            "hint": {
+              "en": "This only works if the device is not in Home Energy Management. Power settings above 800 W should only be used if your electrical installation is suitable for the higher power!",
+              "nl": "Dit werkt alleen als het apparaat niet in een Thuisenergiesysteem zit. Vermogensinstellingen boven 800 W mogen alleen worden gebruikt als de elektrische installatie hiervoor geschikt is!",
+              "de": "Dies funktioniert nur, wenn sich das Gerät nicht im Home-Energy-Management befindet. Leistungseinstellungen über 800 W dürfen nur verwendet werden, wenn die Elektroinstallation dafür geeignet ist!",
+              "fr": "Cela fonctionne uniquement si l'appareil n'est pas en mode de gestion de l'énergie Homey. Les réglages de puissance supérieurs à 800 W ne doivent être utilisés que si l’installation électrique est adaptée à cette puissance!",
+              "es": "Esto solo funciona si el dispositivo no está en el modo de gestión de energía de Homey. ¡Los ajustes de potencia superiores a 800 W solo deben utilizarse si la instalación eléctrica está preparada para ello!"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "number",
+                "name": "power",
+                "title": {
+                  "en": "Power (W)",
+                  "nl": "Vermogen (W)",
+                  "de": "Leistung (W)",
+                  "fr": "Puissance (W)",
+                  "es": "Potencia (W)"
+                },
+                "placeholder": {
+                  "en": "800",
+                  "nl": "800",
+                  "de": "800",
+                  "fr": "800",
+                  "es": "800"
+                },
+                "min": 0,
+                "max": 4000,
+                "step": 1
+              }
+            ]
+          },
+          {
+            "id": "set-max-soc",
+            "title": {
+              "en": "Set maximum SoC",
+              "nl": "Maximale SoC instellen",
+              "de": "Maximale SoC einstellen",
+              "fr": "Définir le SoC maximum",
+              "es": "Establecer SoC máximo"
+            },
+            "titleFormatted": {
+              "en": "Set maximum SoC to [[percent]]%",
+              "nl": "Stel maximale SoC in op [[percent]]%",
+              "de": "Maximale SoC auf [[percent]]% setzen",
+              "fr": "Définir le SoC maximum à [[percent]]%",
+              "es": "Establecer SoC máximo en [[percent]]%"
+            },
+            "hint": {
+              "en": "This only works if the device is not in Home Energy Management!",
+              "nl": "Dit werkt alleen als het apparaat niet in Home Energy Management staat!",
+              "de": "Dies funktioniert nur, wenn das Gerät nicht in Home Energy Management eingebunden ist!",
+              "fr": "Cela ne fonctionne que si l’appareil n’est pas intégré à Home Energy Management !",
+              "es": "Esto solo funciona si el dispositivo no está en Home Energy Management !"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "title": {
+                  "en": "Zendure battery",
+                  "nl": "Zendure-batterij",
+                  "de": "Zendure-Batterie",
+                  "fr": "Batterie Zendure",
+                  "es": "Batería Zendure"
+                },
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "range",
+                "name": "percent",
+                "title": {
+                  "en": "Number",
+                  "nl": "Nummer",
+                  "de": "Nummer",
+                  "fr": "Numéro",
+                  "es": "Número"
+                },
+                "min": 70,
+                "max": 100,
+                "step": 1,
+                "placeholder": {
+                  "en": "80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "set-min-soc",
+            "title": {
+              "en": "Set minimum SoC",
+              "nl": "Minimale SoC instellen",
+              "de": "Minimale SoC einstellen",
+              "fr": "Définir le SoC minimum",
+              "es": "Establecer SoC mínimo"
+            },
+            "titleFormatted": {
+              "en": "Set minimum SoC to [[percent]]%",
+              "nl": "Stel minimale SoC in op [[percent]]%",
+              "de": "Minimale SoC auf [[percent]]% setzen",
+              "fr": "Définir le SoC minimum à [[percent]]%",
+              "es": "Establecer SoC mínimo en [[percent]]%"
+            },
+            "hint": {
+              "en": "This only works if the device is not in Home Energy Management!",
+              "nl": "Dit werkt alleen als het apparaat niet in Home Energy Management staat!",
+              "de": "Dies funktioniert nur, wenn das Gerät nicht in Home Energy Management eingebunden ist!",
+              "fr": "Cela ne fonctionne que si l’appareil n’est pas intégré à Home Energy Management !",
+              "es": "Esto solo funciona si el dispositivo no está en Home Energy Management !"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "title": {
+                  "en": "Zendure battery",
+                  "nl": "Zendure-batterij",
+                  "de": "Zendure-Batterie",
+                  "fr": "Batterie Zendure",
+                  "es": "Batería Zendure"
+                },
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "range",
+                "name": "percent",
+                "title": {
+                  "en": "Number",
+                  "nl": "Nummer",
+                  "de": "Nummer",
+                  "fr": "Numéro",
+                  "es": "Número"
+                },
+                "min": 5,
+                "max": 50,
+                "step": 1,
+                "placeholder": {
+                  "en": "20"
+                }
+              }
+            ]
+          },
+          {
+            "id": "set-power",
+            "title": {
+              "en": "Set power",
+              "nl": "Vermogen instellen",
+              "de": "Leistung einstellen",
+              "fr": "Régler la puissance",
+              "es": "Establecer potencia"
+            },
+            "titleFormatted": {
+              "en": "Set AC power to [[power]] watts",
+              "nl": "AC-vermogen instellen op [[power]] watt",
+              "de": "AC-Leistung auf [[power]] Watt einstellen",
+              "fr": "Régler la puissance AC à [[power]] watts",
+              "es": "Establecer la potencia de CA en [[power]] vatios"
+            },
+            "hint": {
+              "en": "Positive power = charging; negative power = discharging. Power settings above 800 W should only be used if your electrical installation is suitable for the higher power!",
+              "nl": "Positief vermogen = opladen; negatief vermogen = ontladen. Vermogensinstellingen boven 800 W mogen alleen worden gebruikt als de elektrische installatie hiervoor geschikt is!",
+              "de": "Positive Leistung = Laden; negative Leistung = Entladen. Leistungseinstellungen über 800 W dürfen nur verwendet werden, wenn die Elektroinstallation dafür geeignet ist!",
+              "fr": "Puissance positive = charge ; puissance négative = décharge. Les réglages de puissance supérieurs à 800 W ne doivent être utilisés que si l’installation électrique est adaptée à cette puissance!",
+              "es": "Potencia positiva = cargar; potencia negativa = descargar. ¡Los ajustes de potencia superiores a 800 W solo deben utilizarse si la instalación eléctrica está preparada para ello!"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              },
+              {
+                "type": "number",
+                "name": "power",
+                "title": {
+                  "en": "Power (W)",
+                  "nl": "Vermogen (W)",
+                  "de": "Leistung (W)",
+                  "fr": "Puissance (W)",
+                  "es": "Potencia (W)"
+                },
+                "placeholder": {
+                  "en": "800",
+                  "nl": "800",
+                  "de": "800",
+                  "fr": "800",
+                  "es": "800"
+                },
+                "min": -4000,
+                "max": 4000,
+                "step": 1
+              }
+            ]
+          },
+          {
+            "id": "reset-meters",
+            "title": {
+              "en": "Reset energy meters",
+              "nl": "Meterstanden op 0 zetten",
+              "de": "Energiezähler zurücksetzen",
+              "fr": "Réinitialiser les compteurs d’énergie",
+              "es": "Restablecer los contadores a cero"
+            },
+            "hint": {
+              "en": "Resets the battery charge/discharge counters and all available solar-energy counters.",
+              "nl": "Zet de laad-/ontlaadtellers van de accu en alle beschikbare zonne-energietellers op nul.",
+              "de": "Setzt die Lade-/Entladezähler der Batterie und alle verfügbaren Solarenergiezähler zurück.",
+              "fr": "Remet à zéro les compteurs de charge/décharge de la batterie et tous les compteurs d’énergie solaire disponibles.",
+              "es": "Restablece los contadores de carga/descarga de la batería y todos los contadores de energía solar disponibles."
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=battery"
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": 161433,
+      "state": "in_review",
+      "stateChangedAt": "2026-12-22T20:25:53.675Z",
+      "bugs": "https://community.homey.app/t/161433",
+      "homepage": "https://www.dezso.nl/contribute.html",
+      "support": "https://community.homey.app/t/161433",
+      "source": null,
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "Official public release (version 1.0.0). Updated to comply with Homey app standards. Fixed the solar power factor calculation in energy counters.",
+        "nl": "Officiële publieke release (versie 1.0.0). Bijgewerkt om te voldoen aan de Homey-appstandaarden. De berekening van de zonne-energiefactor in de energietellers gecorrigeerd."
+      },
+      "compatibility": ">=12.4.0",
+      "tags": null,
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "testVersion": "1.0.0",
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "6a5240abce38f245588dd30d",
+      "type": "user",
+      "userId": "6769422a0a12ed4c2b8da197",
+      "name": "dez ware",
+      "verified": false
+    },
+    "communityTopicId": 161433
   }
 ]

@@ -1126,5 +1126,29 @@
     "updatedAt": "2026-12-22T15:22:54.148Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-22T15:22:53.321Z"
+  },
+  {
+    "appId": "com.nielsvanbrakel.aquarium",
+    "name": "Pocket Aquarium",
+    "developerName": "Niels van Brakel",
+    "developerId": "697fb0251aed127334dfa228",
+    "version": "1.0.0",
+    "sourceRepository": "https://github.com/nielsbrakel/WidgetBox",
+    "publishedAt": "2026-12-22T21:08:45.863Z",
+    "updatedAt": "2026-12-22T21:08:45.863Z",
+    "communityTopicId": 152111,
+    "discoveredAt": "2026-12-22T21:08:45.863Z"
+  },
+  {
+    "appId": "com.dezware.zendure",
+    "name": "Zendure LAN",
+    "developerName": "dez ware",
+    "developerId": "6a5240abce38f245588dd30d",
+    "version": "0.7.3",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-22T21:08:45.863Z",
+    "updatedAt": "2026-12-22T21:08:45.863Z",
+    "communityTopicId": 161433,
+    "discoveredAt": "2026-12-22T21:08:45.863Z"
   }
 ]
