@@ -1066,5 +1066,29 @@
     "updatedAt": "2026-12-21T20:30:53.945Z",
     "communityTopicId": 163093,
     "discoveredAt": "2026-12-21T20:30:52.344Z"
+  },
+  {
+    "appId": "be.charlesarnaud.stroohm",
+    "name": "Stroohm",
+    "developerName": "Arnaud Charles",
+    "developerId": "6af579040f89e422d5f2f40f",
+    "version": "1.0.2",
+    "sourceRepository": "https://github.com/arnaudcharles/homey-stroohm",
+    "publishedAt": "2026-12-22T10:27:47.409Z",
+    "updatedAt": "2026-12-22T10:27:47.409Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-22T10:27:47.409Z"
+  },
+  {
+    "appId": "dev.ildevice.mqtt",
+    "name": "IL Device",
+    "developerName": "3735943886",
+    "developerId": "6b1e0c73b7eda7879d0c6069",
+    "version": "0.0.7",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-22T10:27:48.041Z",
+    "updatedAt": "2026-12-22T10:27:48.041Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-22T10:27:47.409Z"
   }
 ]

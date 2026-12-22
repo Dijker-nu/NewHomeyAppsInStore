@@ -6,6 +6,12 @@
     "forumUsername": null
   },
   {
+    "developerId": "6b1e0c73b7eda7879d0c6069",
+    "developerName": "3735943886",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "683ca2f005693ceb74af0a22",
     "developerName": "Abe Haverkamp",
     "forumUserID": 33362,
@@ -308,6 +314,12 @@
   {
     "developerId": "69a1edd0af832c1e4628468a",
     "developerName": "Arnab Datta",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
+    "developerId": "6af579040f89e422d5f2f40f",
+    "developerName": "Arnaud Charles",
     "forumUserID": null,
     "forumUsername": null
   },
@@ -2892,6 +2904,12 @@
     "forumUsername": "A_Lars"
   },
   {
+    "developerId": "6b1afc0ddd60bb9ef8cee4ac",
+    "developerName": "Lars Håkan",
+    "forumUserID": 24007,
+    "forumUsername": "Laro"
+  },
+  {
     "developerId": "68e79f7378936837cbe73285",
     "developerName": "Lars Kvanum",
     "forumUserID": null,
@@ -3482,6 +3500,12 @@
   {
     "developerId": "6aac527530dc90a8d6e1b172",
     "developerName": "Maxim Kolesnik",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
+    "developerId": "6b1d56fddd60bb9ef8cfb700",
+    "developerName": "Maxim Naegels",
     "forumUserID": null,
     "forumUsername": null
   },
@@ -5296,6 +5320,12 @@
     "developerName": "Sverre L. Petersen",
     "forumUserID": 30286,
     "forumUsername": "sverrelp"
+  },
+  {
+    "developerId": "6b15d0fe7a55d7d5599961e7",
+    "developerName": "Sverre Rakkenes",
+    "forumUserID": 30975,
+    "forumUsername": "Sverre_Rakkenes"
   },
   {
     "developerId": "6304e61540a55c202f21d085",
