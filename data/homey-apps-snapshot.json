@@ -21349,5 +21349,16 @@
     "publishedAt": "2026-12-22T21:08:45.863Z",
     "updatedAt": "2026-12-22T21:08:45.863Z",
     "communityTopicId": 161433
+  },
+  {
+    "appId": "com.local.brink400",
+    "name": "Brink Local eBUS",
+    "developerName": "Paul van Ek",
+    "developerId": "6b097eef7a55d7d55995ccf4",
+    "version": "0.5.3",
+    "sourceRepository": "https://github.com/Tuk67/brink-local-ebus-homey",
+    "publishedAt": "2026-12-23T18:20:42.481Z",
+    "updatedAt": "2026-12-23T18:20:42.481Z",
+    "communityTopicId": null
   }
 ]

@@ -1,1 +1,600 @@
-[]
+[
+  {
+    "id": "com.local.brink400",
+    "rating": null,
+    "liveBuild": {
+      "id": 2,
+      "name": {
+        "en": "Brink Local eBUS",
+        "nl": "Brink Local eBUS"
+      },
+      "version": "0.5.3",
+      "readme": {
+        "en": "Control your Brink Renovent Excellent 300 or 400 locally and see measured temperatures, airflow and filter status.\r\n\r\nRequires Homey Pro and a supported ESP32-C3 eBUS adapter (about $20). Guided firmware installation is available for both models with stock firmware v7.1.1 and adapter hardware 7.0. A standard Brink Home eModule or account cannot be used with this app. Connect the adapter to Wi-Fi, then add your ventilation unit in Homey.\r\n",
+        "nl": "Bedien je Brink Renovent Excellent 300 of 400 en bekijk de gemeten temperaturen, het luchtdebiet en de filterstatus. Vereist Homey Pro en een ondersteunde ESP32-C3-eBUS-adapter (~20 dollar). Begeleide firmware-installatie is beschikbaar voor beide modellen met standaardfirmware v7.1.1 en adapterhardware 7.0. Een originele Brink Home eModule en/of Brink account werkt niet met deze app. Verbind de adapter met wifi en voeg daarna je ventilatietoestel toe in Homey.\n"
+      },
+      "description": {
+        "en": "Fresh air, controlled locally",
+        "nl": "Frisse lucht, lokaal geregeld"
+      },
+      "category": "climate",
+      "brandColor": "#E10000",
+      "icon": "https://apps.homeycdn.net/app/com.local.brink400/2/429e5aca-bdd4-4b9f-b5b3-d33320bf9aa1/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.local.brink400/2/429e5aca-bdd4-4b9f-b5b3-d33320bf9aa1/assets/images/home-v3-small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.local.brink400/2/429e5aca-bdd4-4b9f-b5b3-d33320bf9aa1/assets/images/home-v3-large.png",
+      "drivers": [
+        {
+          "id": "brink400",
+          "name": {
+            "en": "Brink Excellent",
+            "nl": "Brink Excellent"
+          },
+          "class": "fan",
+          "capabilities": [
+            "brink_fan_mode_display",
+            "brink_actual_inlet_flow",
+            "measure_temperature.outside",
+            "measure_temperature.inside",
+            "brink_bypass_status",
+            "brink_bypass_temperature_display",
+            "brink_bypass_hysteresis_display",
+            "alarm_filter",
+            "brink_profile_1_display",
+            "brink_profile_2_display",
+            "brink_profile_3_display",
+            "brink_switch_position",
+            "brink_fan_mode",
+            "brink_set_mode_holiday",
+            "brink_set_mode_reduced",
+            "brink_set_mode_normal",
+            "brink_set_mode_high",
+            "brink_bypass_temperature",
+            "brink_bypass_hysteresis",
+            "brink_profile_1",
+            "brink_profile_2",
+            "brink_profile_3"
+          ],
+          "capabilitiesOptions": {
+            "measure_temperature.outside": {
+              "title": {
+                "en": "Inlet temperature",
+                "nl": "Inlaattemperatuur"
+              }
+            },
+            "measure_temperature.inside": {
+              "title": {
+                "en": "Outlet temperature",
+                "nl": "Uitlaattemperatuur"
+              }
+            },
+            "alarm_filter": {
+              "title": {
+                "en": "Filter status",
+                "nl": "Filterstatus"
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.local.brink400/2/429e5aca-bdd4-4b9f-b5b3-d33320bf9aa1/drivers/brink400/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.local.brink400/2/429e5aca-bdd4-4b9f-b5b3-d33320bf9aa1/drivers/brink400/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [
+            "lan"
+          ],
+          "icon": "https://apps.homeycdn.net/app/com.local.brink400/2/429e5aca-bdd4-4b9f-b5b3-d33320bf9aa1/drivers/brink400/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "bypass_changed",
+            "title": {
+              "en": "The bypass status changed",
+              "nl": "De bypassstatus is veranderd"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "status",
+                "type": "string",
+                "title": {
+                  "en": "Status",
+                  "nl": "Status"
+                }
+              }
+            ]
+          },
+          {
+            "id": "fan_mode_changed",
+            "title": {
+              "en": "The fan mode changed",
+              "nl": "De ventilatiestand is veranderd"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "mode",
+                "type": "string",
+                "title": {
+                  "en": "Mode",
+                  "nl": "Stand"
+                }
+              }
+            ]
+          },
+          {
+            "id": "outside_temperature_changed",
+            "title": {
+              "en": "The outside temperature changed",
+              "nl": "De buitentemperatuur is veranderd"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              }
+            ],
+            "tokens": [
+              {
+                "name": "temperature",
+                "type": "number",
+                "title": {
+                  "en": "Temperature",
+                  "nl": "Temperatuur"
+                }
+              }
+            ]
+          }
+        ],
+        "conditions": [
+          {
+            "id": "bypass_is_open",
+            "title": {
+              "en": "!{{The bypass is open|The bypass is not open}}",
+              "nl": "!{{De bypass is open|De bypass is niet open}}"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              }
+            ]
+          },
+          {
+            "id": "fan_mode_is",
+            "title": {
+              "en": "!{{The fan mode is...|The fan mode is not...}}",
+              "nl": "!{{De ventilatiestand is...|De ventilatiestand is niet...}}"
+            },
+            "titleFormatted": {
+              "en": "!{{The fan mode is|The fan mode is not}} [[mode]]",
+              "nl": "!{{De ventilatiestand is|De ventilatiestand is niet}} [[mode]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              },
+              {
+                "name": "mode",
+                "type": "dropdown",
+                "title": {
+                  "en": "Mode",
+                  "nl": "Stand"
+                },
+                "values": [
+                  {
+                    "id": "holiday",
+                    "title": {
+                      "en": "Holiday",
+                      "nl": "Vakantie"
+                    }
+                  },
+                  {
+                    "id": "reduced",
+                    "title": {
+                      "en": "Reduced",
+                      "nl": "Stand 1"
+                    }
+                  },
+                  {
+                    "id": "normal",
+                    "title": {
+                      "en": "Normal",
+                      "nl": "Stand 2"
+                    }
+                  },
+                  {
+                    "id": "high",
+                    "title": {
+                      "en": "High",
+                      "nl": "Stand 3"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "inside_temperature_above",
+            "title": {
+              "en": "!{{Inside temperature is above...|Inside temperature is not above...}}",
+              "nl": "!{{Binnentemperatuur is hoger dan...|Binnentemperatuur is niet hoger dan...}}"
+            },
+            "titleFormatted": {
+              "en": "!{{Inside temperature is above|Inside temperature is not above}} [[temperature]] °C",
+              "nl": "!{{Binnentemperatuur is hoger dan|Binnentemperatuur is niet hoger dan}} [[temperature]] °C"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              },
+              {
+                "name": "temperature",
+                "type": "number",
+                "title": {
+                  "en": "Temperature",
+                  "nl": "Temperatuur"
+                },
+                "min": -10,
+                "max": 50,
+                "step": 0.5
+              }
+            ]
+          },
+          {
+            "id": "outside_temperature_above",
+            "title": {
+              "en": "!{{Outside temperature is above...|Outside temperature is not above...}}",
+              "nl": "!{{Buitentemperatuur is hoger dan...|Buitentemperatuur is niet hoger dan...}}"
+            },
+            "titleFormatted": {
+              "en": "!{{Outside temperature is above|Outside temperature is not above}} [[temperature]] °C",
+              "nl": "!{{Buitentemperatuur is hoger dan|Buitentemperatuur is niet hoger dan}} [[temperature]] °C"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              },
+              {
+                "name": "temperature",
+                "type": "number",
+                "title": {
+                  "en": "Temperature",
+                  "nl": "Temperatuur"
+                },
+                "min": -30,
+                "max": 50,
+                "step": 0.5
+              }
+            ]
+          },
+          {
+            "id": "outside_cooler_than_inside",
+            "title": {
+              "en": "!{{Outside is cooler than inside|Outside is not cooler than inside}}",
+              "nl": "!{{Buiten is koeler dan binnen|Buiten is niet koeler dan binnen}}"
+            },
+            "titleFormatted": {
+              "en": "!{{Outside is at least|Outside is not at least}} [[difference]] °C cooler than inside",
+              "nl": "!{{Buiten is minstens|Buiten is niet minstens}} [[difference]] °C koeler dan binnen"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              },
+              {
+                "name": "difference",
+                "type": "number",
+                "title": {
+                  "en": "Difference",
+                  "nl": "Verschil"
+                },
+                "min": 0,
+                "max": 20,
+                "step": 0.5
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "id": "set_fan_mode",
+            "title": {
+              "en": "Set fan mode",
+              "nl": "Zet ventilatiestand"
+            },
+            "titleFormatted": {
+              "en": "Set fan mode to [[mode]]",
+              "nl": "Zet ventilatiestand op [[mode]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              },
+              {
+                "name": "mode",
+                "type": "dropdown",
+                "title": {
+                  "en": "Mode",
+                  "nl": "Stand"
+                },
+                "values": [
+                  {
+                    "id": "holiday",
+                    "title": {
+                      "en": "Holiday",
+                      "nl": "Vakantie"
+                    }
+                  },
+                  {
+                    "id": "reduced",
+                    "title": {
+                      "en": "Reduced",
+                      "nl": "Stand 1"
+                    }
+                  },
+                  {
+                    "id": "normal",
+                    "title": {
+                      "en": "Normal",
+                      "nl": "Stand 2"
+                    }
+                  },
+                  {
+                    "id": "high",
+                    "title": {
+                      "en": "High",
+                      "nl": "Stand 3"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_profile_flow",
+            "title": {
+              "en": "Set profile flow",
+              "nl": "Zet debiet van stand"
+            },
+            "titleFormatted": {
+              "en": "Set profile [[profile]] to [[flow]] m³/h",
+              "nl": "Zet stand [[profile]] op [[flow]] m³/h"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              },
+              {
+                "name": "profile",
+                "type": "dropdown",
+                "title": {
+                  "en": "Profile",
+                  "nl": "Stand"
+                },
+                "values": [
+                  {
+                    "id": "1",
+                    "title": {
+                      "en": "1",
+                      "nl": "1"
+                    }
+                  },
+                  {
+                    "id": "2",
+                    "title": {
+                      "en": "2",
+                      "nl": "2"
+                    }
+                  },
+                  {
+                    "id": "3",
+                    "title": {
+                      "en": "3",
+                      "nl": "3"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "flow",
+                "type": "number",
+                "title": {
+                  "en": "Flow",
+                  "nl": "Debiet"
+                },
+                "min": 50,
+                "max": 400,
+                "step": 5
+              }
+            ]
+          },
+          {
+            "id": "set_bypass_mode",
+            "title": {
+              "en": "Set bypass mode",
+              "nl": "Zet bypassmodus"
+            },
+            "titleFormatted": {
+              "en": "Set bypass to [[mode]]",
+              "nl": "Zet bypass op [[mode]]"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              },
+              {
+                "name": "mode",
+                "type": "dropdown",
+                "title": {
+                  "en": "Mode",
+                  "nl": "Modus"
+                },
+                "values": [
+                  {
+                    "id": "auto",
+                    "title": {
+                      "en": "Automatic",
+                      "nl": "Automatisch"
+                    }
+                  },
+                  {
+                    "id": "closed",
+                    "title": {
+                      "en": "Closed",
+                      "nl": "Dicht"
+                    }
+                  },
+                  {
+                    "id": "open",
+                    "title": {
+                      "en": "Open",
+                      "nl": "Open"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "set_bypass_temperature",
+            "title": {
+              "en": "Set bypass temperature",
+              "nl": "Zet bypasstemperatuur"
+            },
+            "titleFormatted": {
+              "en": "Set bypass temperature to [[temperature]] °C",
+              "nl": "Zet bypasstemperatuur op [[temperature]] °C"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              },
+              {
+                "name": "temperature",
+                "type": "number",
+                "title": {
+                  "en": "Temperature",
+                  "nl": "Temperatuur"
+                },
+                "min": 15,
+                "max": 35,
+                "step": 0.5
+              }
+            ]
+          },
+          {
+            "id": "set_bypass_hysteresis",
+            "title": {
+              "en": "Set bypass hysteresis",
+              "nl": "Zet bypasshysterese"
+            },
+            "titleFormatted": {
+              "en": "Set bypass hysteresis to [[hysteresis]] °C",
+              "nl": "Zet bypasshysterese op [[hysteresis]] °C"
+            },
+            "args": [
+              {
+                "type": "device",
+                "name": "device",
+                "filter": "driver_id=brink400"
+              },
+              {
+                "name": "hysteresis",
+                "type": "number",
+                "title": {
+                  "en": "Hysteresis",
+                  "nl": "Hysterese"
+                },
+                "min": 0,
+                "max": 5,
+                "step": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "widgets": null,
+      "screensavers": [],
+      "homeyCommunityTopicId": null,
+      "state": "live",
+      "stateChangedAt": "2026-12-23T17:44:00.714Z",
+      "bugs": "https://github.com/Tuk67/brink-local-ebus-homey/issues",
+      "homepage": null,
+      "support": "https://github.com/Tuk67/brink-local-ebus-homey/issues",
+      "source": "https://github.com/Tuk67/brink-local-ebus-homey",
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "Guided installation for Excellent 300 and 400. Renamed the app to Brink Local eBUS, updated the store image and clarified adapter requirements. Fixed Dutch text encoding.",
+        "nl": "Begeleide installatie voor Excellent 300 en 400. De app heet nu Brink Local eBUS. De winkelafbeelding is vernieuwd, de adaptervereisten zijn verduidelijkt en Nederlandse tekens zijn hersteld."
+      },
+      "compatibility": ">=12.0.1",
+      "tags": {
+        "en": [
+          "Brink",
+          "ventilation",
+          "eBUS"
+        ],
+        "nl": [
+          "Brink",
+          "ventilatie",
+          "eBUS"
+        ]
+      },
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "0.5.3",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "6b097eef7a55d7d55995ccf4",
+      "type": "user",
+      "userId": "6171b4981c08480bc5af15ba",
+      "name": "Paul van Ek",
+      "verified": false
+    },
+    "communityTopicId": null
+  }
+]
