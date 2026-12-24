@@ -21437,5 +21437,38 @@
     "publishedAt": "2026-12-24T11:04:21.756Z",
     "updatedAt": "2026-12-24T11:04:21.756Z",
     "communityTopicId": 163429
+  },
+  {
+    "appId": "se.uffe.aduromonitor",
+    "name": "Aduro Hybrid",
+    "developerName": "ulf Ringdahl",
+    "developerId": "6b265851104bfcbf430e18a2",
+    "version": "0.6.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-24T18:00:08.162Z",
+    "updatedAt": "2026-12-24T18:00:08.162Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "info.schellekens.alphaess",
+    "name": "AlphaESS Modbus",
+    "developerName": "Ruud Schellekens",
+    "developerId": "6ab63a4230dc90a8d6e48c88",
+    "version": "1.3.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-24T18:00:09.069Z",
+    "updatedAt": "2026-12-24T18:00:09.069Z",
+    "communityTopicId": 160894
+  },
+  {
+    "appId": "com.atxgroupe.airzone",
+    "name": "Airzone",
+    "developerName": "ATX Groupe",
+    "developerId": "6a8e12e83bdd81c33f8d4766",
+    "version": "1.11.17",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-24T18:00:09.069Z",
+    "updatedAt": "2026-12-24T18:00:09.069Z",
+    "communityTopicId": 163250
   }
 ]
