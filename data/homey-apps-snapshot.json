@@ -21415,5 +21415,27 @@
     "publishedAt": "2026-12-24T10:38:15.174Z",
     "updatedAt": "2026-12-24T10:38:15.174Z",
     "communityTopicId": null
+  },
+  {
+    "appId": "fr.cpistre.userplan",
+    "name": "UserPlan",
+    "developerName": "Christophe Pistre",
+    "developerId": "6af970c60f89e422d5f65196",
+    "version": "1.0.1",
+    "sourceRepository": "https://github.com/chrisdecagnes/UserPlan",
+    "publishedAt": "2026-12-24T11:04:21.192Z",
+    "updatedAt": "2026-12-24T11:04:21.192Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "be.perfectdraft",
+    "name": "PerfectDraft",
+    "developerName": "Danny van Soerland",
+    "developerId": "69cc140b699c29709ca3a1dc",
+    "version": "1.2.6",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-24T11:04:21.756Z",
+    "updatedAt": "2026-12-24T11:04:21.756Z",
+    "communityTopicId": 163429
   }
 ]
