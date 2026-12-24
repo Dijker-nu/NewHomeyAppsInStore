@@ -1,41 +1,5 @@
 [
   {
-    "appId": "com.v34.yahla",
-    "name": "YAHLA Network Guard",
-    "developerName": "Peter Persson",
-    "developerId": "699a3d82cd19af4229e5e3dd",
-    "version": "0.3.1",
-    "sourceRepository": "https://github.com/Mr-V34/homey-yahla",
-    "publishedAt": "2026-11-23T19:36:07.213Z",
-    "updatedAt": "2026-11-23T19:36:07.213Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-23T19:36:07.213Z"
-  },
-  {
-    "appId": "net.jablotron.api",
-    "name": "Jablotron Cloud",
-    "developerName": "Jakub H.",
-    "developerId": "60eda8c91f6a1ad8d08c1d5f",
-    "version": "0.1.1",
-    "sourceRepository": "https://github.com/Kub4jz/net.jablotron.api",
-    "publishedAt": "2026-11-23T19:36:09.698Z",
-    "updatedAt": "2026-11-23T19:36:09.698Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-23T19:36:07.213Z"
-  },
-  {
-    "appId": "com.github.moogblob.commodore",
-    "name": "Commodore",
-    "developerName": "Johan Klintberg",
-    "developerId": "6ad505e7bdc8421d78c99c6c",
-    "version": "1.1.2",
-    "sourceRepository": "",
-    "publishedAt": "2026-11-23T19:36:10.111Z",
-    "updatedAt": "2026-11-23T19:36:10.111Z",
-    "communityTopicId": null,
-    "discoveredAt": "2026-11-23T19:36:07.213Z"
-  },
-  {
     "appId": "app.socbridge.ev9",
     "name": "Battery to Tibber",
     "developerName": "Christian Klauser",
@@ -1114,5 +1078,65 @@
     "updatedAt": "2026-12-23T18:20:42.481Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-23T18:20:42.480Z"
+  },
+  {
+    "appId": "be.tsarbiker.powerpulse",
+    "name": "PowerPulse Gen1 EcoFlow",
+    "developerName": "Nicolas Remy",
+    "developerId": "6b0abfec7a55d7d559962148",
+    "version": "1.2.3",
+    "sourceRepository": "https://github.com/tsarbiker/powerpulse_homey",
+    "publishedAt": "2026-12-24T10:38:13.103Z",
+    "updatedAt": "2026-12-24T10:38:13.103Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-24T10:38:13.103Z"
+  },
+  {
+    "appId": "app.hausiq.companion",
+    "name": "HausIQ Companion",
+    "developerName": "Stefan Harris",
+    "developerId": "6b1a019add60bb9ef8ce8c1c",
+    "version": "0.1.5",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-24T10:38:14.101Z",
+    "updatedAt": "2026-12-24T10:38:14.101Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-24T10:38:13.103Z"
+  },
+  {
+    "appId": "app.dnsshield",
+    "name": "DNS Shield",
+    "developerName": "Wieger Bontekoe",
+    "developerId": "5dcabb921c90c866f9365bbe",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-24T10:38:14.587Z",
+    "updatedAt": "2026-12-24T10:38:14.587Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-24T10:38:13.103Z"
+  },
+  {
+    "appId": "app.lrvdlinden.butlr",
+    "name": "Butlr",
+    "developerName": "Léon van der Linden",
+    "developerId": "649eefe59a54fe7531821578",
+    "version": "1.0.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-24T10:38:15.174Z",
+    "updatedAt": "2026-12-24T10:38:15.174Z",
+    "communityTopicId": 163543,
+    "discoveredAt": "2026-12-24T10:38:13.103Z"
+  },
+  {
+    "appId": "no.kardia",
+    "name": "Kardia",
+    "developerName": "Kardia AS",
+    "developerId": "6afc0aed7571bdf1a97af948",
+    "version": "1.0.4",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-24T10:38:15.174Z",
+    "updatedAt": "2026-12-24T10:38:15.174Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-24T10:38:13.103Z"
   }
 ]

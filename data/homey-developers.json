@@ -2706,6 +2706,12 @@
     "forumUsername": "Kamil_Sykora"
   },
   {
+    "developerId": "6afc0aed7571bdf1a97af948",
+    "developerName": "Kardia AS",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "619baea004c76f49f5f591e2",
     "developerName": "Kåre Høvik",
     "forumUserID": null,
@@ -3834,6 +3840,12 @@
     "forumUsername": null
   },
   {
+    "developerId": "6b0abfec7a55d7d559962148",
+    "developerName": "Nicolas Remy",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "68dbc16865beff4021628b1b",
     "developerName": "Niels Borman",
     "forumUserID": null,
@@ -4156,6 +4168,12 @@
     "developerName": "Paul Persoon-van Klooster",
     "forumUserID": 2955,
     "forumUsername": "XeNoN62"
+  },
+  {
+    "developerId": "6b097eef7a55d7d55995ccf4",
+    "developerName": "Paul van Ek",
+    "forumUserID": null,
+    "forumUsername": null
   },
   {
     "developerId": "69c95873699c29709ca12b8f",
@@ -5214,6 +5232,12 @@
     "forumUsername": null
   },
   {
+    "developerId": "6b1a019add60bb9ef8ce8c1c",
+    "developerName": "Stefan Harris",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "5dcabca31c90c866f936680f",
     "developerName": "Stefan Lenders",
     "forumUserID": null,
@@ -5922,6 +5946,12 @@
     "forumUsername": "Doekse"
   },
   {
+    "developerId": "5dcabb921c90c866f9365bbe",
+    "developerName": "Wieger Bontekoe",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "659a8b96e707314c7302015b",
     "developerName": "Wiggert De haan",
     "forumUserID": null,
@@ -6050,8 +6080,8 @@
   {
     "developerId": "6af23d28f2a6dec528d6f073",
     "developerName": "Zendure community development",
-    "forumUserID": null,
-    "forumUsername": null
+    "forumUserID": 29793,
+    "forumUsername": "Erwins"
   },
   {
     "developerId": "684ef1a69181f12fe14f13a3",
