@@ -21470,5 +21470,16 @@
     "publishedAt": "2026-12-24T18:00:09.069Z",
     "updatedAt": "2026-12-24T18:00:09.069Z",
     "communityTopicId": 163250
+  },
+  {
+    "appId": "uk.co.zarb.aico",
+    "name": "Aico HomeLINK",
+    "developerName": "Justin Zarb",
+    "developerId": "6a35d775cafd650bab526624",
+    "version": "1.0.2",
+    "sourceRepository": "https://github.com/zarbjustin/Aico_Homey",
+    "publishedAt": "2026-12-24T23:49:43.111Z",
+    "updatedAt": "2026-12-24T23:49:43.111Z",
+    "communityTopicId": null
   }
 ]
