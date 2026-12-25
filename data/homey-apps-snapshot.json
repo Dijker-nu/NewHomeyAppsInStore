@@ -4349,10 +4349,10 @@
     "name": "IcalCalendar",
     "developerName": "Rune Moskvil Lyngås",
     "developerId": "5ed7b0396d2bd86d07c27b5f",
-    "version": "3.4.0",
+    "version": "3.5.1",
     "sourceRepository": "https://github.com/runely/calendar-homey",
     "publishedAt": "2020-06-03T14:55:36.857Z",
-    "updatedAt": "2026-11-23T13:09:23.569Z",
+    "updatedAt": "2026-12-25T10:47:14.857Z",
     "communityTopicId": 80708
   },
   {
@@ -5977,10 +5977,10 @@
     "name": "Samsung SmartThings",
     "developerName": "Athom B.V.",
     "developerId": "6a84336d4430c25338c20073",
-    "version": "4.0.1",
+    "version": "4.0.3",
     "sourceRepository": "https://github.com/athombv/com.smartthings",
     "publishedAt": "2022-01-31T19:19:07.340Z",
-    "updatedAt": "2026-01-15T12:11:31.735Z",
+    "updatedAt": "2026-12-25T10:47:14.857Z",
     "communityTopicId": null
   },
   {
@@ -6813,10 +6813,10 @@
     "name": "Casambi Controller",
     "developerName": "Martijn de Koning",
     "developerId": "664f744849acda6019d849d0",
-    "version": "2.0.17",
-    "sourceRepository": "https://github.com/lvanderree/com.synplyworks.casambi",
+    "version": "2.2.0",
+    "sourceRepository": "https://github.com/martijndekoning/Casambi-Homey",
     "publishedAt": "2022-11-06T16:17:13.865Z",
-    "updatedAt": "2024-05-30T01:57:16.695Z",
+    "updatedAt": "2026-12-25T10:47:14.858Z",
     "communityTopicId": 42512
   },
   {
@@ -7473,10 +7473,10 @@
     "name": "Sonnen",
     "developerName": "Tim Bogaert",
     "developerId": "646f50415f623de8aa55c22d",
-    "version": "1.1.3",
+    "version": "2.0.0",
     "sourceRepository": "",
     "publishedAt": "2023-05-25T12:10:41.916Z",
-    "updatedAt": "2025-12-08T18:47:45.828Z",
+    "updatedAt": "2026-12-25T10:47:14.858Z",
     "communityTopicId": null
   },
   {
@@ -9329,13 +9329,13 @@
   },
   {
     "appId": "io.intherealworld.ecowater",
-    "name": "Ecowater",
+    "name": "EcoWater",
     "developerName": "Tim Bogaert",
     "developerId": "646f50415f623de8aa55c22d",
-    "version": "1.0.8",
+    "version": "2.0.0",
     "sourceRepository": "",
     "publishedAt": "2024-06-04T15:25:17.862Z",
-    "updatedAt": "2026-06-02T07:00:23.701Z",
+    "updatedAt": "2026-12-25T10:47:14.858Z",
     "communityTopicId": null
   },
   {
@@ -9849,10 +9849,10 @@
     "name": "Roon",
     "developerName": "Merijn van Mourik",
     "developerId": "5dcabb181c90c866f9365569",
-    "version": "1.2.0",
+    "version": "1.2.2",
     "sourceRepository": "https://github.com/codecarve/roonextension",
     "publishedAt": "2024-09-30T15:33:17.731Z",
-    "updatedAt": "2025-09-28T12:26:27.968Z",
+    "updatedAt": "2026-12-25T10:47:14.858Z",
     "communityTopicId": 119818
   },
   {
@@ -10399,10 +10399,10 @@
     "name": "Roborock Cloud",
     "developerName": "Kenny Moens",
     "developerId": "66ffa09c645b24bd5bc1b47f",
-    "version": "5.6.2",
+    "version": "5.7.1",
     "sourceRepository": "https://gitlab.com/functor-solutions/homey/roborock",
     "publishedAt": "2025-01-17T15:31:33.430Z",
-    "updatedAt": "2026-12-09T16:58:49.080Z",
+    "updatedAt": "2026-12-25T10:47:14.858Z",
     "communityTopicId": 128559
   },
   {
@@ -10476,10 +10476,10 @@
     "name": "Ngenic Tune",
     "developerName": "Simon Andersson",
     "developerId": "67a91ca562b00d00c4d1af7a",
-    "version": "1.4.7",
+    "version": "1.5.0",
     "sourceRepository": "https://github.com/enodis74/se.ngenic.tune",
     "publishedAt": "2025-02-09T21:22:46.007Z",
-    "updatedAt": "2026-10-09T10:42:52.304Z",
+    "updatedAt": "2026-12-25T10:47:14.858Z",
     "communityTopicId": 132064
   },
   {
@@ -10762,10 +10762,10 @@
     "name": "WLED Controller",
     "developerName": "Ludvig Aldrin",
     "developerId": "5dcabbfa1c90c866f936613a",
-    "version": "1.1.0",
-    "sourceRepository": "https://github.com/sviplercom.svipler.app.wled",
+    "version": "1.4.0",
+    "sourceRepository": "https://github.com/svipler/com.svipler.app.wled",
     "publishedAt": "2025-03-26T20:41:00.784Z",
-    "updatedAt": "2026-08-20T08:22:46.578Z",
+    "updatedAt": "2026-12-25T10:47:14.858Z",
     "communityTopicId": 133405
   },
   {
@@ -10916,10 +10916,10 @@
     "name": "Proxmox VE",
     "developerName": "com.proxmox.proxmoxve",
     "developerId": "6ad9c5b39409e0225d75e3c4",
-    "version": "1.2.16",
+    "version": "1.3.2",
     "sourceRepository": "",
     "publishedAt": "2025-04-23T20:02:23.346Z",
-    "updatedAt": "2026-12-18T09:50:12.203Z",
+    "updatedAt": "2026-12-25T10:47:14.858Z",
     "communityTopicId": 163443
   },
   {
@@ -11345,10 +11345,10 @@
     "name": "KEF Connect",
     "developerName": "Merijn van Mourik",
     "developerId": "5dcabb181c90c866f9365569",
-    "version": "0.1.8",
+    "version": "0.1.9",
     "sourceRepository": "https://github.com/codecarve/kefconnect",
     "publishedAt": "2025-08-10T14:35:00.624Z",
-    "updatedAt": "2026-04-27T09:26:52.979Z",
+    "updatedAt": "2026-12-25T10:47:14.858Z",
     "communityTopicId": 141385
   },
   {
@@ -11499,10 +11499,10 @@
     "name": "Renovasjon",
     "developerName": "Kjetil Volden",
     "developerId": "68b3e9902fee65054eaf86a5",
-    "version": "1.4.3",
+    "version": "1.4.4",
     "sourceRepository": "https://github.com/kvolden/no.renovasjon",
     "publishedAt": "2025-08-31T06:20:00.735Z",
-    "updatedAt": "2026-12-23T10:24:09.092Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 142446
   },
   {
@@ -12071,10 +12071,10 @@
     "name": "NextDNS",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.0.34",
+    "version": "1.0.35",
     "sourceRepository": "https://github.com/smarthomesven/homey-nextdns",
     "publishedAt": "2025-11-03T18:02:28.609Z",
-    "updatedAt": "2026-12-20T09:32:44.635Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 144903
   },
   {
@@ -12214,10 +12214,10 @@
     "name": "Duux Gen2",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "2.10.8",
+    "version": "2.10.9",
     "sourceRepository": "https://github.com/smarthomesven/homey-duux-gen2",
     "publishedAt": "2025-11-18T16:27:43.875Z",
-    "updatedAt": "2026-12-20T09:32:44.635Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 145511
   },
   {
@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.61.2",
+    "version": "3.61.4",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-23T10:24:09.092Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 147496
   },
   {
@@ -12907,10 +12907,10 @@
     "name": "HomeWizard Cleaner",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.1.20",
+    "version": "1.1.21",
     "sourceRepository": "https://github.com/smarthomesven/homey-homewizard-cleaner",
     "publishedAt": "2026-01-10T23:52:11.368Z",
-    "updatedAt": "2026-12-20T09:32:44.635Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 149357
   },
   {
@@ -13226,10 +13226,10 @@
     "name": "Meterportal",
     "developerName": "Meterportal ApS",
     "developerId": "68dbc9aa65beff4021628c25",
-    "version": "1.0.2",
+    "version": "1.1.0",
     "sourceRepository": "https://github.com/meterportal/homey-app",
     "publishedAt": "2026-02-03T09:55:34.383Z",
-    "updatedAt": "2026-02-09T09:29:06.712Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": null
   },
   {
@@ -13523,10 +13523,10 @@
     "name": "9to5Google",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.0.18",
+    "version": "1.0.19",
     "sourceRepository": "https://github.com/smarthomesven/homey-9to5google",
     "publishedAt": "2026-02-15T17:56:14.261Z",
-    "updatedAt": "2026-12-20T09:32:44.635Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 151165
   },
   {
@@ -13622,10 +13622,10 @@
     "name": "Sunsa",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.0.31",
+    "version": "1.0.32",
     "sourceRepository": "https://github.com/smarthomesven/homey-sunsa",
     "publishedAt": "2026-02-21T17:58:33.508Z",
-    "updatedAt": "2026-12-05T12:14:22.279Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 151476
   },
   {
@@ -13655,10 +13655,10 @@
     "name": "Hoymiles Wi-Fi Solar Panel",
     "developerName": "Gabriel Pedrosa Machado",
     "developerId": "69782a0e6b884a38a96c58e6",
-    "version": "1.1.38",
+    "version": "1.1.40",
     "sourceRepository": "https://github.com/gpmachado/gpm.hoymiles.solarpanel",
     "publishedAt": "2026-02-22T16:59:55.855Z",
-    "updatedAt": "2026-12-22T10:28:41.337Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 158383
   },
   {
@@ -13842,10 +13842,10 @@
     "name": "Deye Inverter (Local)",
     "developerName": "Gabriel Pedrosa Machado",
     "developerId": "69782a0e6b884a38a96c58e6",
-    "version": "1.4.24",
+    "version": "1.4.25",
     "sourceRepository": "https://github.com/gpmachado/gpm.deye.solarpanel.tcp",
     "publishedAt": "2026-02-28T00:42:21.913Z",
-    "updatedAt": "2026-12-23T10:24:09.092Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 158384
   },
   {
@@ -14194,10 +14194,10 @@
     "name": "ZoneLight Pro",
     "developerName": "Todo-IT ApS",
     "developerId": "6acc00800e6efde6c19a97b0",
-    "version": "1.8.4",
+    "version": "1.8.5",
     "sourceRepository": "",
     "publishedAt": "2026-03-16T23:07:56.614Z",
-    "updatedAt": "2026-12-22T10:28:41.337Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": null
   },
   {
@@ -14348,10 +14348,10 @@
     "name": "Panasonic Comfort Cloud",
     "developerName": "Johnny Espesete",
     "developerId": "69be6930699c29709c9e5744",
-    "version": "2.1.36",
+    "version": "2.1.38",
     "sourceRepository": "",
     "publishedAt": "2026-03-21T09:54:35.939Z",
-    "updatedAt": "2026-12-06T12:10:48.454Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": null
   },
   {
@@ -14359,10 +14359,10 @@
     "name": "Flow Version History",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.0.30",
+    "version": "1.0.31",
     "sourceRepository": "https://github.com/smarthomesven/homey-flow-version-history",
     "publishedAt": "2026-03-21T16:18:24.210Z",
-    "updatedAt": "2026-12-15T23:25:10.679Z",
+    "updatedAt": "2026-12-25T10:47:14.859Z",
     "communityTopicId": 152775
   },
   {
@@ -14700,10 +14700,10 @@
     "name": "Huawei FusionSolar Manager",
     "developerName": "Andi W.",
     "developerId": "69bf44e3699c29709c9e7cd5",
-    "version": "1.3.10",
+    "version": "1.3.27",
     "sourceRepository": "https://github.com/andiwirz/com.huawei.fusionsolar",
     "publishedAt": "2026-04-02T22:16:46.194Z",
-    "updatedAt": "2026-11-05T11:09:18.810Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 153353
   },
   {
@@ -16218,10 +16218,10 @@
     "name": "VW Group Vehicles",
     "developerName": "Andi W.",
     "developerId": "69bf44e3699c29709c9e7cd5",
-    "version": "0.2.7",
+    "version": "0.2.10",
     "sourceRepository": "https://github.com/andiwirz/com.vwgroup.vehiclevata",
     "publishedAt": "2026-06-19T18:12:51.015Z",
-    "updatedAt": "2026-12-18T09:50:12.205Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 156345
   },
   {
@@ -16603,10 +16603,10 @@
     "name": "Shift Schedule",
     "developerName": "Djordie Hendriks",
     "developerId": "6a541613ce38f245588e36a7",
-    "version": "1.0.0",
+    "version": "1.2.4",
     "sourceRepository": "",
     "publishedAt": "2026-07-12T22:32:51.486Z",
-    "updatedAt": "2026-07-12T22:32:51.486Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": null
   },
   {
@@ -16658,10 +16658,10 @@
     "name": "Link2Home",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.0.16",
+    "version": "1.0.17",
     "sourceRepository": "https://github.com/smarthomesven/homey-link2home",
     "publishedAt": "2026-07-14T00:12:43.396Z",
-    "updatedAt": "2026-12-20T09:32:44.636Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 157174
   },
   {
@@ -16779,10 +16779,10 @@
     "name": "OSAIO",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.1.11",
+    "version": "1.1.12",
     "sourceRepository": "https://github.com/smarthomesven/homey-osaio",
     "publishedAt": "2026-07-19T01:30:40.041Z",
-    "updatedAt": "2026-12-15T23:25:10.679Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 157336
   },
   {
@@ -16999,10 +16999,10 @@
     "name": "Pet Feeder Connector",
     "developerName": "Djordie Hendriks",
     "developerId": "6a541613ce38f245588e36a7",
-    "version": "0.1.31",
+    "version": "0.1.45",
     "sourceRepository": "",
     "publishedAt": "2026-07-27T11:33:06.624Z",
-    "updatedAt": "2026-10-05T10:37:47.107Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 157697
   },
   {
@@ -17087,10 +17087,10 @@
     "name": "Maxitrol",
     "developerName": "Michael Dove",
     "developerId": "5e7691be244cb068de8df0f8",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "sourceRepository": "https://github.com/michaeldove/homey-maxitrol-fireplace",
     "publishedAt": "2026-07-29T23:16:24.273Z",
-    "updatedAt": "2026-09-26T22:52:13.218Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": null
   },
   {
@@ -17219,10 +17219,10 @@
     "name": "Innr Bridge",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.0.9",
+    "version": "1.0.10",
     "sourceRepository": "https://github.com/smarthomesven/homey-innr-bridge",
     "publishedAt": "2026-08-07T02:55:37.920Z",
-    "updatedAt": "2026-12-05T12:14:22.279Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 157997
   },
   {
@@ -17824,10 +17824,10 @@
     "name": "Air Quality France",
     "developerName": "Henri Dominique Rapin",
     "developerId": "6a96972b30ac038fba71a2f2",
-    "version": "1.1.5",
+    "version": "1.1.7",
     "sourceRepository": "",
     "publishedAt": "2026-09-01T10:30:33.102Z",
-    "updatedAt": "2026-10-31T09:47:34.829Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": null
   },
   {
@@ -17890,10 +17890,10 @@
     "name": "Dew Point & Mould Guard",
     "developerName": "Henri Dominique Rapin",
     "developerId": "6a96972b30ac038fba71a2f2",
-    "version": "1.1.5",
+    "version": "1.1.7",
     "sourceRepository": "",
     "publishedAt": "2026-09-03T09:13:10.762Z",
-    "updatedAt": "2026-10-27T09:09:00.888Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": null
   },
   {
@@ -18165,10 +18165,10 @@
     "name": "Météo France",
     "developerName": "Henri Dominique Rapin",
     "developerId": "6a96972b30ac038fba71a2f2",
-    "version": "0.9.0",
+    "version": "0.9.2",
     "sourceRepository": "",
     "publishedAt": "2026-09-16T08:53:59.631Z",
-    "updatedAt": "2026-12-22T10:28:41.337Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": null
   },
   {
@@ -18946,10 +18946,10 @@
     "name": "OCPP Bridge",
     "developerName": "Wisse Koelman",
     "developerId": "6a9e8ad4336db3df05ad62f1",
-    "version": "1.3.4",
+    "version": "2.0.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-06T01:00:55.654Z",
-    "updatedAt": "2026-12-10T18:32:13.541Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": null
   },
   {
@@ -19122,10 +19122,10 @@
     "name": "Widgetkeeper",
     "developerName": "Thomas R. Sidor",
     "developerId": "6a7cc169c6a80eeabce1bb26",
-    "version": "1.5.3",
+    "version": "1.6.0",
     "sourceRepository": "https://github.com/thomassidor/widgetkeeper",
     "publishedAt": "2026-10-09T00:01:11.828Z",
-    "updatedAt": "2026-12-22T10:28:41.337Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 160453
   },
   {
@@ -19133,10 +19133,10 @@
     "name": "Sensor Trends",
     "developerName": "Henri Dominique Rapin",
     "developerId": "6a96972b30ac038fba71a2f2",
-    "version": "1.1.0",
+    "version": "1.1.2",
     "sourceRepository": "",
     "publishedAt": "2026-10-12T11:02:41.465Z",
-    "updatedAt": "2026-10-27T09:09:00.888Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": null
   },
   {
@@ -19331,10 +19331,10 @@
     "name": "Aqara Community App",
     "developerName": "Maxim Kolesnik",
     "developerId": "6aac527530dc90a8d6e1b172",
-    "version": "2.2.0",
+    "version": "3.0.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-16T08:18:12.502Z",
-    "updatedAt": "2026-12-05T12:14:22.279Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": null
   },
   {
@@ -19342,10 +19342,10 @@
     "name": "MG iSMART",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "1.10.0",
+    "version": "1.12.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-16T08:18:14.025Z",
-    "updatedAt": "2026-12-20T09:32:44.636Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 160703
   },
   {
@@ -19463,10 +19463,10 @@
     "name": "InCharge Connector",
     "developerName": "Djordie Hendriks",
     "developerId": "6a541613ce38f245588e36a7",
-    "version": "0.1.8",
+    "version": "0.1.11",
     "sourceRepository": "",
     "publishedAt": "2026-10-19T17:52:50.394Z",
-    "updatedAt": "2026-11-12T11:28:40.931Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 161098
   },
   {
@@ -19793,10 +19793,10 @@
     "name": "Parcel Tracker",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "1.4.1",
+    "version": "1.5.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-30T17:22:33.982Z",
-    "updatedAt": "2026-12-22T10:28:41.337Z",
+    "updatedAt": "2026-12-25T10:47:14.860Z",
     "communityTopicId": 161469
   },
   {
@@ -21113,10 +21113,10 @@
     "name": "Dahua",
     "developerName": "Dawid Stryjewski",
     "developerId": "6b0209427a55d7d559939cf9",
-    "version": "1.0.7",
+    "version": "1.0.9",
     "sourceRepository": "",
     "publishedAt": "2026-12-18T17:00:19.229Z",
-    "updatedAt": "2026-12-19T09:24:49.820Z",
+    "updatedAt": "2026-12-25T10:47:14.861Z",
     "communityTopicId": 162838
   },
   {
@@ -21212,10 +21212,10 @@
     "name": "Affald DK",
     "developerName": "Thomas R. Sidor",
     "developerId": "6a7cc169c6a80eeabce1bb26",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "sourceRepository": "https://github.com/thomassidor/homey-affalddk",
     "publishedAt": "2026-12-21T20:30:52.819Z",
-    "updatedAt": "2026-12-21T20:30:52.819Z",
+    "updatedAt": "2026-12-25T10:47:14.861Z",
     "communityTopicId": null
   },
   {
