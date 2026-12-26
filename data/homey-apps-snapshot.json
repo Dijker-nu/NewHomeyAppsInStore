@@ -7473,10 +7473,10 @@
     "name": "Sonnen",
     "developerName": "Tim Bogaert",
     "developerId": "646f50415f623de8aa55c22d",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "sourceRepository": "",
     "publishedAt": "2023-05-25T12:10:41.916Z",
-    "updatedAt": "2026-12-25T10:47:14.858Z",
+    "updatedAt": "2026-12-26T10:16:37.557Z",
     "communityTopicId": null
   },
   {
@@ -11818,10 +11818,10 @@
     "name": "Ollama",
     "developerName": "Sven Serlier",
     "developerId": "68e268c515677f0f51ffe6f4",
-    "version": "1.2.11",
+    "version": "1.2.12",
     "sourceRepository": "https://github.com/smarthomesven/homey-ollama",
     "publishedAt": "2025-10-05T12:47:01.295Z",
-    "updatedAt": "2026-12-05T12:14:22.278Z",
+    "updatedAt": "2026-12-26T10:16:37.558Z",
     "communityTopicId": 143768
   },
   {
@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.61.4",
+    "version": "3.63.1",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-25T10:47:14.859Z",
+    "updatedAt": "2026-12-26T10:16:37.558Z",
     "communityTopicId": 147496
   },
   {
@@ -13215,10 +13215,10 @@
     "name": "ESPHome Controller",
     "developerName": "Uğur BENEK",
     "developerId": "697f46341aed127334df8978",
-    "version": "1.3.57",
+    "version": "1.3.58",
     "sourceRepository": "",
     "publishedAt": "2026-02-02T19:04:22.779Z",
-    "updatedAt": "2026-12-23T10:24:09.092Z",
+    "updatedAt": "2026-12-26T10:16:37.558Z",
     "communityTopicId": 150421
   },
   {
@@ -19529,10 +19529,10 @@
     "name": "RIKA Firenet",
     "developerName": "Jordy Thien",
     "developerId": "65e26f67896842f4ab2ed5d2",
-    "version": "1.2.1",
+    "version": "1.2.4",
     "sourceRepository": "",
     "publishedAt": "2026-10-21T16:13:48.030Z",
-    "updatedAt": "2026-10-27T09:09:00.888Z",
+    "updatedAt": "2026-12-26T10:16:37.559Z",
     "communityTopicId": null
   },
   {
