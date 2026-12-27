@@ -1,1 +1,470 @@
-[]
+[
+  {
+    "id": "com.altherma.mqtt",
+    "rating": null,
+    "liveBuild": {
+      "id": 16,
+      "name": {
+        "en": "Daikin Altherma (ESPAltherma)"
+      },
+      "version": "1.0.3",
+      "readme": {
+        "en": "You can use this app to get more insight in how your Daikin Altherma Heat Pump is performing.\n\nThe information from your device is obtained locally over MQTT from an ESPAltherma device, so a working ESPAltherma device and a separate MQTT broker in your environment are required, a connection to the Daikin Cloud Environment is not required.\n\nTwo separate devices can be added to Homey, a Heat Pump and Water Tank device, giving you separate insights in their performance.\n\nPlease head over to the Homey Community Forum topic linked below for more information, How To's and support.\n\n\n"
+      },
+      "description": {
+        "en": "Your heat pump's vital signs, live",
+        "da": "Din varmepumpes vitale tegn, live",
+        "de": "Die Vitalwerte deiner Wärmepumpe, live",
+        "es": "Las constantes vitales de tu bomba de calor, en directo",
+        "fi": "Lämpöpumppusi elintoiminnot reaaliajassa",
+        "fr": "Les signes vitaux de votre pompe à chaleur, en direct",
+        "it": "I parametri vitali della tua pompa di calore, in tempo reale",
+        "ko": "히트펌프의 핵심 지표를 실시간으로",
+        "nl": "De vitale functies van je warmtepomp, live",
+        "no": "Din varmepumpes vitale tegn, live",
+        "pl": "Parametry życiowe Twojej pompy ciepła na żywo",
+        "sv": "Din värmepumps vitala tecken, live"
+      },
+      "category": "climate",
+      "brandColor": "#00A0E4",
+      "icon": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/assets/icon.svg",
+      "imageSmall": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/assets/images/small.png",
+      "imageLarge": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/assets/images/large.png",
+      "drivers": [
+        {
+          "id": "heatpump",
+          "name": {
+            "en": "Daikin Altherma Heat Pump",
+            "da": "Daikin Altherma-varmepumpe",
+            "de": "Daikin Altherma-Wärmepumpe",
+            "es": "Bomba de calor Daikin Altherma",
+            "fi": "Daikin Altherma -lämpöpumppu",
+            "fr": "Pompe à chaleur Daikin Altherma",
+            "it": "Pompa di calore Daikin Altherma",
+            "ko": "Daikin Altherma 히트펌프",
+            "nl": "Daikin Altherma-warmtepomp",
+            "no": "Daikin Altherma-varmepumpe",
+            "pl": "Pompa ciepła Daikin Altherma",
+            "sv": "Daikin Altherma-värmepump"
+          },
+          "class": "heatpump",
+          "capabilities": [
+            "operation_mode",
+            "thermostat_on_off",
+            "measure_temperature.outdoor",
+            "measure_temperature.indoor",
+            "target_temperature_own",
+            "measure_temperature.leavingWater",
+            "measure_temperature.returningWater",
+            "delta_temperature",
+            "measure_water",
+            "measure_power",
+            "measure_cop",
+            "meter_power",
+            "meter_power.month",
+            "meter_power.year",
+            "space_heating",
+            "measure_temperature.lwSetPoint"
+          ],
+          "capabilitiesOptions": {
+            "measure_temperature.outdoor": {
+              "title": {
+                "en": "Outdoor temperature",
+                "da": "Udendørstemperatur",
+                "de": "Außentemperatur",
+                "es": "Temperatura exterior",
+                "fi": "Ulkolämpötila",
+                "fr": "Température extérieure",
+                "it": "Temperatura esterna",
+                "ko": "실외 온도",
+                "nl": "Buitentemperatuur",
+                "no": "Utetemperatur",
+                "pl": "Temperatura zewnętrzna",
+                "sv": "Utomhustemperatur"
+              },
+              "units": "°C",
+              "insights": true
+            },
+            "measure_temperature.indoor": {
+              "title": {
+                "en": "Indoor temperature",
+                "da": "Indendørstemperatur",
+                "de": "Innentemperatur",
+                "es": "Temperatura interior",
+                "fi": "Sisälämpötila",
+                "fr": "Température intérieure",
+                "it": "Temperatura interna",
+                "ko": "실내 온도",
+                "nl": "Binnentemperatuur",
+                "no": "Innetemperatur",
+                "pl": "Temperatura wewnętrzna",
+                "sv": "Inomhustemperatur"
+              },
+              "units": "°C",
+              "insights": true
+            },
+            "measure_temperature.leavingWater": {
+              "title": {
+                "en": "Leaving water temperature",
+                "da": "Fremløbstemperatur",
+                "de": "Vorlauftemperatur",
+                "es": "Temperatura de impulsión",
+                "fi": "Lähtöveden lämpötila",
+                "fr": "Température de départ",
+                "it": "Temperatura di mandata",
+                "ko": "출수 온도",
+                "nl": "Aanvoertemperatuur",
+                "no": "Turtemperatur",
+                "pl": "Temperatura zasilania",
+                "sv": "Framledningstemperatur"
+              },
+              "units": "°C",
+              "insights": true
+            },
+            "measure_temperature.returningWater": {
+              "title": {
+                "en": "Returning water temperature",
+                "da": "Returtemperatur",
+                "de": "Rücklauftemperatur",
+                "es": "Temperatura de retorno",
+                "fi": "Paluuveden lämpötila",
+                "fr": "Température de retour",
+                "it": "Temperatura di ritorno",
+                "ko": "환수 온도",
+                "nl": "Retourtemperatuur",
+                "no": "Returtemperatur",
+                "pl": "Temperatura powrotu",
+                "sv": "Returledningstemperatur"
+              },
+              "units": "°C",
+              "insights": true
+            },
+            "measure_temperature.lwSetPoint": {
+              "title": {
+                "en": "Leaving water setpoint",
+                "da": "Setpunkt for fremløb",
+                "de": "Vorlauf-Sollwert",
+                "es": "Consigna de impulsión",
+                "fi": "Lähtöveden asetusarvo",
+                "fr": "Consigne de départ",
+                "it": "Setpoint di mandata",
+                "ko": "출수 설정값",
+                "nl": "Aanvoer-setpoint",
+                "no": "Tur-settpunkt",
+                "pl": "Wartość zadana zasilania",
+                "sv": "Börvärde framledning"
+              },
+              "units": "°C",
+              "insights": true,
+              "uiComponent": null
+            },
+            "meter_power.month": {
+              "title": {
+                "en": "Energy this Month",
+                "da": "Energi denne måned",
+                "de": "Energie diesen Monat",
+                "es": "Energía este mes",
+                "fi": "Energia tässä kuussa",
+                "fr": "Énergie ce mois-ci",
+                "it": "Energia questo mese",
+                "ko": "이번 달 에너지",
+                "nl": "Energie deze maand",
+                "no": "Energi denne måneden",
+                "pl": "Energia w tym miesiącu",
+                "sv": "Energi denna månad"
+              }
+            },
+            "meter_power.year": {
+              "title": {
+                "en": "Energy this Year",
+                "da": "Energi i år",
+                "de": "Energie dieses Jahr",
+                "es": "Energía este año",
+                "fi": "Energia tänä vuonna",
+                "fr": "Énergie cette année",
+                "it": "Energia quest’anno",
+                "ko": "올해 에너지",
+                "nl": "Energie dit jaar",
+                "no": "Energi i år",
+                "pl": "Energia w tym roku",
+                "sv": "Energi i år"
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/drivers/heatpump/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/drivers/heatpump/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [],
+          "icon": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/drivers/heatpump/assets/icon.svg"
+        },
+        {
+          "id": "waterheater",
+          "name": {
+            "en": "Daikin Altherma Water Heater",
+            "da": "Daikin Altherma-vandvarmer",
+            "de": "Daikin Altherma-Warmwasserbereiter",
+            "es": "Calentador de agua Daikin Altherma",
+            "fi": "Daikin Altherma -vedenlämmitin",
+            "fr": "Chauffe-eau Daikin Altherma",
+            "it": "Scaldacqua Daikin Altherma",
+            "ko": "Daikin Altherma 온수기",
+            "nl": "Daikin Altherma-waterverwarmer",
+            "no": "Daikin Altherma-vannvarmer",
+            "pl": "Podgrzewacz wody Daikin Altherma",
+            "sv": "Daikin Altherma-varmvattenberedare"
+          },
+          "class": "waterheater",
+          "capabilities": [
+            "measure_temperature.dhwtank",
+            "target_temperature_dhw",
+            "powerful_dhwtank",
+            "measure_power",
+            "meter_power",
+            "meter_power.month",
+            "meter_power.year"
+          ],
+          "capabilitiesOptions": {
+            "measure_temperature.dhwtank": {
+              "title": {
+                "en": "Temperature",
+                "da": "Temperatur",
+                "de": "Temperatur",
+                "es": "Temperatura",
+                "fr": "Température",
+                "it": "Temperatura",
+                "ko": "온도",
+                "nl": "Temperatuur",
+                "no": "Temperatur",
+                "pl": "Temperatura",
+                "sv": "Temperatur"
+              },
+              "units": "°C",
+              "insights": true
+            },
+            "meter_power.month": {
+              "title": {
+                "en": "Energy this Month",
+                "da": "Energi denne måned",
+                "de": "Energie diesen Monat",
+                "es": "Energía este mes",
+                "fi": "Energia tässä kuussa",
+                "fr": "Énergie ce mois-ci",
+                "it": "Energia questo mese",
+                "ko": "이번 달 에너지",
+                "nl": "Energie deze maand",
+                "no": "Energi denne måneden",
+                "pl": "Energia w tym miesiącu",
+                "sv": "Energi denna månad"
+              }
+            },
+            "meter_power.year": {
+              "title": {
+                "en": "Energy this Year",
+                "da": "Energi i år",
+                "de": "Energie dieses Jahr",
+                "es": "Energía este año",
+                "fi": "Energia tänä vuonna",
+                "fr": "Énergie cette année",
+                "it": "Energia quest’anno",
+                "ko": "올해 에너지",
+                "nl": "Energie dit jaar",
+                "no": "Energi i år",
+                "pl": "Energia w tym roku",
+                "sv": "Energi i år"
+              }
+            }
+          },
+          "imageSmall": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/drivers/waterheater/assets/images/small.png",
+          "imageLarge": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/drivers/waterheater/assets/images/large.png",
+          "platforms": [
+            "local"
+          ],
+          "connectivity": [],
+          "icon": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/drivers/waterheater/assets/icon.svg"
+        }
+      ],
+      "flow": {
+        "triggers": [
+          {
+            "id": "app_error_occurred",
+            "title": {
+              "en": "An error occurred in the app",
+              "da": "Der opstod en fejl i appen",
+              "de": "In der App ist ein Fehler aufgetreten",
+              "es": "Se produjo un error en la aplicación",
+              "fr": "Une erreur s'est produite dans l'application",
+              "it": "Si è verificato un errore nell'app",
+              "ko": "앱에서 오류가 발생했습니다",
+              "nl": "Er is een fout opgetreden in de app",
+              "no": "Det oppstod en feil i appen",
+              "pl": "Wystąpił błąd w aplikacji",
+              "sv": "Ett fel uppstod i appen"
+            },
+            "tokens": [
+              {
+                "title": {
+                  "en": "Error",
+                  "da": "Fejl",
+                  "de": "Fehler",
+                  "es": "Error",
+                  "fr": "Erreur",
+                  "it": "Errore",
+                  "ko": "오류",
+                  "nl": "Fout",
+                  "no": "Feil",
+                  "pl": "Błąd",
+                  "sv": "Fel"
+                },
+                "name": "error",
+                "type": "string",
+                "example": "An App error occurred: ..."
+              }
+            ]
+          },
+          {
+            "id": "app_warning_occurred",
+            "title": {
+              "en": "A warning occurred in the app",
+              "da": "Der opstod en advarsel i appen",
+              "de": "In der App ist eine Warnung aufgetreten",
+              "es": "Se ha producido una advertencia en la app",
+              "fr": "Un avertissement s'est produit dans l'app",
+              "it": "Si è verificato un avviso nell'app",
+              "ko": "앱에서 경고가 발생했습니다",
+              "nl": "Er is een waarschuwing opgetreden in de app",
+              "no": "Det oppstod en advarsel i appen",
+              "pl": "W aplikacji wystąpiło ostrzeżenie",
+              "pt": "Ocorreu um aviso na app",
+              "sv": "En varning inträffade i appen"
+            },
+            "tokens": [
+              {
+                "title": {
+                  "en": "Warning",
+                  "da": "Advarsel",
+                  "de": "Warnung",
+                  "es": "Advertencia",
+                  "fr": "Avertissement",
+                  "it": "Avviso",
+                  "ko": "경고",
+                  "nl": "Waarschuwing",
+                  "no": "Advarsel",
+                  "pl": "Ostrzeżenie",
+                  "pt": "Aviso",
+                  "sv": "Varning"
+                },
+                "name": "warning",
+                "type": "string",
+                "example": "No MQTT data received"
+              }
+            ]
+          }
+        ],
+        "conditions": null,
+        "actions": null
+      },
+      "widgets": {
+        "widget1": {
+          "name": {
+            "en": "Widget 1",
+            "nl": "Widget 1"
+          },
+          "height": 360,
+          "api": {
+            "getStatus": {
+              "method": "GET",
+              "path": "/status"
+            }
+          },
+          "id": "widget1",
+          "settings": [],
+          "previewDark": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/widgets/widget1/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/widgets/widget1/preview-light.png"
+        },
+        "widget2": {
+          "name": {
+            "en": "Widget 2",
+            "nl": "Widget 2"
+          },
+          "height": 360,
+          "api": {
+            "getStatus": {
+              "method": "GET",
+              "path": "/status"
+            }
+          },
+          "id": "widget2",
+          "settings": [],
+          "previewDark": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/widgets/widget2/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/widgets/widget2/preview-light.png"
+        },
+        "widget3": {
+          "name": {
+            "en": "Widget 3",
+            "nl": "Widget 3"
+          },
+          "height": 360,
+          "api": {
+            "getStatus": {
+              "method": "GET",
+              "path": "/status"
+            }
+          },
+          "id": "widget3",
+          "settings": [],
+          "previewDark": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/widgets/widget3/preview-dark.png",
+          "previewLight": "https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/widgets/widget3/preview-light.png"
+        }
+      },
+      "screensavers": [],
+      "homeyCommunityTopicId": 149281,
+      "state": "live",
+      "stateChangedAt": "2026-12-27T09:47:30.214Z",
+      "bugs": "https://community.homey.app/t/149281",
+      "homepage": null,
+      "support": "https://community.homey.app/t/149281",
+      "source": "https://github.com/daneedk/com.altherma.mqtt",
+      "contributors": null,
+      "contributing": null,
+      "permissions": [],
+      "apiScopes": null,
+      "changelog": {
+        "en": "• Added interactive heat pump dashboard widgets • Fixed some typos",
+        "nl": "• Interactieve warmtepompdashboardwidgets toegevoegd • Enkele typefouten verholpen",
+        "da": "• Tilføjet interaktive dashboard-widgets til varmepumpen • Rettet nogle tastefejl",
+        "de": "• Interaktive Dashboard-Widgets für die Wärmepumpe hinzugefügt • Einige Tippfehler behoben",
+        "es": "• Se añadieron widgets interactivos del panel de la bomba de calor • Se corrigieron algunos errores tipográficos",
+        "fr": "• Ajout de widgets de tableau de bord interactifs pour la pompe à chaleur • Correction de quelques fautes de frappe",
+        "it": "• Aggiunti widget interattivi per la dashboard della pompa di calore • Corretti alcuni errori di battitura",
+        "ko": "• 인터랙티브 히트펌프 대시보드 위젯 추가 • 몇 가지 오타 수정",
+        "no": "• Lagt til interaktive dashboard-widgets for varmepumpen • Rettet noen skrivefeil",
+        "pl": "• Dodano interaktywne widżety pulpitu pompy ciepła • Poprawiono kilka literówek",
+        "sv": "• Lade till interaktiva instrumentpanelswidgetar för värmepumpen • Fixade några skrivfel"
+      },
+      "compatibility": ">=12.11.0",
+      "tags": null,
+      "platforms": [
+        "local"
+      ],
+      "sdk": 3,
+      "platformLocalRequiredFeatures": [],
+      "platformLocalOptionalFeatures": [],
+      "runtime": "nodejs"
+    },
+    "liveVersion": "1.0.3",
+    "testBuild": null,
+    "testVersion": null,
+    "private": false,
+    "sponsoredUrl": {},
+    "author": {
+      "id": "5dcaba6f1c90c866f9364c85",
+      "type": "user",
+      "userId": "55e83c6ebbcd4cb365b4be89",
+      "name": "Danee de Kruyff",
+      "verified": false
+    },
+    "communityTopicId": 149281
+  }
+]

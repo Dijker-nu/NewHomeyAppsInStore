@@ -12390,10 +12390,10 @@
     "name": "WarmteWizard",
     "developerName": "Warmte Wizard",
     "developerId": "68ed4f8b78936837cbe81bee",
-    "version": "1.2.16",
+    "version": "1.2.18",
     "sourceRepository": "",
     "publishedAt": "2025-12-11T00:56:34.461Z",
-    "updatedAt": "2026-12-19T09:24:49.818Z",
+    "updatedAt": "2026-12-27T10:29:43.341Z",
     "communityTopicId": null
   },
   {
@@ -18528,10 +18528,10 @@
     "name": "SG LEDDim",
     "developerName": "Trond Bildøy",
     "developerId": "6a9f88284b2b66c1158ea7af",
-    "version": "2.10.1",
+    "version": "2.10.2",
     "sourceRepository": "https://github.com/fiskentnt/com.sgsmart.csrmesh",
     "publishedAt": "2026-09-24T16:02:23.949Z",
-    "updatedAt": "2026-12-04T04:31:22.808Z",
+    "updatedAt": "2026-12-27T10:29:43.343Z",
     "communityTopicId": 159464
   },
   {
@@ -21481,5 +21481,16 @@
     "publishedAt": "2026-12-24T23:49:43.111Z",
     "updatedAt": "2026-12-24T23:49:43.111Z",
     "communityTopicId": null
+  },
+  {
+    "appId": "com.altherma.mqtt",
+    "name": "Daikin Altherma (ESPAltherma)",
+    "developerName": "Danee de Kruyff",
+    "developerId": "5dcaba6f1c90c866f9364c85",
+    "version": "1.0.3",
+    "sourceRepository": "https://github.com/daneedk/com.altherma.mqtt",
+    "publishedAt": "2026-12-27T10:29:10.599Z",
+    "updatedAt": "2026-12-27T10:29:10.599Z",
+    "communityTopicId": 149281
   }
 ]
