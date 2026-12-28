@@ -741,10 +741,10 @@
     "name": "Onkyo Receiver",
     "developerName": "ML Development",
     "developerId": "62af0e5dd6f97ae6cfe805d8",
-    "version": "4.3.0",
+    "version": "5.0.0",
     "sourceRepository": "https://github.com/mickelluiten/com.onkyoreceiver",
     "publishedAt": "2019-11-12T13:55:39.702Z",
-    "updatedAt": "2026-11-13T11:12:41.904Z",
+    "updatedAt": "2026-12-28T11:50:42.330Z",
     "communityTopicId": 30554
   },
   {
@@ -2391,10 +2391,10 @@
     "name": "Broadlink",
     "developerName": "Bretislav Kubesa",
     "developerId": "65aea98ae366acd9f08cc0f1",
-    "version": "3.1.89",
+    "version": "3.1.92",
     "sourceRepository": "https://github.com/shaarkys/com.broadlink",
     "publishedAt": "2019-11-12T14:02:56.496Z",
-    "updatedAt": "2026-12-04T04:31:22.806Z",
+    "updatedAt": "2026-12-28T11:50:42.331Z",
     "communityTopicId": 6389
   },
   {
@@ -2468,10 +2468,10 @@
     "name": "Gledopto and Tint lights and LED Controllers (ZigBee)",
     "developerName": "Marco Ruiter",
     "developerId": "5dcab9cb1c90c866f936449a",
-    "version": "2.0.13",
+    "version": "2.1.0",
     "sourceRepository": "https://github.com/mruiter/com.gledopto",
     "publishedAt": "2019-11-12T14:03:20.511Z",
-    "updatedAt": "2025-08-22T11:44:51.249Z",
+    "updatedAt": "2026-12-28T11:50:42.331Z",
     "communityTopicId": null
   },
   {
@@ -2820,10 +2820,10 @@
     "name": "Sensibo",
     "developerName": "Tapio Heiskanen",
     "developerId": "6381b62d2c8e04f69d3bbc27",
-    "version": "1.27.1",
-    "sourceRepository": "https://github.com/oh2th/com.sensibo",
+    "version": "1.27.2",
+    "sourceRepository": "https://github.com/oh2th-homey/com.sensibo",
     "publishedAt": "2019-11-12T14:04:32.190Z",
-    "updatedAt": "2026-11-10T11:23:16.738Z",
+    "updatedAt": "2026-12-28T11:50:42.331Z",
     "communityTopicId": 90295
   },
   {
@@ -3524,10 +3524,10 @@
     "name": "M",
     "developerName": "Olivier Zalmanski",
     "developerId": "6331d503424625865530e6d3",
-    "version": "46.20.0",
+    "version": "46.22.2",
     "sourceRepository": "https://github.com/OlivierZal/com.melcloud",
     "publishedAt": "2019-11-12T14:07:39.937Z",
-    "updatedAt": "2026-11-24T13:55:55.247Z",
+    "updatedAt": "2026-12-28T11:50:42.331Z",
     "communityTopicId": 73094
   },
   {
@@ -5713,10 +5713,10 @@
     "name": "Flow Utilities",
     "developerName": "Robbert Vis",
     "developerId": "61649628f46a45e2e329b449",
-    "version": "2.0.2",
+    "version": "2.1.0",
     "sourceRepository": "https://github.com/RobbertV/com.flow.utilities",
     "publishedAt": "2021-10-12T15:58:30.030Z",
-    "updatedAt": "2026-12-23T10:24:09.092Z",
+    "updatedAt": "2026-12-28T11:50:42.332Z",
     "communityTopicId": 53027
   },
   {
@@ -6758,10 +6758,10 @@
     "name": "Insight Trends Reloaded",
     "developerName": "Julian Suhl",
     "developerId": "62e19de0ebd702b07d549c9b",
-    "version": "1.6.2",
+    "version": "1.6.4",
     "sourceRepository": "https://github.com/spkesDE/com.spkes.insightTrendsReloaded",
     "publishedAt": "2022-10-29T12:31:21.916Z",
-    "updatedAt": "2026-12-23T10:24:09.092Z",
+    "updatedAt": "2026-12-28T11:50:42.332Z",
     "communityTopicId": 71307
   },
   {
@@ -7011,10 +7011,10 @@
     "name": "Action Scheduler",
     "developerName": "Tapio Heiskanen",
     "developerId": "6381b62d2c8e04f69d3bbc27",
-    "version": "2.4.9",
-    "sourceRepository": "https://github.com/oh2th/fi.oh2th.alarmutils",
+    "version": "2.5.1",
+    "sourceRepository": "https://github.com/oh2th-homey/fi.oh2th.alarmutils",
     "publishedAt": "2023-01-26T06:49:26.738Z",
-    "updatedAt": "2026-10-06T10:29:51.571Z",
+    "updatedAt": "2026-12-28T11:50:42.332Z",
     "communityTopicId": 75592
   },
   {
@@ -7022,10 +7022,10 @@
     "name": "MELCloud extension",
     "developerName": "Olivier Zalmanski",
     "developerId": "6331d503424625865530e6d3",
-    "version": "25.3.5",
+    "version": "25.4.0",
     "sourceRepository": "https://github.com/OlivierZal/com.melcloud.extension",
     "publishedAt": "2023-01-26T17:10:03.570Z",
-    "updatedAt": "2026-12-04T04:31:22.806Z",
+    "updatedAt": "2026-12-28T11:50:42.332Z",
     "communityTopicId": 73094
   },
   {
@@ -8133,10 +8133,10 @@
     "name": "HomeKit Controller",
     "developerName": "Martin Verbeek",
     "developerId": "602ad593ea27a57b44539bd7",
-    "version": "3.6.1",
+    "version": "3.6.7",
     "sourceRepository": "",
     "publishedAt": "2023-10-27T21:30:31.895Z",
-    "updatedAt": "2026-12-15T23:25:10.678Z",
+    "updatedAt": "2026-12-28T11:50:42.332Z",
     "communityTopicId": 93007
   },
   {
@@ -8188,10 +8188,10 @@
     "name": "Omnik",
     "developerName": "Lucas van der Have",
     "developerId": "5dcababa1c90c866f9365022",
-    "version": "1.6.0",
+    "version": "1.7.0",
     "sourceRepository": "https://github.com/lucasvdh/codes.lucasvdh.omnik",
     "publishedAt": "2023-11-07T18:48:35.370Z",
-    "updatedAt": "2026-11-20T11:53:24.284Z",
+    "updatedAt": "2026-12-28T11:50:42.332Z",
     "communityTopicId": 94499
   },
   {
@@ -10146,10 +10146,10 @@
     "name": "IKEA DIRIGERA Gateway",
     "developerName": "Sander Theeuwes-Stout",
     "developerId": "67366aef065f03b3ce380d86",
-    "version": "1.0.21",
+    "version": "1.0.23",
     "sourceRepository": "https://github.com/theeuwes-it/homey-dirigera-gateway",
     "publishedAt": "2024-11-14T21:26:07.793Z",
-    "updatedAt": "2026-11-06T11:06:26.549Z",
+    "updatedAt": "2026-12-28T11:50:42.332Z",
     "communityTopicId": null
   },
   {
@@ -10267,10 +10267,10 @@
     "name": "Philips Smart Devices",
     "developerName": "Vladyslav Zahorodnii",
     "developerId": "67522cacba38533f5beff0a3",
-    "version": "1.6.1",
+    "version": "2.1.0",
     "sourceRepository": "https://github.com/homeyapps/philips-smart-devices",
     "publishedAt": "2024-12-05T23:17:26.892Z",
-    "updatedAt": "2025-02-15T20:08:57.190Z",
+    "updatedAt": "2026-12-28T11:50:42.332Z",
     "communityTopicId": 122893
   },
   {
@@ -11419,13 +11419,13 @@
   },
   {
     "appId": "com.wifipool",
-    "name": "Benifero WiFi Pool",
+    "name": "Beniferro WifiPool",
     "developerName": "Marco Ruiter",
     "developerId": "5dcab9cb1c90c866f936449a",
-    "version": "1.2.4",
+    "version": "1.2.6",
     "sourceRepository": "",
     "publishedAt": "2025-08-15T11:53:10.256Z",
-    "updatedAt": "2026-12-23T10:24:09.092Z",
+    "updatedAt": "2026-12-28T11:50:42.332Z",
     "communityTopicId": null
   },
   {
@@ -13611,10 +13611,10 @@
     "name": "Adaptive Lighting",
     "developerName": "Wouter Janson-Korhorn",
     "developerId": "666f3b42c783db54ae2276df",
-    "version": "2.1.3",
+    "version": "2.2.0",
     "sourceRepository": "",
     "publishedAt": "2026-02-21T14:34:11.972Z",
-    "updatedAt": "2026-10-23T08:40:17.687Z",
+    "updatedAt": "2026-12-28T11:50:42.333Z",
     "communityTopicId": 151462
   },
   {
@@ -13996,10 +13996,10 @@
     "name": "Dashy",
     "developerName": "Daniel Flesch",
     "developerId": "69a81dfaaf832c1e4629eae8",
-    "version": "1.2.4",
+    "version": "1.3.1",
     "sourceRepository": "",
     "publishedAt": "2026-03-04T11:56:42.329Z",
-    "updatedAt": "2026-11-05T11:09:18.810Z",
+    "updatedAt": "2026-12-28T11:50:42.333Z",
     "communityTopicId": null
   },
   {
@@ -16108,10 +16108,10 @@
     "name": "Smart EMS",
     "developerName": "Vincent Boer",
     "developerId": "5dcabcc71c90c866f9366a3f",
-    "version": "1.19.13",
+    "version": "1.28.0",
     "sourceRepository": "",
     "publishedAt": "2026-06-10T20:37:27.098Z",
-    "updatedAt": "2026-11-24T13:55:55.248Z",
+    "updatedAt": "2026-12-28T11:50:42.333Z",
     "communityTopicId": 156015
   },
   {
@@ -16911,10 +16911,10 @@
     "name": "Device Watchdog",
     "developerName": "Richard Dubs",
     "developerId": "6a63505128cddd02f8f07066",
-    "version": "1.9.67",
+    "version": "1.9.68",
     "sourceRepository": "https://github.com/RickD-CH/com.rickd.devicewatchdog",
     "publishedAt": "2026-07-24T11:45:21.817Z",
-    "updatedAt": "2026-12-24T10:38:53.027Z",
+    "updatedAt": "2026-12-28T11:50:42.333Z",
     "communityTopicId": 157537
   },
   {
@@ -17439,10 +17439,10 @@
     "name": "DEFA Power",
     "developerName": "Thomas Torp",
     "developerId": "6a6a390a32b0f6166a4d3fdc",
-    "version": "1.1.12",
-    "sourceRepository": "https://github.com/torp93/homey-defa-power",
+    "version": "1.1.14",
+    "sourceRepository": "https://github.com/thotorp/homey-defa-power",
     "publishedAt": "2026-08-15T12:53:30.495Z",
-    "updatedAt": "2026-12-04T04:31:22.807Z",
+    "updatedAt": "2026-12-28T11:50:42.333Z",
     "communityTopicId": null
   },
   {
@@ -17450,10 +17450,10 @@
     "name": "LINAK Bed",
     "developerName": "Thomas Torp",
     "developerId": "6a6a390a32b0f6166a4d3fdc",
-    "version": "1.0.39",
-    "sourceRepository": "https://github.com/torp93/homey-linak-bed-control",
+    "version": "1.0.42",
+    "sourceRepository": "https://github.com/thotorp/homey-linak-bed-control",
     "publishedAt": "2026-08-15T13:37:31.175Z",
-    "updatedAt": "2026-10-13T10:46:12.223Z",
+    "updatedAt": "2026-12-28T11:50:42.333Z",
     "communityTopicId": null
   },
   {
@@ -17516,10 +17516,10 @@
     "name": "Nest Protect",
     "developerName": "Thomas Torp",
     "developerId": "6a6a390a32b0f6166a4d3fdc",
-    "version": "1.7.0",
-    "sourceRepository": "https://github.com/torp93/homey-nest-protect",
+    "version": "1.7.2",
+    "sourceRepository": "https://github.com/thotorp/homey-nest-protect",
     "publishedAt": "2026-08-16T20:01:35.431Z",
-    "updatedAt": "2026-12-18T09:50:12.205Z",
+    "updatedAt": "2026-12-28T11:50:42.333Z",
     "communityTopicId": null
   },
   {
@@ -17835,10 +17835,10 @@
     "name": "EV Charging France",
     "developerName": "Henri Dominique Rapin",
     "developerId": "6a96972b30ac038fba71a2f2",
-    "version": "1.1.7",
+    "version": "1.1.8",
     "sourceRepository": "",
     "publishedAt": "2026-09-01T11:58:15.218Z",
-    "updatedAt": "2026-12-23T10:24:09.093Z",
+    "updatedAt": "2026-12-28T11:50:42.333Z",
     "communityTopicId": null
   },
   {
@@ -18319,10 +18319,10 @@
     "name": "Wemo",
     "developerName": "Antoine Chaulieu",
     "developerId": "6a8aabbfc6a80eeabce82a73",
-    "version": "0.5.9",
+    "version": "0.6.0",
     "sourceRepository": "",
     "publishedAt": "2026-09-18T15:20:11.997Z",
-    "updatedAt": "2026-11-12T11:28:40.931Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 159683
   },
   {
@@ -18558,13 +18558,13 @@
   },
   {
     "appId": "com.rapinology.littlemonkey",
-    "name": "Ecojoko",
+    "name": "Ecojoko Monitor",
     "developerName": "Henri Dominique Rapin",
     "developerId": "6a96972b30ac038fba71a2f2",
-    "version": "0.4.1",
+    "version": "0.8.0",
     "sourceRepository": "",
     "publishedAt": "2026-09-28T09:56:20.116Z",
-    "updatedAt": "2026-10-27T09:09:00.888Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": null
   },
   {
@@ -18627,10 +18627,10 @@
     "name": "A-OK",
     "developerName": "Thorstein Klingenberg",
     "developerId": "6ab85d5f30dc90a8d6e5146e",
-    "version": "1.1.13",
+    "version": "1.1.15",
     "sourceRepository": "",
     "publishedAt": "2026-09-30T09:49:11.940Z",
-    "updatedAt": "2026-10-06T10:29:51.572Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": null
   },
   {
@@ -18638,10 +18638,10 @@
     "name": "ESPanel",
     "developerName": "Leopold Junkers",
     "developerId": "6abaa70730dc90a8d6e5b566",
-    "version": "1.28.0",
+    "version": "1.36.0",
     "sourceRepository": "",
     "publishedAt": "2026-09-30T09:49:12.856Z",
-    "updatedAt": "2026-12-09T16:58:49.082Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 161065
   },
   {
@@ -18726,10 +18726,10 @@
     "name": "Narwal",
     "developerName": "Idan Bush",
     "developerId": "69a8814aaf832c1e4629fcce",
-    "version": "1.4.8",
+    "version": "1.5.0",
     "sourceRepository": "https://github.com/TheBlackBush/narwal-homey-app",
     "publishedAt": "2026-09-30T17:07:57.799Z",
-    "updatedAt": "2026-12-08T14:39:09.481Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 160061
   },
   {
@@ -18748,10 +18748,10 @@
     "name": "Hikvision NVR & DVR",
     "developerName": "Wisse Koelman",
     "developerId": "6a9e8ad4336db3df05ad62f1",
-    "version": "6.0.3",
+    "version": "6.1.3",
     "sourceRepository": "",
     "publishedAt": "2026-09-30T17:07:58.613Z",
-    "updatedAt": "2026-12-14T19:36:42.628Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": null
   },
   {
@@ -18825,10 +18825,10 @@
     "name": "Duepi Stove Controller",
     "developerName": "com.duepigroup.dpremote",
     "developerId": "6ad9c54f5160e2083c86e192",
-    "version": "1.0.12",
+    "version": "1.0.14",
     "sourceRepository": "",
     "publishedAt": "2026-10-01T10:16:16.471Z",
-    "updatedAt": "2026-12-21T10:51:44.383Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 163441
   },
   {
@@ -18913,10 +18913,10 @@
     "name": "Additional User Statuses",
     "developerName": "Lionel Der Boven",
     "developerId": "6ac154fcbdc7ced970ff943b",
-    "version": "2.3.3",
+    "version": "2.3.4",
     "sourceRepository": "https://github.com/LionelDerBoven/com.additionaluserstatuses.community",
     "publishedAt": "2026-10-05T10:37:11.303Z",
-    "updatedAt": "2026-10-07T10:23:44.583Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": null
   },
   {
@@ -19507,10 +19507,10 @@
     "name": "WebPanel",
     "developerName": "Leopold Junkers",
     "developerId": "6abaa70730dc90a8d6e5b566",
-    "version": "1.28.0",
+    "version": "2.8.0",
     "sourceRepository": "",
     "publishedAt": "2026-10-21T16:13:45.803Z",
-    "updatedAt": "2026-12-09T16:58:49.082Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 161151
   },
   {
@@ -19958,10 +19958,10 @@
     "name": "House Guard",
     "developerName": "NorthGuard Labs",
     "developerId": "6ac6a04c46da7c02088b1e66",
-    "version": "1.0.2",
+    "version": "1.0.8",
     "sourceRepository": "",
     "publishedAt": "2026-11-06T18:37:37.571Z",
-    "updatedAt": "2026-12-09T16:58:49.082Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": null
   },
   {
@@ -20035,10 +20035,10 @@
     "name": "Fuel Prices",
     "developerName": "JdeB Web Solutions",
     "developerId": "6aecf65372573f07ae70a60c",
-    "version": "1.2.3",
+    "version": "1.2.4",
     "sourceRepository": "",
     "publishedAt": "2026-11-09T23:53:45.021Z",
-    "updatedAt": "2026-12-08T14:39:09.481Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": null
   },
   {
@@ -20541,10 +20541,10 @@
     "name": "Anker SOLIX Power Stations",
     "developerName": "Michel Helsdingen",
     "developerId": "691dbb7766abe4254748a809",
-    "version": "0.5.1",
+    "version": "0.7.0",
     "sourceRepository": "",
     "publishedAt": "2026-12-07T13:47:34.591Z",
-    "updatedAt": "2026-12-07T13:47:34.591Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": null
   },
   {
@@ -20563,10 +20563,10 @@
     "name": "Ziggo Next",
     "developerName": "Koos Slachter",
     "developerId": "6af6d92f0f89e422d5f56fe0",
-    "version": "0.0.41",
+    "version": "0.0.42",
     "sourceRepository": "https://github.com/kosl423/homey-ziggo-next",
     "publishedAt": "2026-12-07T13:47:36.229Z",
-    "updatedAt": "2026-12-23T10:24:09.093Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 160299
   },
   {
@@ -20596,10 +20596,10 @@
     "name": "Zendure Classic",
     "developerName": "Lars Andresen",
     "developerId": "6ac0acc5bdc7ced970ff7032",
-    "version": "2.0.2",
+    "version": "2.0.4",
     "sourceRepository": "",
     "publishedAt": "2026-12-08T04:41:57.832Z",
-    "updatedAt": "2026-12-08T14:39:09.481Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 160523
   },
   {
@@ -20629,10 +20629,10 @@
     "name": "GardenWise",
     "developerName": "Roy PEDRINIS",
     "developerId": "6adbcbe447d7399db6cc41b2",
-    "version": "2.2.0",
+    "version": "2.3.1",
     "sourceRepository": "",
     "publishedAt": "2026-12-09T16:58:24.724Z",
-    "updatedAt": "2026-12-23T10:24:09.093Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 162439
   },
   {
@@ -20816,10 +20816,10 @@
     "name": "TomTom Traffic & Travel Time",
     "developerName": "Bretislav Kubesa",
     "developerId": "65aea98ae366acd9f08cc0f1",
-    "version": "1.0.8",
+    "version": "1.0.10",
     "sourceRepository": "https://github.com/shaarkys/com.tomtom.traffic.com",
     "publishedAt": "2026-12-15T17:22:29.203Z",
-    "updatedAt": "2026-12-15T17:22:29.203Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 162380
   },
   {
@@ -21080,10 +21080,10 @@
     "name": "ekey bionyx",
     "developerName": "Paul Persoon-van Klooster",
     "developerId": "6b0a74dd7a55d7d559961310",
-    "version": "1.2.0",
+    "version": "1.2.14",
     "sourceRepository": "https://github.com/XeNoN6211/homey-ekey-bionyx",
     "publishedAt": "2026-12-17T17:24:18.783Z",
-    "updatedAt": "2026-12-17T17:24:18.783Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 163191
   },
   {
@@ -21146,10 +21146,10 @@
     "name": "Expressive Home",
     "developerName": "Dimitri Terlouw",
     "developerId": "6aad7a9330dc90a8d6e216b0",
-    "version": "1.7.0",
+    "version": "1.8.2",
     "sourceRepository": "https://github.com/DIMENTS/expressive-home",
     "publishedAt": "2026-12-21T10:51:07.036Z",
-    "updatedAt": "2026-12-21T10:51:07.036Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": null
   },
   {
@@ -21234,10 +21234,10 @@
     "name": "Pixel Curtain",
     "developerName": "Sverre Rakkenes",
     "developerId": "6b15d0fe7a55d7d5599961e7",
-    "version": "1.1.2",
+    "version": "1.1.3",
     "sourceRepository": "",
     "publishedAt": "2026-12-21T20:30:53.623Z",
-    "updatedAt": "2026-12-21T20:30:53.623Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 163165
   },
   {
@@ -21432,10 +21432,10 @@
     "name": "PerfectDraft",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "1.2.6",
+    "version": "1.2.10",
     "sourceRepository": "",
     "publishedAt": "2026-12-24T11:04:21.756Z",
-    "updatedAt": "2026-12-24T11:04:21.756Z",
+    "updatedAt": "2026-12-28T11:50:42.334Z",
     "communityTopicId": 163429
   },
   {
@@ -21492,5 +21492,115 @@
     "publishedAt": "2026-12-27T10:29:10.599Z",
     "updatedAt": "2026-12-27T10:29:10.599Z",
     "communityTopicId": 149281
+  },
+  {
+    "appId": "com.github.magpern.sats",
+    "name": "SATS (unofficial)",
+    "developerName": "Pernemark Magnus",
+    "developerId": "6b09f2c27a55d7d55995e593",
+    "version": "1.0.3",
+    "sourceRepository": "https://github.com/magpern/homey-sats",
+    "publishedAt": "2026-12-28T11:49:54.245Z",
+    "updatedAt": "2026-12-28T11:49:54.245Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.thomassidor.jsondevice",
+    "name": "JSON Device",
+    "developerName": "Thomas R. Sidor",
+    "developerId": "6a7cc169c6a80eeabce1bb26",
+    "version": "1.0.1",
+    "sourceRepository": "https://github.com/thomassidor/homey-json-device",
+    "publishedAt": "2026-12-28T11:49:55.035Z",
+    "updatedAt": "2026-12-28T11:49:55.035Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "nl.zlimm.streborn",
+    "name": "ST-Reborn Controller",
+    "developerName": "Zlimm Domotica",
+    "developerId": "6b26f31b104bfcbf430e3660",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-28T11:49:55.451Z",
+    "updatedAt": "2026-12-28T11:49:55.451Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.vandecraats.gira-iot",
+    "name": "Gira",
+    "developerName": "Enrico van de Craats",
+    "developerId": "6b131e107a55d7d559988ed3",
+    "version": "1.2.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-28T11:49:55.845Z",
+    "updatedAt": "2026-12-28T11:49:55.845Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.shixcam",
+    "name": "365Cam",
+    "developerName": "Sven Serlier",
+    "developerId": "68e268c515677f0f51ffe6f4",
+    "version": "1.0.2",
+    "sourceRepository": "https://github.com/smarthomesven/homey-365cam",
+    "publishedAt": "2026-12-28T11:49:56.309Z",
+    "updatedAt": "2026-12-28T11:49:56.309Z",
+    "communityTopicId": 163426
+  },
+  {
+    "appId": "nl.chris.toestelkenner",
+    "name": "Appliance Learner",
+    "developerName": "Chris sesier",
+    "developerId": "6b169fba7a55d7d55999a23b",
+    "version": "1.0.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-28T11:49:56.309Z",
+    "updatedAt": "2026-12-28T11:49:56.309Z",
+    "communityTopicId": 163192
+  },
+  {
+    "appId": "dev.charlesderidder.partyquiz",
+    "name": "Party Quiz",
+    "developerName": "Charles de Ridder",
+    "developerId": "6afe29f40e42e0aad4b0d7be",
+    "version": "1.0.3",
+    "sourceRepository": "https://github.com/charlesderidder/party-quiz",
+    "publishedAt": "2026-12-28T11:49:56.309Z",
+    "updatedAt": "2026-12-28T11:49:56.309Z",
+    "communityTopicId": 163413
+  },
+  {
+    "appId": "nl.zlimm.uhoo",
+    "name": "uHoo",
+    "developerName": "Zlimm Domotica",
+    "developerId": "6b26f31b104bfcbf430e3660",
+    "version": "1.0.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-28T11:49:56.309Z",
+    "updatedAt": "2026-12-28T11:49:56.309Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.todoit.affaldskalender",
+    "name": "Affaldskalender",
+    "developerName": "Todo-IT ApS",
+    "developerId": "6acc00800e6efde6c19a97b0",
+    "version": "1.6.3",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-28T11:49:56.776Z",
+    "updatedAt": "2026-12-28T11:49:56.776Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.thomassidor.panelkeeper",
+    "name": "Panelkeeper",
+    "developerName": "Thomas R. Sidor",
+    "developerId": "6a7cc169c6a80eeabce1bb26",
+    "version": "0.4.0",
+    "sourceRepository": "https://github.com/thomassidor/panelkeeper",
+    "publishedAt": "2026-12-28T11:49:57.240Z",
+    "updatedAt": "2026-12-28T11:49:57.240Z",
+    "communityTopicId": null
   }
 ]
