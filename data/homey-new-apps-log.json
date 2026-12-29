@@ -1234,5 +1234,53 @@
     "updatedAt": "2026-12-29T00:20:17.104Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-29T00:20:17.103Z"
+  },
+  {
+    "appId": "com.rapinology.hsecheresse",
+    "name": "Water Restrictions France",
+    "developerName": "Henri Dominique Rapin",
+    "developerId": "6a96972b30ac038fba71a2f2",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-29T11:17:26.318Z",
+    "updatedAt": "2026-12-29T11:17:26.318Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-29T11:17:26.318Z"
+  },
+  {
+    "appId": "com.rapinology.hradioactivite",
+    "name": "Radioactivity Germany & France",
+    "developerName": "Henri Dominique Rapin",
+    "developerId": "6a96972b30ac038fba71a2f2",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-29T11:17:26.862Z",
+    "updatedAt": "2026-12-29T11:17:26.862Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-29T11:17:26.318Z"
+  },
+  {
+    "appId": "com.lolpold.vibepanel",
+    "name": "KioskPanel",
+    "developerName": "Leopold Junkers",
+    "developerId": "6abaa70730dc90a8d6e5b566",
+    "version": "1.4.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-29T11:17:27.864Z",
+    "updatedAt": "2026-12-29T11:17:27.864Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-29T11:17:26.318Z"
+  },
+  {
+    "appId": "in.semar.bosch-homecom",
+    "name": "Bosch HomeCom",
+    "developerName": "Sergey Margaritov",
+    "developerId": "6b1c28a1dd60bb9ef8cf4ad7",
+    "version": "0.4.3",
+    "sourceRepository": "https://github.com/attenzione/homey-bosch-homecom",
+    "publishedAt": "2026-12-29T11:17:28.197Z",
+    "updatedAt": "2026-12-29T11:17:28.197Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-29T11:17:26.318Z"
   }
 ]
