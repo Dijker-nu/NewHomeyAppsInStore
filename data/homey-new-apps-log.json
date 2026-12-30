@@ -1282,5 +1282,101 @@
     "updatedAt": "2026-12-29T11:17:28.197Z",
     "communityTopicId": null,
     "discoveredAt": "2026-12-29T11:17:26.318Z"
+  },
+  {
+    "appId": "com.andresensoft.signoflife",
+    "name": "Sign of Life",
+    "developerName": "Lars Andresen",
+    "developerId": "6ac0acc5bdc7ced970ff7032",
+    "version": "0.5.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-30T10:55:21.609Z",
+    "updatedAt": "2026-12-30T10:55:21.609Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-30T10:55:21.608Z"
+  },
+  {
+    "appId": "in.semar.hisense-ayla",
+    "name": "Hisense Air Conditioner",
+    "developerName": "Sergey Margaritov",
+    "developerId": "6b1c28a1dd60bb9ef8cf4ad7",
+    "version": "0.3.0",
+    "sourceRepository": "https://github.com/attenzione/homey-hisense-ayla",
+    "publishedAt": "2026-12-30T10:55:22.657Z",
+    "updatedAt": "2026-12-30T10:55:22.657Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-30T10:55:21.608Z"
+  },
+  {
+    "appId": "fr.ptiyannou.diovolets",
+    "name": "DiO Shutters",
+    "developerName": "yann baillet",
+    "developerId": "6a908e1930ac038fba703a1d",
+    "version": "0.9.6",
+    "sourceRepository": "https://github.com/ptiyannou/homey-dio-volets",
+    "publishedAt": "2026-12-30T10:55:23.119Z",
+    "updatedAt": "2026-12-30T10:55:23.119Z",
+    "communityTopicId": 163554,
+    "discoveredAt": "2026-12-30T10:55:21.608Z"
+  },
+  {
+    "appId": "io.github.volfieldd.csnet",
+    "name": "CSNet Home",
+    "developerName": "Sébastien Wojcicki",
+    "developerId": "6b2417a4104bfcbf430d719b",
+    "version": "0.2.1",
+    "sourceRepository": "https://github.com/Volfieldd/homey-csnet",
+    "publishedAt": "2026-12-30T10:55:23.119Z",
+    "updatedAt": "2026-12-30T10:55:23.119Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-30T10:55:21.608Z"
+  },
+  {
+    "appId": "com.roypedrinis.lightwise",
+    "name": "LightWise",
+    "developerName": "Roy PEDRINIS",
+    "developerId": "6adbcbe447d7399db6cc41b2",
+    "version": "2.1.1",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-30T10:55:25.226Z",
+    "updatedAt": "2026-12-30T10:55:25.226Z",
+    "communityTopicId": 162440,
+    "discoveredAt": "2026-12-30T10:55:21.608Z"
+  },
+  {
+    "appId": "com.dezware.valux",
+    "name": "ValuX",
+    "developerName": "dez ware",
+    "developerId": "6a5240abce38f245588dd30d",
+    "version": "0.4.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-30T10:55:25.226Z",
+    "updatedAt": "2026-12-30T10:55:25.226Z",
+    "communityTopicId": 163566,
+    "discoveredAt": "2026-12-30T10:55:21.608Z"
+  },
+  {
+    "appId": "nl.dartoum.atmico",
+    "name": "Atmico",
+    "developerName": "David Artoumian",
+    "developerId": "6b2a469c104bfcbf4310a5f7",
+    "version": "1.0.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-30T10:55:25.226Z",
+    "updatedAt": "2026-12-30T10:55:25.226Z",
+    "communityTopicId": null,
+    "discoveredAt": "2026-12-30T10:55:21.608Z"
+  },
+  {
+    "appId": "be.epson",
+    "name": "Epson",
+    "developerName": "Danny van Soerland",
+    "developerId": "69cc140b699c29709ca3a1dc",
+    "version": "1.1.4",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-30T10:55:27.805Z",
+    "updatedAt": "2026-12-30T10:55:27.805Z",
+    "communityTopicId": 163663,
+    "discoveredAt": "2026-12-30T10:55:21.608Z"
   }
 ]

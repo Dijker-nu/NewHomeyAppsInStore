@@ -6,12 +6,6 @@
     "forumUsername": null
   },
   {
-    "developerId": "6b1e0c73b7eda7879d0c6069",
-    "developerName": "3735943886",
-    "forumUserID": null,
-    "forumUsername": null
-  },
-  {
     "developerId": "683ca2f005693ceb74af0a22",
     "developerName": "Abe Haverkamp",
     "forumUserID": 33362,
@@ -1004,6 +998,12 @@
   {
     "developerId": "6a6709d932b0f6166a4ad529",
     "developerName": "Dave Rutten",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
+    "developerId": "6b2a469c104bfcbf4310a5f7",
+    "developerName": "David Artoumian",
     "forumUserID": null,
     "forumUsername": null
   },
@@ -2104,6 +2104,12 @@
     "developerName": "Ignaece Bliekendaal",
     "forumUserID": 64138,
     "forumUsername": "5nugg3r"
+  },
+  {
+    "developerId": "6b1e0c73b7eda7879d0c6069",
+    "developerName": "ildevice",
+    "forumUserID": null,
+    "forumUsername": null
   },
   {
     "developerId": "5dcabca21c90c866f93667fd",
@@ -5018,6 +5024,12 @@
   {
     "developerId": "6adf352747d7399db6cd7794",
     "developerName": "Sébastien Castermans",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
+    "developerId": "6b2417a4104bfcbf430d719b",
+    "developerName": "Sébastien Wojcicki",
     "forumUserID": null,
     "forumUsername": null
   },
