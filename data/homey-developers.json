@@ -1896,6 +1896,12 @@
     "forumUsername": null
   },
   {
+    "developerId": "6a67868f32b0f6166a4ae9f5",
+    "developerName": "Grant Lutz",
+    "forumUserID": 27977,
+    "forumUsername": "Grant_Lutz"
+  },
+  {
     "developerId": "5f2d6284bfcb366fa3a5e3d9",
     "developerName": "Greenely AB",
     "forumUserID": null,
@@ -2374,6 +2380,12 @@
     "developerName": "Jeroen van den Boogaart",
     "forumUserID": null,
     "forumUsername": null
+  },
+  {
+    "developerId": "6aff1b710e42e0aad4b2b753",
+    "developerName": "Jeroen Van den heuvel",
+    "forumUserID": 36758,
+    "forumUsername": "Heuvel89"
   },
   {
     "developerId": "68ffa8313c9d7a64051f0773",
@@ -4470,6 +4482,12 @@
     "forumUsername": "anne"
   },
   {
+    "developerId": "6b1557307a55d7d5599947e6",
+    "developerName": "Rasmus Slot",
+    "forumUserID": null,
+    "forumUsername": null
+  },
+  {
     "developerId": "69dd54e4fb6dd7068a78aa1c",
     "developerName": "Rastislav Hubočan",
     "forumUserID": null,
@@ -5818,6 +5836,12 @@
     "developerName": "Twinkly S.R.L",
     "forumUserID": 6852,
     "forumUsername": "Shakesbeard"
+  },
+  {
+    "developerId": "6b354af77bc0194583524632",
+    "developerName": "Twitch App Developers",
+    "forumUserID": 37149,
+    "forumUsername": "Waldo"
   },
   {
     "developerId": "64b8315ff6eb876fdf74d744",

@@ -3865,10 +3865,10 @@
     "name": "Temperature manager",
     "developerName": "Michael Medin",
     "developerId": "5dcabcad1c90c866f93668c2",
-    "version": "2.0.1",
+    "version": "2.0.2",
     "sourceRepository": "https://github.com/mickem/medin.name.temperature",
     "publishedAt": "2019-12-08T19:26:23.588Z",
-    "updatedAt": "2026-12-18T09:50:12.202Z",
+    "updatedAt": "2026-12-31T11:15:24.160Z",
     "communityTopicId": null
   },
   {
@@ -3931,10 +3931,10 @@
     "name": "Flic",
     "developerName": "Gerard Ricart",
     "developerId": "5dcabc8f1c90c866f9366748",
-    "version": "2.0.3",
+    "version": "3.0.0",
     "sourceRepository": "https://github.com/XattSPT/io.flic",
     "publishedAt": "2020-01-02T18:22:13.174Z",
-    "updatedAt": "2026-11-23T13:09:23.569Z",
+    "updatedAt": "2026-12-31T11:15:24.160Z",
     "communityTopicId": null
   },
   {
@@ -4349,10 +4349,10 @@
     "name": "IcalCalendar",
     "developerName": "Rune Moskvil Lyngås",
     "developerId": "5ed7b0396d2bd86d07c27b5f",
-    "version": "3.5.1",
+    "version": "3.5.2",
     "sourceRepository": "https://github.com/runely/calendar-homey",
     "publishedAt": "2020-06-03T14:55:36.857Z",
-    "updatedAt": "2026-12-25T10:47:14.857Z",
+    "updatedAt": "2026-12-31T11:15:24.161Z",
     "communityTopicId": 80708
   },
   {
@@ -7132,10 +7132,10 @@
     "name": "Weather by Open-Meteo",
     "developerName": "Julian Suhl",
     "developerId": "62e19de0ebd702b07d549c9b",
-    "version": "2.0.10",
+    "version": "2.0.12",
     "sourceRepository": "https://github.com/spkesDE/com.spkes.openMeteo",
     "publishedAt": "2023-02-28T17:59:58.901Z",
-    "updatedAt": "2026-08-20T14:37:15.996Z",
+    "updatedAt": "2026-12-31T11:15:24.161Z",
     "communityTopicId": 76977
   },
   {
@@ -8111,10 +8111,10 @@
     "name": "Third Reality",
     "developerName": "ThirdReality Inc.",
     "developerId": "653a37bc00b0a0bcb1ff2261",
-    "version": "1.0.32",
+    "version": "1.0.34",
     "sourceRepository": "",
     "publishedAt": "2023-10-26T09:56:12.704Z",
-    "updatedAt": "2026-11-24T13:55:55.247Z",
+    "updatedAt": "2026-12-31T11:15:24.161Z",
     "communityTopicId": null
   },
   {
@@ -9363,12 +9363,12 @@
   {
     "appId": "tv.waldoandfriends.twitch",
     "name": "Twitch",
-    "developerName": "Wouter Janson-Korhorn",
-    "developerId": "666f3b42c783db54ae2276df",
+    "developerName": "Twitch App Developers",
+    "developerId": "6b354af77bc0194583524632",
     "version": "1.2.0",
     "sourceRepository": "",
     "publishedAt": "2024-06-17T07:29:25.049Z",
-    "updatedAt": "2024-12-01T15:14:35.707Z",
+    "updatedAt": "2026-12-31T11:15:24.161Z",
     "communityTopicId": 111687
   },
   {
@@ -10168,10 +10168,10 @@
     "name": "Midea",
     "developerName": "Marc Teutelink",
     "developerId": "673d011a065f03b3ce38f5a5",
-    "version": "1.0.19",
+    "version": "2.2.1",
     "sourceRepository": "",
     "publishedAt": "2024-11-21T14:58:31.607Z",
-    "updatedAt": "2026-11-23T13:09:23.570Z",
+    "updatedAt": "2026-12-31T11:15:24.161Z",
     "communityTopicId": 121036
   },
   {
@@ -10201,10 +10201,10 @@
     "name": "Power Price",
     "developerName": "Robbert Vis",
     "developerId": "61649628f46a45e2e329b449",
-    "version": "2.2.6",
+    "version": "2.3.0",
     "sourceRepository": "https://github.com/RobbertV/com.device-usage-calculator",
     "publishedAt": "2024-11-25T11:18:17.683Z",
-    "updatedAt": "2026-12-22T10:28:41.336Z",
+    "updatedAt": "2026-12-31T11:15:24.161Z",
     "communityTopicId": 121589
   },
   {
@@ -11323,10 +11323,10 @@
     "name": "Zendure Local",
     "developerName": "Zendure community development",
     "developerId": "6af23d28f2a6dec528d6f073",
-    "version": "1.1.2",
+    "version": "1.2.0",
     "sourceRepository": "https://github.com/Erwin226/com.tweakers.zendure",
     "publishedAt": "2025-08-02T19:23:11.721Z",
-    "updatedAt": "2026-12-24T10:38:53.027Z",
+    "updatedAt": "2026-12-31T11:15:24.161Z",
     "communityTopicId": 163978
   },
   {
@@ -12346,10 +12346,10 @@
     "name": "PELS Energy Manager",
     "developerName": "Ole Markus With",
     "developerId": "693170e166abe425474ef471",
-    "version": "3.64.4",
+    "version": "3.65.5",
     "sourceRepository": "https://github.com/olemarkus/com.barelysufficient.pels",
     "publishedAt": "2025-12-04T11:30:41.051Z",
-    "updatedAt": "2026-12-29T11:18:14.892Z",
+    "updatedAt": "2026-12-31T11:15:24.161Z",
     "communityTopicId": 147496
   },
   {
@@ -13655,10 +13655,10 @@
     "name": "Hoymiles Wi-Fi Solar Panel",
     "developerName": "Gabriel Pedrosa Machado",
     "developerId": "69782a0e6b884a38a96c58e6",
-    "version": "1.1.40",
+    "version": "1.2.2",
     "sourceRepository": "https://github.com/gpmachado/gpm.hoymiles.solarpanel",
     "publishedAt": "2026-02-22T16:59:55.855Z",
-    "updatedAt": "2026-12-25T10:47:14.859Z",
+    "updatedAt": "2026-12-31T11:15:24.161Z",
     "communityTopicId": 158383
   },
   {
@@ -13842,10 +13842,10 @@
     "name": "Deye Inverter (Local)",
     "developerName": "Gabriel Pedrosa Machado",
     "developerId": "69782a0e6b884a38a96c58e6",
-    "version": "1.4.25",
+    "version": "1.4.26",
     "sourceRepository": "https://github.com/gpmachado/gpm.deye.solarpanel.tcp",
     "publishedAt": "2026-02-28T00:42:21.913Z",
-    "updatedAt": "2026-12-25T10:47:14.859Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 158384
   },
   {
@@ -13963,10 +13963,10 @@
     "name": "Anker Solix",
     "developerName": "Til Wegener",
     "developerId": "69a70aefaf832c1e4629ab8a",
-    "version": "0.8.0",
+    "version": "0.9.0",
     "sourceRepository": "https://github.com/tilwegener/de.tilwegener.ankersolix",
     "publishedAt": "2026-03-03T17:13:44.517Z",
-    "updatedAt": "2026-12-18T09:50:12.204Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": null
   },
   {
@@ -14392,10 +14392,10 @@
     "name": "Linked Switches",
     "developerName": "Gabriel Pedrosa Machado",
     "developerId": "69782a0e6b884a38a96c58e6",
-    "version": "1.1.10",
+    "version": "1.1.13",
     "sourceRepository": "https://github.com/gpmachado/gpm.linked.switches",
     "publishedAt": "2026-03-22T03:23:56.149Z",
-    "updatedAt": "2026-12-17T10:03:25.821Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 158431
   },
   {
@@ -14887,10 +14887,10 @@
     "name": "Arr Video Suite",
     "developerName": "Jurjen Ladenius",
     "developerId": "69de17d9fb6dd7068a78f4bd",
-    "version": "1.0.16",
+    "version": "1.0.17",
     "sourceRepository": "https://github.com/jurjen74/homey-arr",
     "publishedAt": "2026-04-14T10:32:57.228Z",
-    "updatedAt": "2026-11-18T11:55:18.098Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 153760
   },
   {
@@ -14964,10 +14964,10 @@
     "name": "Tautulli",
     "developerName": "Jurjen Ladenius",
     "developerId": "69de17d9fb6dd7068a78f4bd",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "sourceRepository": "https://github.com/jurjen74/homey-tautuli",
     "publishedAt": "2026-04-16T11:44:14.309Z",
-    "updatedAt": "2026-04-16T14:47:30.352Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 153854
   },
   {
@@ -15481,10 +15481,10 @@
     "name": "SABnzbd",
     "developerName": "Jurjen Ladenius",
     "developerId": "69de17d9fb6dd7068a78f4bd",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "sourceRepository": "https://github.com/jurjen74/homey-sabnzbd",
     "publishedAt": "2026-05-09T15:19:21.954Z",
-    "updatedAt": "2026-05-26T06:39:49.853Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 154696
   },
   {
@@ -15657,10 +15657,10 @@
     "name": "Komga",
     "developerName": "Jurjen Ladenius",
     "developerId": "69de17d9fb6dd7068a78f4bd",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "sourceRepository": "https://github.com/jurjen74/homey-komga",
     "publishedAt": "2026-05-17T11:29:50.712Z",
-    "updatedAt": "2026-05-19T09:25:06.765Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 154996
   },
   {
@@ -15943,11 +15943,11 @@
     "name": "MCP AI Bridge",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "6.3.57",
+    "version": "6.3.62",
     "sourceRepository": "",
     "publishedAt": "2026-05-26T17:17:27.891Z",
-    "updatedAt": "2026-12-20T09:32:44.636Z",
-    "communityTopicId": null
+    "updatedAt": "2026-12-31T11:15:24.162Z",
+    "communityTopicId": 155930
   },
   {
     "appId": "nl.dypodex.profile-ac",
@@ -16053,10 +16053,10 @@
     "name": "Immich",
     "developerName": "Jurjen Ladenius",
     "developerId": "69de17d9fb6dd7068a78f4bd",
-    "version": "1.0.16",
+    "version": "1.0.17",
     "sourceRepository": "https://github.com/jurjen74/homey-immich",
     "publishedAt": "2026-06-04T16:07:19.905Z",
-    "updatedAt": "2026-10-29T10:09:55.959Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 156351
   },
   {
@@ -16064,10 +16064,10 @@
     "name": "Ajax Security System",
     "developerName": "Mike Taselaar",
     "developerId": "6984f3387f99f35171239712",
-    "version": "1.0.763",
+    "version": "1.0.789",
     "sourceRepository": "",
     "publishedAt": "2026-06-05T15:50:23.864Z",
-    "updatedAt": "2026-11-24T13:55:55.248Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 156098
   },
   {
@@ -16537,10 +16537,10 @@
     "name": "evcc",
     "developerName": "Ridvan Ermis",
     "developerId": "6a4e4cc706caaec2005e17ba",
-    "version": "1.2.1",
+    "version": "1.3.2",
     "sourceRepository": "https://github.com/rdvnit/com.evcc.io",
     "publishedAt": "2026-07-08T13:16:13.928Z",
-    "updatedAt": "2026-10-01T10:16:38.722Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": null
   },
   {
@@ -16757,10 +16757,10 @@
     "name": "Nibe Live",
     "developerName": "Love Thyresson",
     "developerId": "67718e3ee5ac96c52a6ba4e0",
-    "version": "1.6.1",
+    "version": "1.6.3",
     "sourceRepository": "https://github.com/lovethyresson/com.nibe.local",
     "publishedAt": "2026-07-18T17:56:52.713Z",
-    "updatedAt": "2026-12-23T10:24:09.093Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 157330
   },
   {
@@ -16911,10 +16911,10 @@
     "name": "Device Watchdog",
     "developerName": "Richard Dubs",
     "developerId": "6a63505128cddd02f8f07066",
-    "version": "1.9.68",
+    "version": "1.9.69",
     "sourceRepository": "https://github.com/RickD-CH/com.rickd.devicewatchdog",
     "publishedAt": "2026-07-24T11:45:21.817Z",
-    "updatedAt": "2026-12-28T11:50:42.333Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 157537
   },
   {
@@ -17461,10 +17461,10 @@
     "name": "Withings Sleep",
     "developerName": "Thomas Torp",
     "developerId": "6a6a390a32b0f6166a4d3fdc",
-    "version": "1.7.12",
-    "sourceRepository": "https://github.com/torp93/homey-withings-sleep",
+    "version": "1.8.11",
+    "sourceRepository": "https://github.com/thotorp/homey-withings-sleep",
     "publishedAt": "2026-08-15T14:23:15.266Z",
-    "updatedAt": "2026-09-25T16:13:24.009Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": null
   },
   {
@@ -17703,10 +17703,10 @@
     "name": "iDiamant",
     "developerName": "ATX Groupe",
     "developerId": "6a8e12e83bdd81c33f8d4766",
-    "version": "1.3.31",
+    "version": "1.3.32",
     "sourceRepository": "",
     "publishedAt": "2026-08-25T22:04:48.036Z",
-    "updatedAt": "2026-12-24T10:38:53.027Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 159166
   },
   {
@@ -19023,10 +19023,10 @@
     "name": "Swiss Dynamic Tariff & EMS",
     "developerName": "Richard Dubs",
     "developerId": "6a63505128cddd02f8f07066",
-    "version": "0.9.3",
+    "version": "0.9.6",
     "sourceRepository": "https://github.com/RickD-CH/com.rickd.dynamictariffch",
     "publishedAt": "2026-10-07T10:23:22.363Z",
-    "updatedAt": "2026-12-24T10:38:53.028Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 160031
   },
   {
@@ -19232,10 +19232,10 @@
     "name": "PV Forecast",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "2.10.13",
+    "version": "2.11.5",
     "sourceRepository": "",
     "publishedAt": "2026-10-14T16:05:13.081Z",
-    "updatedAt": "2026-12-23T10:24:09.093Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": 160366
   },
   {
@@ -20090,10 +20090,10 @@
     "name": "Tiledash",
     "developerName": "Wim Haanstra",
     "developerId": "65948967e707314c73d9c155",
-    "version": "1.2.0",
+    "version": "1.5.0",
     "sourceRepository": "",
     "publishedAt": "2026-11-11T18:57:11.815Z",
-    "updatedAt": "2026-12-18T09:50:12.205Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": null
   },
   {
@@ -20156,10 +20156,10 @@
     "name": "Celebration Countdown",
     "developerName": "Simon Salvin",
     "developerId": "6acd2e5bbdc8421d78c61bff",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "sourceRepository": "",
     "publishedAt": "2026-11-13T18:52:34.721Z",
-    "updatedAt": "2026-12-04T04:31:22.808Z",
+    "updatedAt": "2026-12-31T11:15:24.162Z",
     "communityTopicId": null
   },
   {
@@ -20178,10 +20178,10 @@
     "name": "La Marzocco",
     "developerName": "Unscripted",
     "developerId": "6af20bfbf2a6dec528cc5925",
-    "version": "0.5.29",
+    "version": "0.5.30",
     "sourceRepository": "",
     "publishedAt": "2026-11-13T18:52:35.763Z",
-    "updatedAt": "2026-11-25T13:10:44.586Z",
+    "updatedAt": "2026-12-31T11:15:24.163Z",
     "communityTopicId": null
   },
   {
@@ -20255,10 +20255,10 @@
     "name": "Frameo",
     "developerName": "Vincent Roué",
     "developerId": "69c6883d699c29709ca09066",
-    "version": "0.14.1",
+    "version": "0.19.0",
     "sourceRepository": "https://github.com/vincent-roue/com.roue.frameo/tree/v0.14.1",
     "publishedAt": "2026-11-16T19:56:10.997Z",
-    "updatedAt": "2026-11-16T19:56:10.997Z",
+    "updatedAt": "2026-12-31T11:15:24.163Z",
     "communityTopicId": 161844
   },
   {
@@ -20618,10 +20618,10 @@
     "name": "ShadeWise",
     "developerName": "Roy PEDRINIS",
     "developerId": "6adbcbe447d7399db6cc41b2",
-    "version": "2.5.0",
+    "version": "2.8.0",
     "sourceRepository": "",
     "publishedAt": "2026-12-09T16:58:24.724Z",
-    "updatedAt": "2026-12-30T10:56:12.131Z",
+    "updatedAt": "2026-12-31T11:15:24.163Z",
     "communityTopicId": 162169
   },
   {
@@ -20717,10 +20717,10 @@
     "name": "Toyota",
     "developerName": "Paul Persoon-van Klooster",
     "developerId": "6b0a74dd7a55d7d559961310",
-    "version": "1.9.4",
+    "version": "1.9.5",
     "sourceRepository": "https://github.com/XeNoN6211/com.toyota",
     "publishedAt": "2026-12-14T19:36:16.741Z",
-    "updatedAt": "2026-12-24T10:38:53.028Z",
+    "updatedAt": "2026-12-31T11:15:24.163Z",
     "communityTopicId": 162841
   },
   {
@@ -20805,10 +20805,10 @@
     "name": "Aiper",
     "developerName": "Roy PEDRINIS",
     "developerId": "6adbcbe447d7399db6cc41b2",
-    "version": "1.2.1",
+    "version": "1.3.2",
     "sourceRepository": "https://github.com/Woodman6923/com.roypedrinis.aiper",
     "publishedAt": "2026-12-15T17:22:29.203Z",
-    "updatedAt": "2026-12-23T10:24:09.093Z",
+    "updatedAt": "2026-12-31T11:15:24.163Z",
     "communityTopicId": 163046
   },
   {
@@ -21666,8 +21666,8 @@
     "version": "0.5.1",
     "sourceRepository": "",
     "publishedAt": "2026-12-30T10:55:21.609Z",
-    "updatedAt": "2026-12-30T10:55:21.609Z",
-    "communityTopicId": null
+    "updatedAt": "2026-12-31T11:15:24.163Z",
+    "communityTopicId": 164267
   },
   {
     "appId": "in.semar.hisense-ayla",
@@ -21729,10 +21729,10 @@
     "name": "Atmico",
     "developerName": "David Artoumian",
     "developerId": "6b2a469c104bfcbf4310a5f7",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "sourceRepository": "",
     "publishedAt": "2026-12-30T10:55:25.226Z",
-    "updatedAt": "2026-12-30T10:55:25.226Z",
+    "updatedAt": "2026-12-31T11:15:24.163Z",
     "communityTopicId": null
   },
   {
@@ -21745,5 +21745,137 @@
     "publishedAt": "2026-12-30T10:55:27.805Z",
     "updatedAt": "2026-12-30T10:55:27.805Z",
     "communityTopicId": 163663
+  },
+  {
+    "appId": "com.rapinology.hpollens",
+    "name": "Pollen Europe",
+    "developerName": "Henri Dominique Rapin",
+    "developerId": "6a96972b30ac038fba71a2f2",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-31T11:14:32.756Z",
+    "updatedAt": "2026-12-31T11:14:32.756Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.rapinology.hmer",
+    "name": "Sea and Tides",
+    "developerName": "Henri Dominique Rapin",
+    "developerId": "6a96972b30ac038fba71a2f2",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-31T11:14:33.598Z",
+    "updatedAt": "2026-12-31T11:14:33.598Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.rapinology.hrobinet",
+    "name": "Tap Water France",
+    "developerName": "Henri Dominique Rapin",
+    "developerId": "6a96972b30ac038fba71a2f2",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-31T11:14:34.039Z",
+    "updatedAt": "2026-12-31T11:14:34.039Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.rapinology.hepidemies",
+    "name": "Epidemic Watch Germany & France",
+    "developerName": "Henri Dominique Rapin",
+    "developerId": "6a96972b30ac038fba71a2f2",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-31T11:14:34.484Z",
+    "updatedAt": "2026-12-31T11:14:34.484Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.rasmusslot.teslamate",
+    "name": "TeslaMate",
+    "developerName": "Rasmus Slot",
+    "developerId": "6b1557307a55d7d5599947e6",
+    "version": "1.0.0",
+    "sourceRepository": "https://github.com/RasmusSlot/teslamate-homey",
+    "publishedAt": "2026-12-31T11:14:34.930Z",
+    "updatedAt": "2026-12-31T11:14:34.930Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "io.github.grantlutz.bhyve",
+    "name": "B-hyve Connect",
+    "developerName": "Grant Lutz",
+    "developerId": "6a67868f32b0f6166a4ae9f5",
+    "version": "0.1.2",
+    "sourceRepository": "https://github.com/grantlutz/Homey-B-hyve",
+    "publishedAt": "2026-12-31T11:14:35.240Z",
+    "updatedAt": "2026-12-31T11:14:35.240Z",
+    "communityTopicId": 157617
+  },
+  {
+    "appId": "io.github.grantlutz.loadcenter",
+    "name": "Leviton Load Center Connect",
+    "developerName": "Grant Lutz",
+    "developerId": "6a67868f32b0f6166a4ae9f5",
+    "version": "1.0.10",
+    "sourceRepository": "https://github.com/grantlutz/Homey-Leviton-Load-Center",
+    "publishedAt": "2026-12-31T11:14:35.240Z",
+    "updatedAt": "2026-12-31T11:14:35.240Z",
+    "communityTopicId": 157620
+  },
+  {
+    "appId": "io.github.grantlutz.cummins",
+    "name": "Cummins Generator Connect",
+    "developerName": "Grant Lutz",
+    "developerId": "6a67868f32b0f6166a4ae9f5",
+    "version": "1.0.2",
+    "sourceRepository": "https://github.com/grantlutz/Homey-Cummins",
+    "publishedAt": "2026-12-31T11:14:35.240Z",
+    "updatedAt": "2026-12-31T11:14:35.240Z",
+    "communityTopicId": 157618
+  },
+  {
+    "appId": "com.heuvel89.matchday",
+    "name": "Match Centre Football",
+    "developerName": "Jeroen Van den heuvel",
+    "developerId": "6aff1b710e42e0aad4b2b753",
+    "version": "1.0.39",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-31T11:14:35.240Z",
+    "updatedAt": "2026-12-31T11:14:35.240Z",
+    "communityTopicId": 163808
+  },
+  {
+    "appId": "com.heuvel89.matchcentrerugby",
+    "name": "Match Centre Rugby",
+    "developerName": "Jeroen Van den heuvel",
+    "developerId": "6aff1b710e42e0aad4b2b753",
+    "version": "1.0.13",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-31T11:14:35.240Z",
+    "updatedAt": "2026-12-31T11:14:35.240Z",
+    "communityTopicId": 163809
+  },
+  {
+    "appId": "com.hideck",
+    "name": "HiDeck",
+    "developerName": "도훈 김",
+    "developerId": "6954c3c92f0b99832c06d9e0",
+    "version": "1.0.0",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-31T11:14:35.240Z",
+    "updatedAt": "2026-12-31T11:14:35.240Z",
+    "communityTopicId": null
+  },
+  {
+    "appId": "com.kma.weather",
+    "name": "KMA Weather",
+    "developerName": "도훈 김",
+    "developerId": "6954c3c92f0b99832c06d9e0",
+    "version": "1.0.2",
+    "sourceRepository": "",
+    "publishedAt": "2026-12-31T11:14:35.684Z",
+    "updatedAt": "2026-12-31T11:14:35.684Z",
+    "communityTopicId": null
   }
 ]
