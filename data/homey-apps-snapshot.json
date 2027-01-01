@@ -3744,10 +3744,10 @@
     "name": "Power by the Hour",
     "developerName": "Robin de Gruijter",
     "developerId": "5dcab95d1c90c866f9364089",
-    "version": "9.2.2",
+    "version": "9.2.3",
     "sourceRepository": "https://github.com/gruijter/com.gruijter.powerhour",
     "publishedAt": "2019-11-14T18:07:39.248Z",
-    "updatedAt": "2026-12-30T10:56:12.128Z",
+    "updatedAt": "2027-01-01T11:24:12.914Z",
     "communityTopicId": 20535
   },
   {
@@ -5889,10 +5889,10 @@
     "name": "Norwegian Electricity Bill",
     "developerName": "Bjørnar Almli",
     "developerId": "5dcabbee1c90c866f9366031",
-    "version": "1.13.1",
+    "version": "1.13.2",
     "sourceRepository": "https://github.com/balmli/no.almli.utilitycost",
     "publishedAt": "2021-12-16T10:17:43.611Z",
-    "updatedAt": "2026-12-18T09:50:12.202Z",
+    "updatedAt": "2027-01-01T11:24:12.915Z",
     "communityTopicId": 56678
   },
   {
@@ -7075,12 +7075,12 @@
   {
     "appId": "io.ohmigo",
     "name": "Ohmigo - Ohm on Wifi",
-    "developerName": "Tapio Heiskanen",
-    "developerId": "6381b62d2c8e04f69d3bbc27",
+    "developerName": "Albin Hultgren",
+    "developerId": "6ac14b2fbdc7ced970ff90e5",
     "version": "1.3.9",
     "sourceRepository": "https://github.com/oh2th/io.ohmigo",
     "publishedAt": "2023-02-17T05:57:37.830Z",
-    "updatedAt": "2025-06-10T04:47:56.774Z",
+    "updatedAt": "2027-01-01T11:24:12.915Z",
     "communityTopicId": 76407
   },
   {
@@ -10740,10 +10740,10 @@
     "name": "Spacey Plan",
     "developerName": "Ludvig Aldrin",
     "developerId": "5dcabbfa1c90c866f936613a",
-    "version": "0.6.0",
+    "version": "0.6.1",
     "sourceRepository": "https://github.com/ludvigaldrin/com.svipler.app.spaceyplan ",
     "publishedAt": "2025-03-24T13:25:43.026Z",
-    "updatedAt": "2026-12-13T17:59:44.033Z",
+    "updatedAt": "2027-01-01T11:24:12.915Z",
     "communityTopicId": 132628
   },
   {
@@ -21091,10 +21091,10 @@
     "name": "Ziggo Monitor",
     "developerName": "dez ware",
     "developerId": "6a5240abce38f245588dd30d",
-    "version": "0.9.1",
+    "version": "1.0.0",
     "sourceRepository": "",
     "publishedAt": "2026-12-17T17:24:18.783Z",
-    "updatedAt": "2026-12-29T11:18:14.893Z",
+    "updatedAt": "2027-01-01T11:24:12.917Z",
     "communityTopicId": 162728
   },
   {
@@ -21718,10 +21718,10 @@
     "name": "ValuX",
     "developerName": "dez ware",
     "developerId": "6a5240abce38f245588dd30d",
-    "version": "0.4.0",
+    "version": "1.0.0",
     "sourceRepository": "",
     "publishedAt": "2026-12-30T10:55:25.226Z",
-    "updatedAt": "2026-12-30T10:55:25.226Z",
+    "updatedAt": "2027-01-01T11:24:12.917Z",
     "communityTopicId": 163566
   },
   {
