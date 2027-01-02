@@ -12357,10 +12357,10 @@
     "name": "Gecko InTouch",
     "developerName": "Thomas Svedin",
     "developerId": "692deb6166abe425474d3f5a",
-    "version": "2.4.0",
+    "version": "2.4.1",
     "sourceRepository": "",
     "publishedAt": "2025-12-04T19:48:29.261Z",
-    "updatedAt": "2026-10-23T08:40:17.687Z",
+    "updatedAt": "2027-01-02T10:35:33.486Z",
     "communityTopicId": null
   },
   {
@@ -19232,10 +19232,10 @@
     "name": "PV Forecast",
     "developerName": "Danny van Soerland",
     "developerId": "69cc140b699c29709ca3a1dc",
-    "version": "2.11.5",
+    "version": "2.11.9",
     "sourceRepository": "",
     "publishedAt": "2026-10-14T16:05:13.081Z",
-    "updatedAt": "2026-12-31T11:15:24.162Z",
+    "updatedAt": "2027-01-02T10:35:33.487Z",
     "communityTopicId": 160366
   },
   {
@@ -19507,10 +19507,10 @@
     "name": "WebPanel",
     "developerName": "Leopold Junkers",
     "developerId": "6abaa70730dc90a8d6e5b566",
-    "version": "2.10.0",
+    "version": "2.10.2",
     "sourceRepository": "",
     "publishedAt": "2026-10-21T16:13:45.803Z",
-    "updatedAt": "2026-12-29T11:18:14.893Z",
+    "updatedAt": "2027-01-02T10:35:33.487Z",
     "communityTopicId": 161151
   },
   {
@@ -21641,10 +21641,10 @@
     "name": "KioskPanel",
     "developerName": "Leopold Junkers",
     "developerId": "6abaa70730dc90a8d6e5b566",
-    "version": "1.4.1",
+    "version": "1.4.2",
     "sourceRepository": "",
     "publishedAt": "2026-12-29T11:17:27.864Z",
-    "updatedAt": "2026-12-30T10:56:12.132Z",
+    "updatedAt": "2027-01-02T10:35:33.487Z",
     "communityTopicId": null
   },
   {
